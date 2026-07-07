@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+/*
+ * Design tokens from design_handoff_hoang_dung_website/README.md.
+ * The palette is light-only by design; no dark-mode variants.
+ */
+@theme {
+  --color-ink: #1c1b1a;
+  --color-body: #4a4741;
+  --color-muted: #6e6a63;
+  --color-faint: #9b968d;
+  --color-navy: #24406b;
+  --color-navy-tint: #edf1f7;
+  --color-zalo: #0068ff;
+  --color-paper: #fbfaf7;
+  --color-admin: #f4f3f0;
+  --color-line: #e7e4de;
+  --color-input-line: #d8d4cc;
+  --color-success: #1e7a46;
+  --color-success-tint: #e7f3ec;
+  --color-warning: #8a6d1e;
+  --color-warning-tint: #f6efdc;
+  --color-danger: #b4552d;
+
+  --font-sans: var(--font-be-vietnam-pro), system-ui, sans-serif;
+  --font-serif: var(--font-lora), serif;
+}
+
+body {
+  background-color: var(--color-paper);
+  color: var(--color-body);
+  font-family: var(--font-sans);
+}
