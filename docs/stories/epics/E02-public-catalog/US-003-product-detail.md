@@ -6,7 +6,7 @@ Mockups: `2a` (desktop), `1b` (mobile).
 
 ## Status
 
-planned
+implemented
 
 ## Lane
 
@@ -67,8 +67,25 @@ variants of the same product interlink.
 
 ## Harness Delta
 
-None yet.
+Learned: a parent segment's `loading.tsx` (Next 16) starts streaming before
+`notFound()` runs, so nested pages return HTTP 200 instead of 404. The
+listing skeleton was moved into a `(danh-sach)` route group so the detail
+route stays outside the Suspense boundary and can set a real 404 status.
 
 ## Evidence
 
-Filled after validation runs.
+2026-07-08:
+
+- Unit: `npm test` — 19/19 pass (adds `specs.test.ts`: schema→row mapping,
+  label locale fallback, missing-value skip; `block-renderer.test.tsx`: all
+  6 block types render, unknown type skipped with warning).
+- Integration: `npm run build` pass with dynamic `/[locale]/san-pham/[slug]`.
+- E2E (curl against `npm start`): detail HTML contains name, all 5 spec
+  values, block heading/quote text, related product, Zalo CTA + tel link;
+  unknown slug → 404; draft slug → 404; EN title from product fields; EN
+  blocks fall back to VI; listing `?cat=` regression still passes.
+- Platform: headless-Chromium screenshots at 390px and 1200px match mockups
+  `1b`/`2a` (full-bleed mobile gallery + "1 / 5" pill + sticky bottom CTA
+  with paper gradient; desktop main image + 4 thumbs + "+1" overflow cell
+  with navy active outline, 2-col spec grid with spanning last row, inline
+  CTA pill h54 + round call button + trust line).

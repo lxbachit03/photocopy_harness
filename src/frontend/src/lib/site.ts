@@ -7,6 +7,10 @@ export function zaloHref(): string {
   return `https://zalo.me/${zaloPhone}`;
 }
 
+export function telHref(): string {
+  return `tel:${zaloPhone}`;
+}
+
 export interface NavItem {
   href: string;
   labelVi: string;

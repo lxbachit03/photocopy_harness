@@ -2,10 +2,17 @@
  * Diagonal-stripe image placeholder matching the mockup. Used wherever a
  * product image URL is empty until real photos are uploaded to R2.
  */
-export function StripedPlaceholder({ className = "" }: { className?: string }) {
+export function StripedPlaceholder({
+  className = "",
+  label,
+}: {
+  className?: string;
+  /** Alt-equivalent for placeholders standing in for meaningful images. */
+  label?: string;
+}) {
   return (
     <div
-      aria-hidden
+      {...(label ? { role: "img", "aria-label": label } : { "aria-hidden": true })}
       className={`rounded-[2px] ${className}`}
       style={{
         background:

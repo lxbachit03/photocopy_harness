@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
-import { FilterChips } from "../../../components/filter-chips";
-import { ProductCard } from "../../../components/product-card";
-import { SearchInput } from "../../../components/search-input";
-import { ZaloButton } from "../../../components/zalo-button";
-import { getProducts, getProductTypes } from "../../../lib/catalog/queries";
-import { isLocale, localized, type Locale } from "../../../lib/i18n";
+import { FilterChips } from "../../../../components/filter-chips";
+import { ProductCard } from "../../../../components/product-card";
+import { SearchInput } from "../../../../components/search-input";
+import { ZaloButton } from "../../../../components/zalo-button";
+import { getProducts, getProductTypes } from "../../../../lib/catalog/queries";
+import { isLocale, localized, type Locale } from "../../../../lib/i18n";
 
 type PageProps = {
   params: Promise<{ locale: string }>;

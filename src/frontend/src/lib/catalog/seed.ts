@@ -83,7 +83,7 @@ export const products: Product[] = [
     specs: {
       size: "90 × 54 mm",
       material: "Giấy mỹ thuật",
-      gsm: "350",
+      gsm: "350 gsm",
       lamination: "Mờ 2 mặt",
       moq: "2 hộp (200 chiếc)",
     },
@@ -104,7 +104,7 @@ export const products: Product[] = [
     specs: {
       size: "90 × 54 mm",
       material: "Couché",
-      gsm: "300",
+      gsm: "300 gsm",
       lamination: "Mờ 2 mặt",
       moq: "2 hộp (200 chiếc)",
     },
@@ -125,7 +125,7 @@ export const products: Product[] = [
     specs: {
       size: "A4 (210 × 297 mm)",
       material: "Couché",
-      gsm: "150",
+      gsm: "150 gsm",
       lamination: "Bóng 1 mặt",
       moq: "100 cuốn",
     },
@@ -146,7 +146,7 @@ export const products: Product[] = [
     specs: {
       size: "A4 (210 × 297 mm)",
       material: "Giấy mỹ thuật",
-      gsm: "250",
+      gsm: "250 gsm",
       lamination: "Không",
       moq: "50 cuốn",
     },
@@ -167,7 +167,7 @@ export const products: Product[] = [
     specs: {
       size: "A5 (148 × 210 mm)",
       material: "Couché",
-      gsm: "150",
+      gsm: "150 gsm",
       lamination: "Không",
       moq: "500 tờ",
     },
@@ -188,7 +188,7 @@ export const products: Product[] = [
     specs: {
       size: "Theo yêu cầu",
       material: "Carton lạnh bồi giấy mỹ thuật",
-      gsm: "1200",
+      gsm: "1200 gsm",
       lamination: "Mờ 1 mặt",
       moq: "Theo yêu cầu",
     },
@@ -209,7 +209,7 @@ export const products: Product[] = [
     specs: {
       size: "26 × 32 × 10 cm",
       material: "Kraft",
-      gsm: "250",
+      gsm: "250 gsm",
       lamination: "Không",
       moq: "300 túi",
     },
@@ -230,7 +230,7 @@ export const products: Product[] = [
     specs: {
       size: "Theo khuôn bế",
       material: "Decal sữa",
-      gsm: "120",
+      gsm: "120 gsm",
       lamination: "Bóng 1 mặt",
       moq: "500 tem",
     },
