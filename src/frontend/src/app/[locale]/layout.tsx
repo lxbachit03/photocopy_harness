@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { Be_Vietnam_Pro, Lora } from "next/font/google";
 import { notFound } from "next/navigation";
+import { SiteFooter } from "../../components/site-footer";
+import { SiteHeader } from "../../components/site-header";
 import { isLocale, locales, type Locale } from "../../lib/i18n";
 import "../globals.css";
 
@@ -58,7 +60,11 @@ export default async function RootLayout({
       lang={locale}
       className={`${beVietnamPro.variable} ${lora.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">
+        <SiteHeader locale={locale} />
+        {children}
+        <SiteFooter locale={locale} />
+      </body>
     </html>
   );
 }

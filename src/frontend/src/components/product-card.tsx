@@ -1,0 +1,39 @@
+import Link from "next/link";
+import { localized, type Locale } from "../lib/i18n";
+import { productName, productTypeOf } from "../lib/catalog/queries";
+import type { Product } from "../lib/catalog/types";
+import { localePath } from "../lib/site";
+import { StripedPlaceholder } from "./striped-placeholder";
+
+export function ProductCard({
+  product,
+  locale,
+  showCategory = true,
+}: {
+  product: Product;
+  locale: Locale;
+  showCategory?: boolean;
+}) {
+  const type = productTypeOf(product);
+  return (
+    <Link
+      href={localePath(locale, `/san-pham/${product.slug}`)}
+      className="group block"
+    >
+      <div className="overflow-hidden rounded-[2px]">
+        <StripedPlaceholder className="h-[120px] transition-transform duration-200 ease-out group-hover:scale-[1.02] md:h-[190px]" />
+      </div>
+      {showCategory && (
+        <p className="mt-2.5 text-[10px] font-semibold uppercase tracking-[0.12em] text-faint">
+          {localized(type.nameVi, type.nameEn, locale)}
+        </p>
+      )}
+      <p className="mt-1 font-serif text-[13.5px] font-semibold leading-[1.35] text-ink md:text-[15.5px]">
+        {productName(product, locale)}
+      </p>
+      <p className="mt-[3px] text-[11px] text-faint md:text-xs">
+        {localized(product.cardMetaVi, product.cardMetaEn, locale)}
+      </p>
+    </Link>
+  );
+}
