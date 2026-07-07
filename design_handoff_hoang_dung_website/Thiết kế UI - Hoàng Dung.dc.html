@@ -1,0 +1,1050 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet data-dc-atomics>
+<meta name="design_doc_mode" content="canvas">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Lora:wght@500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F0EEE9;font-family:'Be Vietnam Pro',system-ui,sans-serif}
+a{color:#24406B}a:hover{color:#0068FF}
+.dv-turn{padding:40px 44px 32px;border-bottom:1px solid rgba(0,0,0,.08);scroll-margin-top:16px}
+.dv-thd{display:flex;align-items:baseline;gap:10px;margin:0 0 8px}
+.dv-tid{font:600 10px ui-monospace,Menlo,monospace;padding:3px 7px;background:#1a1a1a;color:#fff;border-radius:4px;text-decoration:none}
+.dv-tname{font:600 13px/1.2 system-ui,sans-serif;color:#1a1a1a}
+.dv-opts{display:flex;flex-wrap:wrap;gap:28px;align-items:flex-start}
+.dv-opt{flex:none;display:flex;flex-direction:column;gap:9px;scroll-margin-top:16px}
+.dv-oid{font:600 10.5px ui-monospace,Menlo,monospace;padding:3px 7px;background:rgba(0,0,0,.08);color:#1a1a1a;border-radius:5px;text-decoration:none}
+.dv-olabel{display:flex;align-items:baseline;gap:8px;font:400 11px/1.3 system-ui,sans-serif;color:rgba(0,0,0,.55)}
+.dv-card{max-width:100%;background:#fff;border:1px solid rgba(0,0,0,.08);border-radius:8px;box-shadow:0 1px 3px rgba(0,0,0,.06);overflow:hidden}
+.dv-opt:target .dv-oid{background:#2a78d6;color:#fff}
+.dv-next{margin:22px 0 0;font:12px/1.5 system-ui,sans-serif;color:rgba(0,0,0,.5)}
+.dv-intro{max-width:720px;font:12.5px/1.6 system-ui,sans-serif;color:rgba(0,0,0,.6);margin:0 0 24px}
+</style>
+</helmet>
+
+<section class="dv-turn" id="t3">
+  <div class="dv-thd"><a class="dv-tid" href="#t3">3</a><span class="dv-tname">Mobile cho Blog / Giới thiệu / Đối tác + lightbox zoom ảnh</span></div>
+
+  <div class="dv-opts">
+
+    <!-- ============ 3a: Blog list mobile ============ -->
+    <div class="dv-opt" id="3a">
+      <div class="dv-olabel"><a class="dv-oid" href="#3a">3a</a>Blog — danh sách (mobile), bản thu của <a class="dv-oid" href="#2f">2f</a></div>
+      <div class="dv-card" style="width:390px;background:#FBFAF7">
+        <div style="display:flex;align-items:center;justify-content:space-between;height:56px;padding:0 16px"><span style="font-family:Lora,serif;font-weight:600;font-size:17px;color:#1C1B1A">Hoàng Dung<span style="color:#24406B">.</span></span><div style="display:flex;align-items:center;gap:14px"><span style="font-size:11.5px;font-weight:600;color:#1C1B1A">VI <span style="color:#C9C4BB">/</span> <span style="color:#9B968D">EN</span></span><div style="display:flex;flex-direction:column;gap:4px;padding:6px 2px"><span style="width:18px;height:1.5px;background:#1C1B1A"></span><span style="width:18px;height:1.5px;background:#1C1B1A"></span></div></div></div>
+        <div style="padding:8px 20px 0"><p style="margin:0 0 6px;font-size:10.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#24406B">Blog</p><h1 style="margin:0;font-family:Lora,serif;font-size:24px;font-weight:600;color:#1C1B1A">Kiến thức in ấn</h1></div>
+        <div style="display:flex;gap:8px;padding:14px 16px 0;overflow:hidden">
+          <span style="flex:none;height:38px;display:inline-flex;align-items:center;padding:0 14px;border-radius:99px;background:#24406B;color:#fff;font-size:12px;font-weight:600">Tất cả</span>
+          <span style="flex:none;height:38px;display:inline-flex;align-items:center;padding:0 14px;border-radius:99px;background:#FFFFFF;border:1px solid #E7E4DE;color:#4A4741;font-size:12px">Chất liệu</span>
+          <span style="flex:none;height:38px;display:inline-flex;align-items:center;padding:0 14px;border-radius:99px;background:#FFFFFF;border:1px solid #E7E4DE;color:#4A4741;font-size:12px">Kỹ thuật</span>
+          <span style="flex:none;height:38px;display:inline-flex;align-items:center;padding:0 14px;border-radius:99px;background:#FFFFFF;border:1px solid #E7E4DE;color:#4A4741;font-size:12px">Quy trình</span>
+        </div>
+        <!-- featured -->
+        <div style="padding:18px 20px 0">
+          <div style="height:180px;border-radius:2px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 12px,#E9E6E0 12px,#E9E6E0 24px);display:flex;align-items:center;justify-content:center"><span style="font-family:ui-monospace,Menlo,monospace;font-size:11px;color:#8A857C">ảnh bài nổi bật</span></div>
+          <p style="margin:10px 0 6px;font-size:11px;color:#9B968D">Chất liệu · 12/06/2026</p>
+          <h2 style="margin:0 0 6px;font-family:Lora,serif;font-size:19px;line-height:1.35;font-weight:600;color:#1C1B1A;text-wrap:pretty">Chọn định lượng giấy thế nào cho danh thiếp?</h2>
+          <p style="margin:0;font-size:13px;line-height:1.65;color:#6E6A63">250, 300 hay 350gsm — mỗi định lượng cho cảm giác cầm khác nhau.</p>
+        </div>
+        <!-- list rows -->
+        <div style="padding:22px 20px 24px;display:flex;flex-direction:column;gap:16px">
+          <div style="display:flex;gap:14px;align-items:flex-start;border-top:1px solid #E7E4DE;padding-top:16px">
+            <div style="flex:1"><p style="margin:0 0 4px;font-size:10.5px;color:#9B968D">Kỹ thuật · 02/06/2026</p><p style="margin:0;font-family:Lora,serif;font-size:15px;line-height:1.4;font-weight:600;color:#1C1B1A">Cán mờ hay cán bóng: khi nào dùng gì?</p></div>
+            <div style="flex:none;width:96px;height:72px;border-radius:2px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 8px,#E9E6E0 8px,#E9E6E0 16px)"></div>
+          </div>
+          <div style="display:flex;gap:14px;align-items:flex-start;border-top:1px solid #E7E4DE;padding-top:16px">
+            <div style="flex:1"><p style="margin:0 0 4px;font-size:10.5px;color:#9B968D">Quy trình · 24/05/2026</p><p style="margin:0;font-family:Lora,serif;font-size:15px;line-height:1.4;font-weight:600;color:#1C1B1A">Chuẩn bị file in offset: checklist 5 bước</p></div>
+            <div style="flex:none;width:96px;height:72px;border-radius:2px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 8px,#E9E6E0 8px,#E9E6E0 16px)"></div>
+          </div>
+          <div style="display:flex;gap:14px;align-items:flex-start;border-top:1px solid #E7E4DE;padding-top:16px">
+            <div style="flex:1"><p style="margin:0 0 4px;font-size:10.5px;color:#9B968D">Chất liệu · 10/05/2026</p><p style="margin:0;font-family:Lora,serif;font-size:15px;line-height:1.4;font-weight:600;color:#1C1B1A">Giấy mỹ thuật: 6 loại phổ biến ở Việt Nam</p></div>
+            <div style="flex:none;width:96px;height:72px;border-radius:2px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 8px,#E9E6E0 8px,#E9E6E0 16px)"></div>
+          </div>
+          <div style="display:flex;align-items:center;height:48px;border:1.5px solid #1C1B1A;border-radius:99px;justify-content:center;margin-top:4px"><span style="color:#1C1B1A;font-size:13.5px;font-weight:600">Xem thêm bài viết</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ 3b: Giới thiệu mobile ============ -->
+    <div class="dv-opt" id="3b">
+      <div class="dv-olabel"><a class="dv-oid" href="#3b">3b</a>Giới thiệu — mobile, bản thu của <a class="dv-oid" href="#2h">2h</a></div>
+      <div class="dv-card" style="width:390px;background:#FBFAF7">
+        <div style="display:flex;align-items:center;justify-content:space-between;height:56px;padding:0 16px"><span style="font-family:Lora,serif;font-weight:600;font-size:17px;color:#1C1B1A">Hoàng Dung<span style="color:#24406B">.</span></span><div style="display:flex;align-items:center;gap:14px"><span style="font-size:11.5px;font-weight:600;color:#1C1B1A">VI <span style="color:#C9C4BB">/</span> <span style="color:#9B968D">EN</span></span><div style="display:flex;flex-direction:column;gap:4px;padding:6px 2px"><span style="width:18px;height:1.5px;background:#1C1B1A"></span><span style="width:18px;height:1.5px;background:#1C1B1A"></span></div></div></div>
+        <div style="padding:14px 20px 0;text-align:center">
+          <p style="margin:0 0 10px;font-size:10.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#24406B">Giới thiệu</p>
+          <h1 style="margin:0 0 12px;font-family:Lora,serif;font-size:26px;line-height:1.25;font-weight:600;color:#1C1B1A;text-wrap:pretty">Một xưởng in gia đình, làm nghề từ 2006</h1>
+          <p style="margin:0;font-size:13.5px;line-height:1.75;color:#6E6A63;text-wrap:pretty">Bắt đầu từ một cửa hàng photocopy nhỏ, Hoàng Dung nay phục vụ hàng trăm doanh nghiệp với đủ dịch vụ in offset, in nhanh và gia công sau in.</p>
+        </div>
+        <div style="padding:20px 0 0">
+          <div style="height:210px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 12px,#E9E6E0 12px,#E9E6E0 24px);display:flex;align-items:center;justify-content:center"><span style="font-family:ui-monospace,Menlo,monospace;font-size:11px;color:#8A857C;background:#FFFFFFCC;padding:4px 8px;border-radius:4px">ảnh xưởng in — full-bleed</span></div>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(3,1fr);margin:20px 20px 0;border-top:1px solid #E7E4DE;border-bottom:1px solid #E7E4DE">
+          <div style="padding:16px 6px;text-align:center;border-right:1px solid #E7E4DE"><p style="margin:0;font-family:Lora,serif;font-size:20px;font-weight:600;color:#1C1B1A">20 năm</p><p style="margin:2px 0 0;font-size:10px;color:#6E6A63">kinh nghiệm</p></div>
+          <div style="padding:16px 6px;text-align:center;border-right:1px solid #E7E4DE"><p style="margin:0;font-family:Lora,serif;font-size:20px;font-weight:600;color:#1C1B1A">200+</p><p style="margin:2px 0 0;font-size:10px;color:#6E6A63">đối tác</p></div>
+          <div style="padding:16px 6px;text-align:center"><p style="margin:0;font-family:Lora,serif;font-size:20px;font-weight:600;color:#1C1B1A">24h</p><p style="margin:2px 0 0;font-size:10px;color:#6E6A63">in nhanh</p></div>
+        </div>
+        <div style="padding:24px 20px 0;display:flex;flex-direction:column;gap:18px">
+          <div><p style="margin:0 0 4px;font-family:Lora,serif;font-size:17px;font-weight:600;color:#1C1B1A">Tư vấn thật</p><p style="margin:0;font-size:13px;line-height:1.7;color:#6E6A63">Nói rõ chất liệu nào đáng tiền, chất liệu nào không cần thiết.</p></div>
+          <div><p style="margin:0 0 4px;font-family:Lora,serif;font-size:17px;font-weight:600;color:#1C1B1A">Giao đúng hẹn</p><p style="margin:0;font-size:13px;line-height:1.7;color:#6E6A63">Cam kết tiến độ ngay khi chốt đơn, báo sớm nếu có thay đổi.</p></div>
+          <div><p style="margin:0 0 4px;font-family:Lora,serif;font-size:17px;font-weight:600;color:#1C1B1A">Đồng hành lâu dài</p><p style="margin:0;font-size:13px;line-height:1.7;color:#6E6A63">Lưu hồ sơ in của từng khách để lần sau đặt lại chỉ mất một tin nhắn.</p></div>
+        </div>
+        <div style="margin:24px 16px 20px;background:#24406B;border-radius:12px;padding:22px 20px;text-align:center">
+          <h2 style="margin:0 0 6px;font-family:Lora,serif;font-size:18px;font-weight:600;color:#FBFAF7">Ghé xưởng hoặc nhắn Zalo</h2>
+          <p style="margin:0 0 14px;font-size:12px;line-height:1.6;color:#AEBDD4">T2–T7: 7:30 – 18:00 · Địa chỉ xưởng in</p>
+          <div style="display:inline-flex;align-items:center;gap:8px;height:46px;padding:0 20px;background:#0068FF;border-radius:99px"><div style="width:20px;height:20px;background:#fff;border-radius:99px;display:flex;align-items:center;justify-content:center;color:#0068FF;font-weight:700;font-size:11px">Z</div><span style="color:#fff;font-size:13px;font-weight:700">Nhắn Zalo ngay</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ 3c: Đối tác mobile ============ -->
+    <div class="dv-opt" id="3c">
+      <div class="dv-olabel"><a class="dv-oid" href="#3c">3c</a>Đối tác — mobile, bản thu của <a class="dv-oid" href="#2i">2i</a></div>
+      <div class="dv-card" style="width:390px;background:#FBFAF7">
+        <div style="display:flex;align-items:center;justify-content:space-between;height:56px;padding:0 16px"><span style="font-family:Lora,serif;font-weight:600;font-size:17px;color:#1C1B1A">Hoàng Dung<span style="color:#24406B">.</span></span><div style="display:flex;align-items:center;gap:14px"><span style="font-size:11.5px;font-weight:600;color:#1C1B1A">VI <span style="color:#C9C4BB">/</span> <span style="color:#9B968D">EN</span></span><div style="display:flex;flex-direction:column;gap:4px;padding:6px 2px"><span style="width:18px;height:1.5px;background:#1C1B1A"></span><span style="width:18px;height:1.5px;background:#1C1B1A"></span></div></div></div>
+        <div style="padding:8px 20px 0">
+          <p style="margin:0 0 6px;font-size:10.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#24406B">Đối tác</p>
+          <h1 style="margin:0 0 6px;font-family:Lora,serif;font-size:24px;line-height:1.25;font-weight:600;color:#1C1B1A">200+ doanh nghiệp đã tin tưởng</h1>
+          <p style="margin:0;font-size:12.5px;line-height:1.65;color:#6E6A63">Một số đối tác tiêu biểu và ấn phẩm chúng tôi đã thực hiện.</p>
+        </div>
+        <div style="padding:18px 16px 20px;display:flex;flex-direction:column;gap:12px">
+          <div style="background:#FFFFFF;border:1px solid #E7E4DE;border-radius:12px;padding:18px"><div style="display:flex;align-items:center;gap:12px;margin-bottom:10px"><div style="height:40px;width:88px;border-radius:4px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 8px,#E9E6E0 8px,#E9E6E0 16px);display:flex;align-items:center;justify-content:center"><span style="font-family:ui-monospace,Menlo,monospace;font-size:9px;color:#8A857C">logo</span></div><p style="margin:0;font-family:Lora,serif;font-size:15px;font-weight:600;color:#1C1B1A">Chuỗi cà phê ABC</p></div><p style="margin:0;font-size:12.5px;line-height:1.65;color:#6E6A63">In 12.000 tem nhãn ly + túi giấy kraft cho 8 chi nhánh, giao hàng tháng.</p></div>
+          <div style="background:#FFFFFF;border:1px solid #E7E4DE;border-radius:12px;padding:18px"><div style="display:flex;align-items:center;gap:12px;margin-bottom:10px"><div style="height:40px;width:88px;border-radius:4px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 8px,#E9E6E0 8px,#E9E6E0 16px);display:flex;align-items:center;justify-content:center"><span style="font-family:ui-monospace,Menlo,monospace;font-size:9px;color:#8A857C">logo</span></div><p style="margin:0;font-family:Lora,serif;font-size:15px;font-weight:600;color:#1C1B1A">Công ty nội thất XYZ</p></div><p style="margin:0;font-size:12.5px;line-height:1.65;color:#6E6A63">Catalogue 48 trang cán mờ, bìa mỹ thuật ép kim — 2.000 cuốn/quý.</p></div>
+          <div style="background:#FFFFFF;border:1px solid #E7E4DE;border-radius:12px;padding:18px"><div style="display:flex;align-items:center;gap:12px;margin-bottom:10px"><div style="height:40px;width:88px;border-radius:4px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 8px,#E9E6E0 8px,#E9E6E0 16px);display:flex;align-items:center;justify-content:center"><span style="font-family:ui-monospace,Menlo,monospace;font-size:9px;color:#8A857C">logo</span></div><p style="margin:0;font-family:Lora,serif;font-size:15px;font-weight:600;color:#1C1B1A">Phòng khám DEF</p></div><p style="margin:0;font-size:12.5px;line-height:1.65;color:#6E6A63">Bộ nhận diện in: danh thiếp, kẹp hồ sơ, tờ rơi hướng dẫn bệnh nhân.</p></div>
+          <div style="border:1.5px dashed #C9C4BB;border-radius:12px;padding:20px;text-align:center"><p style="margin:0 0 10px;font-size:12.5px;color:#6E6A63">Bạn muốn thành đối tác tiếp theo?</p><div style="display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 18px;background:#0068FF;border-radius:99px"><div style="width:20px;height:20px;background:#fff;border-radius:99px;display:flex;align-items:center;justify-content:center;color:#0068FF;font-weight:700;font-size:11px">Z</div><span style="color:#fff;font-size:13px;font-weight:700">Nhắn Zalo</span></div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ 3d: Lightbox mobile ============ -->
+    <div class="dv-opt" id="3d">
+      <div class="dv-olabel"><a class="dv-oid" href="#3d">3d</a>Lightbox zoom ảnh — mobile (pinch/double-tap)</div>
+      <div class="dv-card" style="width:390px;height:740px;background:#131211;position:relative;display:flex;flex-direction:column">
+        <div style="display:flex;align-items:center;justify-content:space-between;padding:14px 16px">
+          <span style="color:#FBFAF7;font-size:12.5px;font-weight:600">Danh thiếp ép kim <span style="color:#8A857C;font-weight:400">· 2 / 5</span></span>
+          <div style="width:44px;height:44px;border-radius:99px;background:#FFFFFF1F;display:flex;align-items:center;justify-content:center;color:#FBFAF7;font-size:16px">✕</div>
+        </div>
+        <div style="flex:1;display:flex;align-items:center;justify-content:center;padding:0 12px">
+          <div style="width:100%;height:340px;border-radius:2px;background:repeating-linear-gradient(45deg,#2A2826,#2A2826 12px,#232120 12px,#232120 24px);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px">
+            <span style="font-family:ui-monospace,Menlo,monospace;font-size:11px;color:#8A857C">ảnh phóng to</span>
+            <span style="font-family:ui-monospace,Menlo,monospace;font-size:9.5px;color:#6E6A63">pinch để zoom · chạm đúp 2× · vuốt xuống để đóng</span>
+          </div>
+        </div>
+        <div style="display:flex;gap:8px;padding:14px 16px 18px;justify-content:center">
+          <div style="width:52px;height:40px;border-radius:4px;background:repeating-linear-gradient(45deg,#2A2826,#2A2826 8px,#232120 8px,#232120 16px);opacity:.5"></div>
+          <div style="width:52px;height:40px;border-radius:4px;outline:2px solid #FBFAF7;outline-offset:-2px;background:repeating-linear-gradient(45deg,#2A2826,#2A2826 8px,#232120 8px,#232120 16px)"></div>
+          <div style="width:52px;height:40px;border-radius:4px;background:repeating-linear-gradient(45deg,#2A2826,#2A2826 8px,#232120 8px,#232120 16px);opacity:.5"></div>
+          <div style="width:52px;height:40px;border-radius:4px;background:repeating-linear-gradient(45deg,#2A2826,#2A2826 8px,#232120 8px,#232120 16px);opacity:.5"></div>
+          <div style="width:52px;height:40px;border-radius:4px;background:repeating-linear-gradient(45deg,#2A2826,#2A2826 8px,#232120 8px,#232120 16px);opacity:.5"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ 3e: Lightbox desktop ============ -->
+    <div class="dv-opt" id="3e">
+      <div class="dv-olabel"><a class="dv-oid" href="#3e">3e</a>Lightbox zoom ảnh — desktop (mở từ gallery <a class="dv-oid" href="#2a">2a</a>)</div>
+      <div class="dv-card" style="width:1000px;height:620px;background:#131211;position:relative;display:flex;flex-direction:column">
+        <div style="display:flex;align-items:center;justify-content:space-between;padding:16px 20px">
+          <span style="color:#FBFAF7;font-size:13px;font-weight:600">Danh thiếp ép kim <span style="color:#8A857C;font-weight:400">· 2 / 5</span></span>
+          <div style="display:flex;gap:10px">
+            <div style="height:44px;padding:0 16px;border-radius:99px;background:#FFFFFF1F;display:flex;align-items:center;gap:8px;color:#FBFAF7;font-size:12.5px;font-weight:600">⤢ Zoom 100% ▾</div>
+            <div style="width:44px;height:44px;border-radius:99px;background:#FFFFFF1F;display:flex;align-items:center;justify-content:center;color:#FBFAF7;font-size:16px">✕</div>
+          </div>
+        </div>
+        <div style="flex:1;display:flex;align-items:center;justify-content:center;gap:18px;padding:0 20px">
+          <div style="width:48px;height:48px;flex:none;border-radius:99px;background:#FFFFFF1F;display:flex;align-items:center;justify-content:center;color:#FBFAF7;font-size:17px">←</div>
+          <div style="flex:1;height:400px;border-radius:2px;background:repeating-linear-gradient(45deg,#2A2826,#2A2826 12px,#232120 12px,#232120 24px);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px">
+            <span style="font-family:ui-monospace,Menlo,monospace;font-size:11px;color:#8A857C">ảnh phóng to</span>
+            <span style="font-family:ui-monospace,Menlo,monospace;font-size:9.5px;color:#6E6A63">cuộn/click để zoom · phím ← → chuyển ảnh · Esc đóng</span>
+          </div>
+          <div style="width:48px;height:48px;flex:none;border-radius:99px;background:#FFFFFF1F;display:flex;align-items:center;justify-content:center;color:#FBFAF7;font-size:17px">→</div>
+        </div>
+        <div style="display:flex;gap:8px;padding:16px 20px 20px;justify-content:center">
+          <div style="width:64px;height:48px;border-radius:4px;background:repeating-linear-gradient(45deg,#2A2826,#2A2826 8px,#232120 8px,#232120 16px);opacity:.5"></div>
+          <div style="width:64px;height:48px;border-radius:4px;outline:2px solid #FBFAF7;outline-offset:-2px;background:repeating-linear-gradient(45deg,#2A2826,#2A2826 8px,#232120 8px,#232120 16px)"></div>
+          <div style="width:64px;height:48px;border-radius:4px;background:repeating-linear-gradient(45deg,#2A2826,#2A2826 8px,#232120 8px,#232120 16px);opacity:.5"></div>
+          <div style="width:64px;height:48px;border-radius:4px;background:repeating-linear-gradient(45deg,#2A2826,#2A2826 8px,#232120 8px,#232120 16px);opacity:.5"></div>
+          <div style="width:64px;height:48px;border-radius:4px;background:repeating-linear-gradient(45deg,#2A2826,#2A2826 8px,#232120 8px,#232120 16px);opacity:.5"></div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+  <p class="dv-next">Tiếp theo: "làm bản EN các trang chính" · "thay placeholder bằng ảnh thật tôi gửi" · "xuất style guide riêng cho dev"</p>
+</section>
+
+<section class="dv-turn" id="t2">
+  <div class="dv-thd"><a class="dv-tid" href="#t2">2</a><span class="dv-tname">Toàn bộ trang theo hệ <a class="dv-oid" href="#1b">1b</a> Editorial — public, admin &amp; style guide</span></div>
+  <p class="dv-intro">Hệ thống nhất: Lora cho tiêu đề trang, Be Vietnam Pro cho UI/nội dung; nền giấy #FBFAF7, navy #24406B làm nhấn duy nhất, CTA Zalo pill #0068FF. Ảnh bo góc 2px (chất editorial), card 12px. Admin dùng cùng token nhưng nền xám làm việc, không serif — tối ưu thao tác.</p>
+
+  <div class="dv-opts">
+
+    <!-- ============ 2a: Chi tiết SP desktop ============ -->
+    <div class="dv-opt" id="2a">
+      <div class="dv-olabel"><a class="dv-oid" href="#2a">2a</a>Chi tiết sản phẩm — desktop 1280</div>
+      <div class="dv-card" style="width:1200px;background:#FBFAF7">
+        <!-- header -->
+        <div style="display:flex;align-items:center;justify-content:space-between;height:66px;padding:0 36px;border-bottom:1px solid #E7E4DE;background:#FBFAF7">
+          <span style="font-family:Lora,serif;font-weight:600;font-size:19px;color:#1C1B1A">Hoàng Dung<span style="color:#24406B">.</span></span>
+          <div style="display:flex;align-items:center;gap:26px;font-size:13.5px;color:#4A4741">
+            <span>Trang chủ</span><span style="color:#24406B;font-weight:600;border-bottom:2px solid #24406B;padding-bottom:2px">Sản phẩm</span><span>Blog</span><span>Giới thiệu</span><span>Đối tác</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:18px">
+            <span style="font-size:12px;font-weight:600;color:#1C1B1A">VI <span style="color:#C9C4BB">/</span> <span style="color:#9B968D">EN</span></span>
+            <div style="display:flex;align-items:center;gap:8px;height:42px;padding:0 18px;background:#0068FF;border-radius:99px"><div style="width:20px;height:20px;background:#fff;border-radius:99px;display:flex;align-items:center;justify-content:center;color:#0068FF;font-weight:700;font-size:11px">Z</div><span style="color:#fff;font-size:13px;font-weight:700">Báo giá Zalo</span></div>
+          </div>
+        </div>
+        <!-- breadcrumb -->
+        <div style="padding:18px 36px 0;font-size:12.5px;color:#9B968D">Trang chủ / Danh thiếp / <span style="color:#1C1B1A;font-weight:500">Danh thiếp ép kim</span></div>
+        <!-- main 2 col -->
+        <div style="display:grid;grid-template-columns:1.1fr 1fr;gap:44px;padding:20px 36px 0">
+          <div>
+            <div style="position:relative;height:440px;border-radius:2px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 12px,#E9E6E0 12px,#E9E6E0 24px);display:flex;align-items:center;justify-content:center">
+              <span style="font-family:ui-monospace,Menlo,monospace;font-size:11px;color:#8A857C;background:#FFFFFFCC;padding:4px 8px;border-radius:4px">ảnh chính — click để zoom / lightbox</span>
+              <div style="position:absolute;left:14px;bottom:12px;background:#1C1B1AB3;color:#fff;font-size:11px;padding:4px 9px;border-radius:99px">1 / 5</div>
+            </div>
+            <div style="display:flex;gap:10px;padding-top:10px">
+              <div style="width:86px;height:64px;border-radius:2px;outline:2px solid #24406B;outline-offset:-2px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 8px,#E9E6E0 8px,#E9E6E0 16px)"></div>
+              <div style="width:86px;height:64px;border-radius:2px;border:1px solid #E7E4DE;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 8px,#E9E6E0 8px,#E9E6E0 16px)"></div>
+              <div style="width:86px;height:64px;border-radius:2px;border:1px solid #E7E4DE;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 8px,#E9E6E0 8px,#E9E6E0 16px)"></div>
+              <div style="width:86px;height:64px;border-radius:2px;border:1px solid #E7E4DE;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 8px,#E9E6E0 8px,#E9E6E0 16px)"></div>
+              <div style="width:86px;height:64px;border-radius:2px;border:1px solid #E7E4DE;display:flex;align-items:center;justify-content:center;font-size:12px;color:#6E6A63;background:#F1EFEA">+1</div>
+            </div>
+          </div>
+          <div>
+            <p style="margin:0 0 8px;font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#24406B">Danh thiếp</p>
+            <h1 style="margin:0 0 12px;font-family:Lora,serif;font-size:34px;line-height:1.2;font-weight:600;color:#1C1B1A;text-wrap:pretty">Danh thiếp ép kim trên giấy mỹ thuật</h1>
+            <p style="margin:0 0 22px;font-size:14.5px;line-height:1.7;color:#6E6A63;text-wrap:pretty">Ép kim vàng/bạc sắc nét trên giấy mỹ thuật nhập khẩu — dành cho doanh nghiệp cần ấn tượng đầu tiên chỉn chu.</p>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:1px;background:#E7E4DE;border:1px solid #E7E4DE;border-radius:12px;overflow:hidden;margin-bottom:22px">
+              <div style="background:#FFFFFF;padding:13px 16px"><p style="margin:0 0 3px;font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:#9B968D;font-weight:600">Khổ giấy</p><p style="margin:0;font-size:14.5px;font-weight:600;color:#1C1B1A">90 × 54 mm</p></div>
+              <div style="background:#FFFFFF;padding:13px 16px"><p style="margin:0 0 3px;font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:#9B968D;font-weight:600">Chất liệu</p><p style="margin:0;font-size:14.5px;font-weight:600;color:#1C1B1A">Giấy mỹ thuật</p></div>
+              <div style="background:#FFFFFF;padding:13px 16px"><p style="margin:0 0 3px;font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:#9B968D;font-weight:600">Định lượng</p><p style="margin:0;font-size:14.5px;font-weight:600;color:#1C1B1A">350 gsm</p></div>
+              <div style="background:#FFFFFF;padding:13px 16px"><p style="margin:0 0 3px;font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:#9B968D;font-weight:600">Cán màng</p><p style="margin:0;font-size:14.5px;font-weight:600;color:#1C1B1A">Mờ 2 mặt</p></div>
+              <div style="background:#FFFFFF;padding:13px 16px;grid-column:1 / -1"><p style="margin:0 0 3px;font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:#9B968D;font-weight:600">Số lượng tối thiểu</p><p style="margin:0;font-size:14.5px;font-weight:600;color:#1C1B1A">2 hộp (200 chiếc)</p></div>
+            </div>
+            <div style="display:flex;gap:12px;margin-bottom:12px">
+              <div style="flex:1;display:flex;align-items:center;gap:10px;height:54px;background:#0068FF;border-radius:99px;justify-content:center;box-shadow:0 8px 20px rgba(0,104,255,.22)"><div style="width:24px;height:24px;background:#fff;border-radius:99px;display:flex;align-items:center;justify-content:center;color:#0068FF;font-weight:700;font-size:12.5px">Z</div><span style="color:#fff;font-size:15px;font-weight:700">Liên hệ báo giá qua Zalo</span></div>
+              <div style="width:54px;height:54px;border-radius:99px;background:#FFFFFF;border:1px solid #E7E4DE;display:flex;align-items:center;justify-content:center;font-size:18px">✆</div>
+            </div>
+            <p style="margin:0;font-size:12px;color:#9B968D;text-align:center">Phản hồi trong giờ làm việc · 20 năm kinh nghiệm in ấn</p>
+          </div>
+        </div>
+        <!-- description blocks: centered column -->
+        <div style="max-width:720px;margin:0 auto;padding:52px 0 0">
+          <h2 style="margin:0 0 10px;font-family:Lora,serif;font-size:24px;font-weight:600;color:#1C1B1A">Vì sao chọn ép kim?</h2>
+          <p style="margin:0 0 22px;font-size:15px;line-height:1.8;color:#4A4741;text-wrap:pretty">Chi tiết ép kim bắt sáng tinh tế, không bong tróc theo thời gian. Chúng tôi cân chỉnh vị trí ép theo từng thiết kế để đường nét luôn sắc gọn.</p>
+          <div style="height:300px;border-radius:2px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 12px,#E9E6E0 12px,#E9E6E0 24px);display:flex;align-items:center;justify-content:center;margin-bottom:22px"><span style="font-family:ui-monospace,Menlo,monospace;font-size:11px;color:#8A857C">block: ảnh full-width</span></div>
+          <div style="text-align:center;padding:8px 40px 26px">
+            <p style="margin:0;font-family:Lora,serif;font-size:20px;line-height:1.6;color:#1C1B1A;font-style:italic">“Block trích dẫn — cam kết chất lượng hoặc phản hồi khách hàng.”</p>
+            <p style="margin:10px 0 0;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#9B968D">— Khách hàng doanh nghiệp</p>
+          </div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center">
+            <div style="height:190px;border-radius:2px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 12px,#E9E6E0 12px,#E9E6E0 24px);display:flex;align-items:center;justify-content:center"><span style="font-family:ui-monospace,Menlo,monospace;font-size:10px;color:#8A857C">ảnh + text 2 cột</span></div>
+            <p style="margin:0;font-size:13.5px;line-height:1.75;color:#4A4741">Block 2 cột: ảnh cận cảnh chất liệu đi kèm chú giải ngắn về kỹ thuật gia công.</p>
+          </div>
+        </div>
+        <!-- related -->
+        <div style="padding:56px 36px 0">
+          <p style="margin:0 0 16px;font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#9B968D;border-top:1px solid #E7E4DE;padding-top:22px">Sản phẩm liên quan</p>
+          <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:22px">
+            <div><div style="height:170px;border-radius:2px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 10px,#E9E6E0 10px,#E9E6E0 20px)"></div><p style="margin:10px 0 0;font-family:Lora,serif;font-size:15px;font-weight:600;color:#1C1B1A">Danh thiếp cán mờ</p><p style="margin:3px 0 0;font-size:12px;color:#9B968D">Từ 2 hộp</p></div>
+            <div><div style="height:170px;border-radius:2px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 10px,#E9E6E0 10px,#E9E6E0 20px)"></div><p style="margin:10px 0 0;font-family:Lora,serif;font-size:15px;font-weight:600;color:#1C1B1A">Catalogue A4</p><p style="margin:3px 0 0;font-size:12px;color:#9B968D">Từ 100 cuốn</p></div>
+            <div><div style="height:170px;border-radius:2px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 10px,#E9E6E0 10px,#E9E6E0 20px)"></div><p style="margin:10px 0 0;font-family:Lora,serif;font-size:15px;font-weight:600;color:#1C1B1A">Tem nhãn decal</p><p style="margin:3px 0 0;font-size:12px;color:#9B968D">Từ 500 tem</p></div>
+            <div><div style="height:170px;border-radius:2px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 10px,#E9E6E0 10px,#E9E6E0 20px)"></div><p style="margin:10px 0 0;font-family:Lora,serif;font-size:15px;font-weight:600;color:#1C1B1A">Túi giấy kraft</p><p style="margin:3px 0 0;font-size:12px;color:#9B968D">Từ 300 túi</p></div>
+          </div>
+        </div>
+        <!-- footer -->
+        <div style="margin-top:56px;background:#1C1B1A;padding:40px 36px;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px">
+          <div><span style="font-family:Lora,serif;font-weight:600;font-size:19px;color:#FBFAF7">Hoàng Dung<span style="color:#7E93B5">.</span></span><p style="margin:10px 0 0;font-size:12.5px;line-height:1.7;color:#9B968D;max-width:300px">Photocopy &amp; in ấn Hoàng Dung — 20 năm đồng hành cùng doanh nghiệp. In offset, in nhanh, gia công sau in.</p></div>
+          <div><p style="margin:0 0 10px;font-size:10.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#6E6A63">Liên hệ</p><p style="margin:0 0 6px;font-size:12.5px;color:#C9C4BB">0xx xxx xxxx</p><p style="margin:0 0 6px;font-size:12.5px;color:#C9C4BB">hoangdung@email.com</p><p style="margin:0;font-size:12.5px;color:#C9C4BB">Địa chỉ xưởng in</p></div>
+          <div><p style="margin:0 0 10px;font-size:10.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#6E6A63">Giờ làm việc</p><p style="margin:0 0 6px;font-size:12.5px;color:#C9C4BB">T2–T7: 7:30 – 18:00</p><p style="margin:0;font-size:12.5px;color:#C9C4BB">CN: nghỉ</p></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ 2b: Danh sách SP desktop ============ -->
+    <div class="dv-opt" id="2b">
+      <div class="dv-olabel"><a class="dv-oid" href="#2b">2b</a>Danh sách sản phẩm — desktop, tìm kiếm + lọc</div>
+      <div class="dv-card" style="width:1200px;background:#FBFAF7">
+        <div style="display:flex;align-items:center;justify-content:space-between;height:66px;padding:0 36px;border-bottom:1px solid #E7E4DE">
+          <span style="font-family:Lora,serif;font-weight:600;font-size:19px;color:#1C1B1A">Hoàng Dung<span style="color:#24406B">.</span></span>
+          <div style="display:flex;align-items:center;gap:26px;font-size:13.5px;color:#4A4741"><span>Trang chủ</span><span style="color:#24406B;font-weight:600;border-bottom:2px solid #24406B;padding-bottom:2px">Sản phẩm</span><span>Blog</span><span>Giới thiệu</span><span>Đối tác</span></div>
+          <div style="display:flex;align-items:center;gap:18px"><span style="font-size:12px;font-weight:600;color:#1C1B1A">VI <span style="color:#C9C4BB">/</span> <span style="color:#9B968D">EN</span></span><div style="display:flex;align-items:center;gap:8px;height:42px;padding:0 18px;background:#0068FF;border-radius:99px"><div style="width:20px;height:20px;background:#fff;border-radius:99px;display:flex;align-items:center;justify-content:center;color:#0068FF;font-weight:700;font-size:11px">Z</div><span style="color:#fff;font-size:13px;font-weight:700">Báo giá Zalo</span></div></div>
+        </div>
+        <div style="padding:40px 36px 0;display:flex;justify-content:space-between;align-items:flex-end;gap:24px">
+          <div><p style="margin:0 0 6px;font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#24406B">Sản phẩm</p><h1 style="margin:0;font-family:Lora,serif;font-size:32px;font-weight:600;color:#1C1B1A">Tất cả ấn phẩm <span style="font-family:'Be Vietnam Pro',sans-serif;font-size:14px;font-weight:500;color:#9B968D">· 24 sản phẩm</span></h1></div>
+          <div style="display:flex;align-items:center;gap:10px;width:340px;height:46px;background:#FFFFFF;border:1px solid #E7E4DE;border-radius:99px;padding:0 18px"><span style="color:#9B968D;font-size:15px">⌕</span><span style="font-size:13.5px;color:#9B968D">Tìm ấn phẩm…</span></div>
+        </div>
+        <div style="display:flex;gap:8px;padding:20px 36px 0;flex-wrap:wrap">
+          <span style="height:38px;display:inline-flex;align-items:center;padding:0 16px;border-radius:99px;background:#24406B;color:#fff;font-size:12.5px;font-weight:600">Tất cả</span>
+          <span style="height:38px;display:inline-flex;align-items:center;padding:0 16px;border-radius:99px;background:#FFFFFF;border:1px solid #E7E4DE;color:#4A4741;font-size:12.5px">Danh thiếp</span>
+          <span style="height:38px;display:inline-flex;align-items:center;padding:0 16px;border-radius:99px;background:#FFFFFF;border:1px solid #E7E4DE;color:#4A4741;font-size:12.5px">Catalogue</span>
+          <span style="height:38px;display:inline-flex;align-items:center;padding:0 16px;border-radius:99px;background:#FFFFFF;border:1px solid #E7E4DE;color:#4A4741;font-size:12.5px">Tờ rơi</span>
+          <span style="height:38px;display:inline-flex;align-items:center;padding:0 16px;border-radius:99px;background:#FFFFFF;border:1px solid #E7E4DE;color:#4A4741;font-size:12.5px">Hộp giấy</span>
+          <span style="height:38px;display:inline-flex;align-items:center;padding:0 16px;border-radius:99px;background:#FFFFFF;border:1px solid #E7E4DE;color:#4A4741;font-size:12.5px">Túi giấy</span>
+          <span style="height:38px;display:inline-flex;align-items:center;padding:0 16px;border-radius:99px;background:#FFFFFF;border:1px solid #E7E4DE;color:#4A4741;font-size:12.5px">Tem nhãn</span>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding:28px 36px 0">
+          <div><div style="height:190px;border-radius:2px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 10px,#E9E6E0 10px,#E9E6E0 20px)"></div><p style="margin:10px 0 0;font-size:10px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#9B968D">Danh thiếp</p><p style="margin:4px 0 0;font-family:Lora,serif;font-size:15.5px;font-weight:600;color:#1C1B1A;line-height:1.35">Danh thiếp ép kim</p><p style="margin:3px 0 0;font-size:12px;color:#9B968D">350gsm · từ 2 hộp</p></div>
+          <div><div style="height:190px;border-radius:2px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 10px,#E9E6E0 10px,#E9E6E0 20px)"></div><p style="margin:10px 0 0;font-size:10px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#9B968D">Danh thiếp</p><p style="margin:4px 0 0;font-family:Lora,serif;font-size:15.5px;font-weight:600;color:#1C1B1A;line-height:1.35">Danh thiếp cán mờ 2 mặt</p><p style="margin:3px 0 0;font-size:12px;color:#9B968D">300gsm · từ 2 hộp</p></div>
+          <div><div style="height:190px;border-radius:2px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 10px,#E9E6E0 10px,#E9E6E0 20px)"></div><p style="margin:10px 0 0;font-size:10px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#9B968D">Catalogue</p><p style="margin:4px 0 0;font-family:Lora,serif;font-size:15.5px;font-weight:600;color:#1C1B1A;line-height:1.35">Catalogue A4 keo gáy</p><p style="margin:3px 0 0;font-size:12px;color:#9B968D">Couché 150gsm · từ 100 cuốn</p></div>
+          <div><div style="height:190px;border-radius:2px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 10px,#E9E6E0 10px,#E9E6E0 20px)"></div><p style="margin:10px 0 0;font-size:10px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#9B968D">Tờ rơi</p><p style="margin:4px 0 0;font-family:Lora,serif;font-size:15.5px;font-weight:600;color:#1C1B1A;line-height:1.35">Tờ rơi A5 hai mặt</p><p style="margin:3px 0 0;font-size:12px;color:#9B968D">150gsm · từ 500 tờ</p></div>
+          <div><div style="height:190px;border-radius:2px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 10px,#E9E6E0 10px,#E9E6E0 20px)"></div><p style="margin:10px 0 0;font-size:10px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#9B968D">Hộp giấy</p><p style="margin:4px 0 0;font-family:Lora,serif;font-size:15.5px;font-weight:600;color:#1C1B1A;line-height:1.35">Hộp cứng nắp âm dương</p><p style="margin:3px 0 0;font-size:12px;color:#9B968D">Bồi carton · theo yêu cầu</p></div>
+          <div><div style="height:190px;border-radius:2px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 10px,#E9E6E0 10px,#E9E6E0 20px)"></div><p style="margin:10px 0 0;font-size:10px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#9B968D">Túi giấy</p><p style="margin:4px 0 0;font-family:Lora,serif;font-size:15.5px;font-weight:600;color:#1C1B1A;line-height:1.35">Túi giấy kraft quai xoắn</p><p style="margin:3px 0 0;font-size:12px;color:#9B968D">Kraft 250gsm · từ 300 túi</p></div>
+          <div><div style="height:190px;border-radius:2px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 10px,#E9E6E0 10px,#E9E6E0 20px)"></div><p style="margin:10px 0 0;font-size:10px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#9B968D">Tem nhãn</p><p style="margin:4px 0 0;font-family:Lora,serif;font-size:15.5px;font-weight:600;color:#1C1B1A;line-height:1.35">Tem nhãn decal bế sẵn</p><p style="margin:3px 0 0;font-size:12px;color:#9B968D">Decal sữa · từ 500 tem</p></div>
+          <div><div style="height:190px;border-radius:2px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 10px,#E9E6E0 10px,#E9E6E0 20px)"></div><p style="margin:10px 0 0;font-size:10px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#9B968D">Catalogue</p><p style="margin:4px 0 0;font-family:Lora,serif;font-size:15.5px;font-weight:600;color:#1C1B1A;line-height:1.35">Profile công ty A4</p><p style="margin:3px 0 0;font-size:12px;color:#9B968D">Mỹ thuật 250gsm · từ 50 cuốn</p></div>
+        </div>
+        <div style="display:flex;justify-content:center;gap:8px;padding:34px 0 40px">
+          <span style="width:40px;height:40px;border-radius:99px;background:#24406B;color:#fff;display:inline-flex;align-items:center;justify-content:center;font-size:13px;font-weight:600">1</span>
+          <span style="width:40px;height:40px;border-radius:99px;border:1px solid #E7E4DE;color:#4A4741;display:inline-flex;align-items:center;justify-content:center;font-size:13px">2</span>
+          <span style="width:40px;height:40px;border-radius:99px;border:1px solid #E7E4DE;color:#4A4741;display:inline-flex;align-items:center;justify-content:center;font-size:13px">3</span>
+          <span style="width:40px;height:40px;border-radius:99px;border:1px solid #E7E4DE;color:#4A4741;display:inline-flex;align-items:center;justify-content:center;font-size:13px">→</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ 2c: Danh sách SP mobile + skeleton + empty ============ -->
+    <div class="dv-opt" id="2c">
+      <div class="dv-olabel"><a class="dv-oid" href="#2c">2c</a>Danh sách — mobile + skeleton + empty state</div>
+      <div style="display:flex;gap:16px;align-items:flex-start">
+        <div class="dv-card" style="width:390px;background:#FBFAF7">
+          <div style="display:flex;align-items:center;justify-content:space-between;height:56px;padding:0 16px"><span style="font-family:Lora,serif;font-weight:600;font-size:17px;color:#1C1B1A">Hoàng Dung<span style="color:#24406B">.</span></span><div style="display:flex;align-items:center;gap:14px"><span style="font-size:11.5px;font-weight:600;color:#1C1B1A">VI <span style="color:#C9C4BB">/</span> <span style="color:#9B968D">EN</span></span><div style="display:flex;flex-direction:column;gap:4px;padding:6px 2px"><span style="width:18px;height:1.5px;background:#1C1B1A"></span><span style="width:18px;height:1.5px;background:#1C1B1A"></span></div></div></div>
+          <div style="padding:8px 16px 0"><h1 style="margin:0;font-family:Lora,serif;font-size:24px;font-weight:600;color:#1C1B1A">Tất cả ấn phẩm</h1><p style="margin:4px 0 0;font-size:12px;color:#9B968D">24 sản phẩm</p></div>
+          <div style="padding:14px 16px 0"><div style="display:flex;align-items:center;gap:10px;height:46px;background:#FFFFFF;border:1px solid #E7E4DE;border-radius:99px;padding:0 16px"><span style="color:#9B968D;font-size:15px">⌕</span><span style="font-size:13.5px;color:#9B968D">Tìm ấn phẩm…</span></div></div>
+          <div style="display:flex;gap:8px;padding:12px 16px 0;overflow:hidden">
+            <span style="flex:none;height:38px;display:inline-flex;align-items:center;padding:0 14px;border-radius:99px;background:#24406B;color:#fff;font-size:12px;font-weight:600">Tất cả</span>
+            <span style="flex:none;height:38px;display:inline-flex;align-items:center;padding:0 14px;border-radius:99px;background:#FFFFFF;border:1px solid #E7E4DE;color:#4A4741;font-size:12px">Danh thiếp</span>
+            <span style="flex:none;height:38px;display:inline-flex;align-items:center;padding:0 14px;border-radius:99px;background:#FFFFFF;border:1px solid #E7E4DE;color:#4A4741;font-size:12px">Catalogue</span>
+            <span style="flex:none;height:38px;display:inline-flex;align-items:center;padding:0 14px;border-radius:99px;background:#FFFFFF;border:1px solid #E7E4DE;color:#4A4741;font-size:12px">Tờ rơi</span>
+          </div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:18px 16px 24px">
+            <div><div style="height:120px;border-radius:2px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 10px,#E9E6E0 10px,#E9E6E0 20px)"></div><p style="margin:8px 0 0;font-family:Lora,serif;font-size:13.5px;font-weight:600;color:#1C1B1A;line-height:1.35">Danh thiếp ép kim</p><p style="margin:2px 0 0;font-size:11px;color:#9B968D">Từ 2 hộp</p></div>
+            <div><div style="height:120px;border-radius:2px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 10px,#E9E6E0 10px,#E9E6E0 20px)"></div><p style="margin:8px 0 0;font-family:Lora,serif;font-size:13.5px;font-weight:600;color:#1C1B1A;line-height:1.35">Catalogue A4</p><p style="margin:2px 0 0;font-size:11px;color:#9B968D">Từ 100 cuốn</p></div>
+            <div><div style="height:120px;border-radius:2px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 10px,#E9E6E0 10px,#E9E6E0 20px)"></div><p style="margin:8px 0 0;font-family:Lora,serif;font-size:13.5px;font-weight:600;color:#1C1B1A;line-height:1.35">Tờ rơi A5</p><p style="margin:2px 0 0;font-size:11px;color:#9B968D">Từ 500 tờ</p></div>
+            <div><div style="height:120px;border-radius:2px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 10px,#E9E6E0 10px,#E9E6E0 20px)"></div><p style="margin:8px 0 0;font-family:Lora,serif;font-size:13.5px;font-weight:600;color:#1C1B1A;line-height:1.35">Túi giấy kraft</p><p style="margin:2px 0 0;font-size:11px;color:#9B968D">Từ 300 túi</p></div>
+          </div>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:16px">
+          <div class="dv-card" style="width:300px;background:#FBFAF7;padding:16px">
+            <p style="margin:0 0 12px;font-family:ui-monospace,Menlo,monospace;font-size:10px;color:#8A857C">trạng thái loading — skeleton</p>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+              <div><div style="height:100px;border-radius:2px;background:#ECE9E3"></div><div style="height:12px;width:80%;border-radius:4px;background:#ECE9E3;margin-top:8px"></div><div style="height:10px;width:50%;border-radius:4px;background:#F1EFEA;margin-top:6px"></div></div>
+              <div><div style="height:100px;border-radius:2px;background:#ECE9E3"></div><div style="height:12px;width:70%;border-radius:4px;background:#ECE9E3;margin-top:8px"></div><div style="height:10px;width:55%;border-radius:4px;background:#F1EFEA;margin-top:6px"></div></div>
+            </div>
+            <p style="margin:12px 0 0;font-size:10.5px;line-height:1.5;color:#9B968D">Nhấp nháy nhẹ (pulse), giữ đúng tỉ lệ card thật để không giật layout.</p>
+          </div>
+          <div class="dv-card" style="width:300px;background:#FBFAF7;padding:16px">
+            <p style="margin:0 0 12px;font-family:ui-monospace,Menlo,monospace;font-size:10px;color:#8A857C">empty state — chưa có kết quả</p>
+            <div style="text-align:center;padding:22px 12px">
+              <div style="width:56px;height:56px;border-radius:99px;background:#F1EFEA;margin:0 auto 12px;display:flex;align-items:center;justify-content:center;font-size:22px;color:#9B968D">⌕</div>
+              <p style="margin:0 0 4px;font-family:Lora,serif;font-size:16px;font-weight:600;color:#1C1B1A">Không tìm thấy sản phẩm</p>
+              <p style="margin:0 0 16px;font-size:12.5px;line-height:1.6;color:#6E6A63">Thử từ khóa khác, hoặc nhắn Zalo — chúng tôi in được nhiều hơn những gì có trên web.</p>
+              <div style="display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 18px;background:#0068FF;border-radius:99px"><div style="width:20px;height:20px;background:#fff;border-radius:99px;display:flex;align-items:center;justify-content:center;color:#0068FF;font-weight:700;font-size:11px">Z</div><span style="color:#fff;font-size:13px;font-weight:700">Hỏi qua Zalo</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ 2d: Trang chủ desktop ============ -->
+    <div class="dv-opt" id="2d">
+      <div class="dv-olabel"><a class="dv-oid" href="#2d">2d</a>Trang chủ — desktop</div>
+      <div class="dv-card" style="width:1200px;background:#FBFAF7">
+        <div style="display:flex;align-items:center;justify-content:space-between;height:66px;padding:0 36px;border-bottom:1px solid #E7E4DE">
+          <span style="font-family:Lora,serif;font-weight:600;font-size:19px;color:#1C1B1A">Hoàng Dung<span style="color:#24406B">.</span></span>
+          <div style="display:flex;align-items:center;gap:26px;font-size:13.5px;color:#4A4741"><span style="color:#24406B;font-weight:600;border-bottom:2px solid #24406B;padding-bottom:2px">Trang chủ</span><span>Sản phẩm</span><span>Blog</span><span>Giới thiệu</span><span>Đối tác</span></div>
+          <div style="display:flex;align-items:center;gap:18px"><span style="font-size:12px;font-weight:600;color:#1C1B1A">VI <span style="color:#C9C4BB">/</span> <span style="color:#9B968D">EN</span></span><div style="display:flex;align-items:center;gap:8px;height:42px;padding:0 18px;background:#0068FF;border-radius:99px"><div style="width:20px;height:20px;background:#fff;border-radius:99px;display:flex;align-items:center;justify-content:center;color:#0068FF;font-weight:700;font-size:11px">Z</div><span style="color:#fff;font-size:13px;font-weight:700">Báo giá Zalo</span></div></div>
+        </div>
+        <!-- hero -->
+        <div style="display:grid;grid-template-columns:1fr 1.1fr;gap:0;align-items:stretch">
+          <div style="padding:70px 48px 70px 36px;display:flex;flex-direction:column;justify-content:center">
+            <p style="margin:0 0 14px;font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#24406B">Photocopy &amp; in ấn · từ 2006</p>
+            <h1 style="margin:0 0 18px;font-family:Lora,serif;font-size:44px;line-height:1.15;font-weight:600;color:#1C1B1A;text-wrap:pretty">In ấn chỉn chu cho doanh nghiệp của bạn</h1>
+            <p style="margin:0 0 28px;font-size:15px;line-height:1.75;color:#6E6A63;max-width:420px;text-wrap:pretty">Danh thiếp, catalogue, tờ rơi, hộp &amp; túi giấy, tem nhãn — 20 năm làm nghề, tư vấn chất liệu tận tình, giao đúng hẹn.</p>
+            <div style="display:flex;gap:12px;align-items:center">
+              <div style="display:inline-flex;align-items:center;gap:9px;height:52px;padding:0 24px;background:#0068FF;border-radius:99px;box-shadow:0 8px 20px rgba(0,104,255,.22)"><div style="width:22px;height:22px;background:#fff;border-radius:99px;display:flex;align-items:center;justify-content:center;color:#0068FF;font-weight:700;font-size:12px">Z</div><span style="color:#fff;font-size:14.5px;font-weight:700">Báo giá qua Zalo</span></div>
+              <div style="display:inline-flex;align-items:center;height:52px;padding:0 24px;border:1.5px solid #1C1B1A;border-radius:99px"><span style="color:#1C1B1A;font-size:14.5px;font-weight:600">Xem sản phẩm</span></div>
+            </div>
+          </div>
+          <div style="background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 12px,#E9E6E0 12px,#E9E6E0 24px);display:flex;align-items:center;justify-content:center;min-height:420px"><span style="font-family:ui-monospace,Menlo,monospace;font-size:11px;color:#8A857C;background:#FFFFFFCC;padding:4px 8px;border-radius:4px">ảnh xưởng in / sản phẩm hero — full-bleed</span></div>
+        </div>
+        <!-- trust band -->
+        <div style="display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #E7E4DE;border-bottom:1px solid #E7E4DE">
+          <div style="padding:28px 36px;border-right:1px solid #E7E4DE"><p style="margin:0;font-family:Lora,serif;font-size:34px;font-weight:600;color:#1C1B1A">20 năm</p><p style="margin:4px 0 0;font-size:12.5px;color:#6E6A63">kinh nghiệm in ấn &amp; gia công</p></div>
+          <div style="padding:28px 36px;border-right:1px solid #E7E4DE"><p style="margin:0;font-family:Lora,serif;font-size:34px;font-weight:600;color:#1C1B1A">200+</p><p style="margin:4px 0 0;font-size:12.5px;color:#6E6A63">doanh nghiệp đã hợp tác <span style="font-family:ui-monospace,Menlo,monospace;font-size:10px;color:#C9C4BB">(thay số thật)</span></p></div>
+          <div style="padding:28px 36px"><p style="margin:0;font-family:Lora,serif;font-size:34px;font-weight:600;color:#1C1B1A">24h</p><p style="margin:4px 0 0;font-size:12.5px;color:#6E6A63">in nhanh với ấn phẩm phổ thông</p></div>
+        </div>
+        <!-- featured -->
+        <div style="padding:52px 36px 0">
+          <div style="display:flex;justify-content:space-between;align-items:baseline"><h2 style="margin:0;font-family:Lora,serif;font-size:26px;font-weight:600;color:#1C1B1A">Sản phẩm nổi bật</h2><span style="font-size:13px;font-weight:600;color:#24406B">Tất cả sản phẩm →</span></div>
+          <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:24px;padding-top:22px">
+            <div><div style="height:230px;border-radius:2px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 10px,#E9E6E0 10px,#E9E6E0 20px)"></div><p style="margin:10px 0 0;font-size:10px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#9B968D">Danh thiếp</p><p style="margin:4px 0 0;font-family:Lora,serif;font-size:17px;font-weight:600;color:#1C1B1A">Danh thiếp ép kim</p></div>
+            <div><div style="height:230px;border-radius:2px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 10px,#E9E6E0 10px,#E9E6E0 20px)"></div><p style="margin:10px 0 0;font-size:10px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#9B968D">Catalogue</p><p style="margin:4px 0 0;font-family:Lora,serif;font-size:17px;font-weight:600;color:#1C1B1A">Catalogue A4 keo gáy</p></div>
+            <div><div style="height:230px;border-radius:2px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 10px,#E9E6E0 10px,#E9E6E0 20px)"></div><p style="margin:10px 0 0;font-size:10px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#9B968D">Hộp giấy</p><p style="margin:4px 0 0;font-family:Lora,serif;font-size:17px;font-weight:600;color:#1C1B1A">Hộp cứng nắp âm dương</p></div>
+          </div>
+        </div>
+        <!-- categories -->
+        <div style="padding:48px 36px 0">
+          <h2 style="margin:0 0 18px;font-family:Lora,serif;font-size:26px;font-weight:600;color:#1C1B1A">Danh mục ấn phẩm</h2>
+          <div style="display:grid;grid-template-columns:repeat(6,1fr);gap:14px">
+            <div style="background:#FFFFFF;border:1px solid #E7E4DE;border-radius:12px;padding:16px 14px;text-align:center"><div style="height:56px;border-radius:2px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 8px,#E9E6E0 8px,#E9E6E0 16px);margin-bottom:10px"></div><p style="margin:0;font-size:12.5px;font-weight:600;color:#1C1B1A">Danh thiếp</p></div>
+            <div style="background:#FFFFFF;border:1px solid #E7E4DE;border-radius:12px;padding:16px 14px;text-align:center"><div style="height:56px;border-radius:2px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 8px,#E9E6E0 8px,#E9E6E0 16px);margin-bottom:10px"></div><p style="margin:0;font-size:12.5px;font-weight:600;color:#1C1B1A">Catalogue</p></div>
+            <div style="background:#FFFFFF;border:1px solid #E7E4DE;border-radius:12px;padding:16px 14px;text-align:center"><div style="height:56px;border-radius:2px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 8px,#E9E6E0 8px,#E9E6E0 16px);margin-bottom:10px"></div><p style="margin:0;font-size:12.5px;font-weight:600;color:#1C1B1A">Tờ rơi</p></div>
+            <div style="background:#FFFFFF;border:1px solid #E7E4DE;border-radius:12px;padding:16px 14px;text-align:center"><div style="height:56px;border-radius:2px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 8px,#E9E6E0 8px,#E9E6E0 16px);margin-bottom:10px"></div><p style="margin:0;font-size:12.5px;font-weight:600;color:#1C1B1A">Hộp giấy</p></div>
+            <div style="background:#FFFFFF;border:1px solid #E7E4DE;border-radius:12px;padding:16px 14px;text-align:center"><div style="height:56px;border-radius:2px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 8px,#E9E6E0 8px,#E9E6E0 16px);margin-bottom:10px"></div><p style="margin:0;font-size:12.5px;font-weight:600;color:#1C1B1A">Túi giấy</p></div>
+            <div style="background:#FFFFFF;border:1px solid #E7E4DE;border-radius:12px;padding:16px 14px;text-align:center"><div style="height:56px;border-radius:2px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 8px,#E9E6E0 8px,#E9E6E0 16px);margin-bottom:10px"></div><p style="margin:0;font-size:12.5px;font-weight:600;color:#1C1B1A">Tem nhãn</p></div>
+          </div>
+        </div>
+        <!-- CTA band -->
+        <div style="margin:52px 36px 0;background:#24406B;border-radius:12px;padding:40px 44px;display:flex;justify-content:space-between;align-items:center;gap:24px">
+          <div><h2 style="margin:0 0 6px;font-family:Lora,serif;font-size:24px;font-weight:600;color:#FBFAF7">Chưa biết chọn chất liệu nào?</h2><p style="margin:0;font-size:13.5px;color:#AEBDD4">Gửi mẫu hoặc ý tưởng qua Zalo — chúng tôi tư vấn miễn phí trong giờ làm việc.</p></div>
+          <div style="flex:none;display:inline-flex;align-items:center;gap:9px;height:52px;padding:0 24px;background:#0068FF;border-radius:99px"><div style="width:22px;height:22px;background:#fff;border-radius:99px;display:flex;align-items:center;justify-content:center;color:#0068FF;font-weight:700;font-size:12px">Z</div><span style="color:#fff;font-size:14.5px;font-weight:700">Nhắn Zalo ngay</span></div>
+        </div>
+        <!-- footer -->
+        <div style="margin-top:52px;background:#1C1B1A;padding:40px 36px;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px">
+          <div><span style="font-family:Lora,serif;font-weight:600;font-size:19px;color:#FBFAF7">Hoàng Dung<span style="color:#7E93B5">.</span></span><p style="margin:10px 0 0;font-size:12.5px;line-height:1.7;color:#9B968D;max-width:300px">Photocopy &amp; in ấn Hoàng Dung — 20 năm đồng hành cùng doanh nghiệp.</p></div>
+          <div><p style="margin:0 0 10px;font-size:10.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#6E6A63">Liên hệ</p><p style="margin:0 0 6px;font-size:12.5px;color:#C9C4BB">0xx xxx xxxx</p><p style="margin:0;font-size:12.5px;color:#C9C4BB">hoangdung@email.com</p></div>
+          <div><p style="margin:0 0 10px;font-size:10.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#6E6A63">Giờ làm việc</p><p style="margin:0;font-size:12.5px;color:#C9C4BB">T2–T7: 7:30 – 18:00</p></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ 2e: Trang chủ mobile ============ -->
+    <div class="dv-opt" id="2e">
+      <div class="dv-olabel"><a class="dv-oid" href="#2e">2e</a>Trang chủ — mobile</div>
+      <div class="dv-card" style="width:390px;background:#FBFAF7">
+        <div style="display:flex;align-items:center;justify-content:space-between;height:56px;padding:0 16px"><span style="font-family:Lora,serif;font-weight:600;font-size:17px;color:#1C1B1A">Hoàng Dung<span style="color:#24406B">.</span></span><div style="display:flex;align-items:center;gap:14px"><span style="font-size:11.5px;font-weight:600;color:#1C1B1A">VI <span style="color:#C9C4BB">/</span> <span style="color:#9B968D">EN</span></span><div style="display:flex;flex-direction:column;gap:4px;padding:6px 2px"><span style="width:18px;height:1.5px;background:#1C1B1A"></span><span style="width:18px;height:1.5px;background:#1C1B1A"></span></div></div></div>
+        <div style="height:230px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 12px,#E9E6E0 12px,#E9E6E0 24px);display:flex;align-items:center;justify-content:center"><span style="font-family:ui-monospace,Menlo,monospace;font-size:11px;color:#8A857C;background:#FFFFFFCC;padding:4px 8px;border-radius:4px">ảnh hero full-bleed</span></div>
+        <div style="padding:22px 20px 0">
+          <p style="margin:0 0 10px;font-size:10.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#24406B">Photocopy &amp; in ấn · từ 2006</p>
+          <h1 style="margin:0 0 12px;font-family:Lora,serif;font-size:28px;line-height:1.2;font-weight:600;color:#1C1B1A;text-wrap:pretty">In ấn chỉn chu cho doanh nghiệp của bạn</h1>
+          <p style="margin:0 0 18px;font-size:13.5px;line-height:1.7;color:#6E6A63;text-wrap:pretty">Danh thiếp, catalogue, tờ rơi, hộp &amp; túi giấy, tem nhãn — 20 năm làm nghề, giao đúng hẹn.</p>
+          <div style="display:flex;flex-direction:column;gap:10px">
+            <div style="display:flex;align-items:center;gap:9px;height:52px;background:#0068FF;border-radius:99px;justify-content:center;box-shadow:0 8px 20px rgba(0,104,255,.22)"><div style="width:22px;height:22px;background:#fff;border-radius:99px;display:flex;align-items:center;justify-content:center;color:#0068FF;font-weight:700;font-size:12px">Z</div><span style="color:#fff;font-size:14.5px;font-weight:700">Báo giá qua Zalo</span></div>
+            <div style="display:flex;align-items:center;height:50px;border:1.5px solid #1C1B1A;border-radius:99px;justify-content:center"><span style="color:#1C1B1A;font-size:14px;font-weight:600">Xem sản phẩm</span></div>
+          </div>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(3,1fr);margin:24px 20px 0;border-top:1px solid #E7E4DE;border-bottom:1px solid #E7E4DE">
+          <div style="padding:16px 6px;text-align:center;border-right:1px solid #E7E4DE"><p style="margin:0;font-family:Lora,serif;font-size:20px;font-weight:600;color:#1C1B1A">20 năm</p><p style="margin:2px 0 0;font-size:10px;color:#6E6A63">kinh nghiệm</p></div>
+          <div style="padding:16px 6px;text-align:center;border-right:1px solid #E7E4DE"><p style="margin:0;font-family:Lora,serif;font-size:20px;font-weight:600;color:#1C1B1A">200+</p><p style="margin:2px 0 0;font-size:10px;color:#6E6A63">đối tác</p></div>
+          <div style="padding:16px 6px;text-align:center"><p style="margin:0;font-family:Lora,serif;font-size:20px;font-weight:600;color:#1C1B1A">24h</p><p style="margin:2px 0 0;font-size:10px;color:#6E6A63">in nhanh</p></div>
+        </div>
+        <div style="padding:24px 20px 0">
+          <div style="display:flex;justify-content:space-between;align-items:baseline"><h2 style="margin:0;font-family:Lora,serif;font-size:19px;font-weight:600;color:#1C1B1A">Sản phẩm nổi bật</h2><span style="font-size:12px;font-weight:600;color:#24406B">Tất cả →</span></div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;padding-top:14px">
+            <div><div style="height:120px;border-radius:2px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 10px,#E9E6E0 10px,#E9E6E0 20px)"></div><p style="margin:8px 0 0;font-family:Lora,serif;font-size:13.5px;font-weight:600;color:#1C1B1A">Danh thiếp ép kim</p></div>
+            <div><div style="height:120px;border-radius:2px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 10px,#E9E6E0 10px,#E9E6E0 20px)"></div><p style="margin:8px 0 0;font-family:Lora,serif;font-size:13.5px;font-weight:600;color:#1C1B1A">Catalogue A4</p></div>
+          </div>
+        </div>
+        <div style="margin:24px 16px 20px;background:#24406B;border-radius:12px;padding:22px 20px;text-align:center">
+          <h2 style="margin:0 0 6px;font-family:Lora,serif;font-size:18px;font-weight:600;color:#FBFAF7">Chưa biết chọn chất liệu nào?</h2>
+          <p style="margin:0 0 14px;font-size:12px;line-height:1.6;color:#AEBDD4">Gửi mẫu qua Zalo — tư vấn miễn phí.</p>
+          <div style="display:inline-flex;align-items:center;gap:8px;height:46px;padding:0 20px;background:#0068FF;border-radius:99px"><div style="width:20px;height:20px;background:#fff;border-radius:99px;display:flex;align-items:center;justify-content:center;color:#0068FF;font-weight:700;font-size:11px">Z</div><span style="color:#fff;font-size:13px;font-weight:700">Nhắn Zalo ngay</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ 2f: Blog list desktop ============ -->
+    <div class="dv-opt" id="2f">
+      <div class="dv-olabel"><a class="dv-oid" href="#2f">2f</a>Blog — danh sách (desktop)</div>
+      <div class="dv-card" style="width:1200px;background:#FBFAF7">
+        <div style="display:flex;align-items:center;justify-content:space-between;height:66px;padding:0 36px;border-bottom:1px solid #E7E4DE">
+          <span style="font-family:Lora,serif;font-weight:600;font-size:19px;color:#1C1B1A">Hoàng Dung<span style="color:#24406B">.</span></span>
+          <div style="display:flex;align-items:center;gap:26px;font-size:13.5px;color:#4A4741"><span>Trang chủ</span><span>Sản phẩm</span><span style="color:#24406B;font-weight:600;border-bottom:2px solid #24406B;padding-bottom:2px">Blog</span><span>Giới thiệu</span><span>Đối tác</span></div>
+          <div style="display:flex;align-items:center;gap:18px"><span style="font-size:12px;font-weight:600;color:#1C1B1A">VI <span style="color:#C9C4BB">/</span> <span style="color:#9B968D">EN</span></span><div style="display:flex;align-items:center;gap:8px;height:42px;padding:0 18px;background:#0068FF;border-radius:99px"><div style="width:20px;height:20px;background:#fff;border-radius:99px;display:flex;align-items:center;justify-content:center;color:#0068FF;font-weight:700;font-size:11px">Z</div><span style="color:#fff;font-size:13px;font-weight:700">Báo giá Zalo</span></div></div>
+        </div>
+        <div style="padding:40px 36px 0"><p style="margin:0 0 6px;font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#24406B">Blog</p><h1 style="margin:0;font-family:Lora,serif;font-size:32px;font-weight:600;color:#1C1B1A">Kiến thức in ấn</h1></div>
+        <!-- featured post -->
+        <div style="display:grid;grid-template-columns:1.2fr 1fr;gap:32px;padding:26px 36px 0;align-items:center">
+          <div style="height:300px;border-radius:2px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 12px,#E9E6E0 12px,#E9E6E0 24px);display:flex;align-items:center;justify-content:center"><span style="font-family:ui-monospace,Menlo,monospace;font-size:11px;color:#8A857C">ảnh bài nổi bật</span></div>
+          <div>
+            <p style="margin:0 0 8px;font-size:11px;color:#9B968D">Chất liệu · 12/06/2026</p>
+            <h2 style="margin:0 0 10px;font-family:Lora,serif;font-size:26px;line-height:1.3;font-weight:600;color:#1C1B1A;text-wrap:pretty">Chọn định lượng giấy thế nào cho danh thiếp?</h2>
+            <p style="margin:0 0 16px;font-size:13.5px;line-height:1.75;color:#6E6A63">250, 300 hay 350gsm — mỗi định lượng cho cảm giác cầm khác nhau. Bài viết giúp bạn chọn đúng cho ngân sách.</p>
+            <span style="font-size:13px;font-weight:600;color:#24406B">Đọc tiếp →</span>
+          </div>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:24px;padding:40px 36px 44px">
+          <div><div style="height:170px;border-radius:2px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 10px,#E9E6E0 10px,#E9E6E0 20px)"></div><p style="margin:10px 0 4px;font-size:11px;color:#9B968D">Kỹ thuật · 02/06/2026</p><p style="margin:0;font-family:Lora,serif;font-size:16.5px;line-height:1.4;font-weight:600;color:#1C1B1A">Cán mờ hay cán bóng: khi nào dùng gì?</p></div>
+          <div><div style="height:170px;border-radius:2px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 10px,#E9E6E0 10px,#E9E6E0 20px)"></div><p style="margin:10px 0 4px;font-size:11px;color:#9B968D">Quy trình · 24/05/2026</p><p style="margin:0;font-family:Lora,serif;font-size:16.5px;line-height:1.4;font-weight:600;color:#1C1B1A">Chuẩn bị file in offset: checklist 5 bước</p></div>
+          <div><div style="height:170px;border-radius:2px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 10px,#E9E6E0 10px,#E9E6E0 20px)"></div><p style="margin:10px 0 4px;font-size:11px;color:#9B968D">Chất liệu · 10/05/2026</p><p style="margin:0;font-family:Lora,serif;font-size:16.5px;line-height:1.4;font-weight:600;color:#1C1B1A">Giấy mỹ thuật: 6 loại phổ biến ở Việt Nam</p></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ 2g: Blog detail mobile ============ -->
+    <div class="dv-opt" id="2g">
+      <div class="dv-olabel"><a class="dv-oid" href="#2g">2g</a>Blog — chi tiết bài (mobile; desktop = cột 720px căn giữa)</div>
+      <div class="dv-card" style="width:390px;background:#FBFAF7">
+        <div style="display:flex;align-items:center;justify-content:space-between;height:56px;padding:0 16px"><span style="font-family:Lora,serif;font-weight:600;font-size:17px;color:#1C1B1A">Hoàng Dung<span style="color:#24406B">.</span></span><div style="display:flex;align-items:center;gap:14px"><span style="font-size:11.5px;font-weight:600;color:#1C1B1A">VI <span style="color:#C9C4BB">/</span> <span style="color:#9B968D">EN</span></span><div style="display:flex;flex-direction:column;gap:4px;padding:6px 2px"><span style="width:18px;height:1.5px;background:#1C1B1A"></span><span style="width:18px;height:1.5px;background:#1C1B1A"></span></div></div></div>
+        <div style="padding:14px 20px 0">
+          <p style="margin:0 0 8px;font-size:11px;color:#9B968D">Chất liệu · 12/06/2026 · 5 phút đọc</p>
+          <h1 style="margin:0 0 14px;font-family:Lora,serif;font-size:24px;line-height:1.3;font-weight:600;color:#1C1B1A;text-wrap:pretty">Chọn định lượng giấy thế nào cho danh thiếp?</h1>
+        </div>
+        <div style="height:200px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 12px,#E9E6E0 12px,#E9E6E0 24px);display:flex;align-items:center;justify-content:center"><span style="font-family:ui-monospace,Menlo,monospace;font-size:11px;color:#8A857C">ảnh cover full-bleed</span></div>
+        <div style="padding:20px 20px 0">
+          <p style="margin:0 0 16px;font-size:14px;line-height:1.85;color:#4A4741;text-wrap:pretty">Định lượng (gsm) quyết định độ cứng cáp và cảm giác cầm của danh thiếp. Với đa số doanh nghiệp, 300gsm là điểm cân bằng giữa chi phí và chất lượng.</p>
+          <h2 style="margin:0 0 8px;font-family:Lora,serif;font-size:18px;font-weight:600;color:#1C1B1A">Khi nào nên lên 350gsm?</h2>
+          <p style="margin:0 0 16px;font-size:14px;line-height:1.85;color:#4A4741;text-wrap:pretty">Khi bạn muốn ép kim, dập nổi hoặc cán màng đặc biệt — giấy dày giữ chi tiết gia công tốt hơn hẳn.</p>
+          <div style="text-align:center;padding:4px 16px 20px"><p style="margin:0;font-family:Lora,serif;font-size:16.5px;line-height:1.6;color:#1C1B1A;font-style:italic">“Giấy tốt không cứu được thiết kế xấu, nhưng giấy xấu chắc chắn làm hỏng thiết kế đẹp.”</p></div>
+        </div>
+        <div style="margin:6px 16px 20px;background:#FFFFFF;border:1px solid #E7E4DE;border-radius:12px;padding:16px;display:flex;align-items:center;gap:12px">
+          <div style="flex:1"><p style="margin:0 0 2px;font-size:13px;font-weight:700;color:#1C1B1A">Cần tư vấn chất liệu?</p><p style="margin:0;font-size:11.5px;color:#6E6A63">Gửi thiết kế qua Zalo, nhận báo giá nhanh.</p></div>
+          <div style="flex:none;display:inline-flex;align-items:center;gap:7px;height:44px;padding:0 16px;background:#0068FF;border-radius:99px"><div style="width:18px;height:18px;background:#fff;border-radius:99px;display:flex;align-items:center;justify-content:center;color:#0068FF;font-weight:700;font-size:10px">Z</div><span style="color:#fff;font-size:12.5px;font-weight:700">Zalo</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ 2h: Giới thiệu desktop ============ -->
+    <div class="dv-opt" id="2h">
+      <div class="dv-olabel"><a class="dv-oid" href="#2h">2h</a>Giới thiệu — desktop</div>
+      <div class="dv-card" style="width:1200px;background:#FBFAF7">
+        <div style="display:flex;align-items:center;justify-content:space-between;height:66px;padding:0 36px;border-bottom:1px solid #E7E4DE">
+          <span style="font-family:Lora,serif;font-weight:600;font-size:19px;color:#1C1B1A">Hoàng Dung<span style="color:#24406B">.</span></span>
+          <div style="display:flex;align-items:center;gap:26px;font-size:13.5px;color:#4A4741"><span>Trang chủ</span><span>Sản phẩm</span><span>Blog</span><span style="color:#24406B;font-weight:600;border-bottom:2px solid #24406B;padding-bottom:2px">Giới thiệu</span><span>Đối tác</span></div>
+          <div style="display:flex;align-items:center;gap:18px"><span style="font-size:12px;font-weight:600;color:#1C1B1A">VI <span style="color:#C9C4BB">/</span> <span style="color:#9B968D">EN</span></span><div style="display:flex;align-items:center;gap:8px;height:42px;padding:0 18px;background:#0068FF;border-radius:99px"><div style="width:20px;height:20px;background:#fff;border-radius:99px;display:flex;align-items:center;justify-content:center;color:#0068FF;font-weight:700;font-size:11px">Z</div><span style="color:#fff;font-size:13px;font-weight:700">Báo giá Zalo</span></div></div>
+        </div>
+        <div style="max-width:760px;margin:0 auto;padding:56px 0 0;text-align:center">
+          <p style="margin:0 0 12px;font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#24406B">Giới thiệu</p>
+          <h1 style="margin:0 0 18px;font-family:Lora,serif;font-size:38px;line-height:1.2;font-weight:600;color:#1C1B1A;text-wrap:pretty">Một xưởng in gia đình, làm nghề từ 2006</h1>
+          <p style="margin:0;font-size:15px;line-height:1.8;color:#6E6A63;text-wrap:pretty">Bắt đầu từ một cửa hàng photocopy nhỏ, Hoàng Dung nay phục vụ hàng trăm doanh nghiệp với đủ dịch vụ in offset, in nhanh và gia công sau in. Chúng tôi tin chất lượng nằm ở từng chi tiết nhỏ.</p>
+        </div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:24px;padding:40px 36px 0">
+          <div style="height:280px;border-radius:2px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 12px,#E9E6E0 12px,#E9E6E0 24px);display:flex;align-items:center;justify-content:center"><span style="font-family:ui-monospace,Menlo,monospace;font-size:11px;color:#8A857C">ảnh xưởng in</span></div>
+          <div style="height:280px;border-radius:2px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 12px,#E9E6E0 12px,#E9E6E0 24px);display:flex;align-items:center;justify-content:center"><span style="font-family:ui-monospace,Menlo,monospace;font-size:11px;color:#8A857C">ảnh đội ngũ / máy in</span></div>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:24px;max-width:900px;margin:0 auto;padding:44px 36px 52px">
+          <div style="text-align:center"><p style="margin:0 0 6px;font-family:Lora,serif;font-size:20px;font-weight:600;color:#1C1B1A">Tư vấn thật</p><p style="margin:0;font-size:13px;line-height:1.7;color:#6E6A63">Nói rõ chất liệu nào đáng tiền, chất liệu nào không cần thiết.</p></div>
+          <div style="text-align:center"><p style="margin:0 0 6px;font-family:Lora,serif;font-size:20px;font-weight:600;color:#1C1B1A">Giao đúng hẹn</p><p style="margin:0;font-size:13px;line-height:1.7;color:#6E6A63">Cam kết tiến độ ngay khi chốt đơn, báo sớm nếu có thay đổi.</p></div>
+          <div style="text-align:center"><p style="margin:0 0 6px;font-family:Lora,serif;font-size:20px;font-weight:600;color:#1C1B1A">Đồng hành lâu dài</p><p style="margin:0;font-size:13px;line-height:1.7;color:#6E6A63">Lưu hồ sơ in của từng khách để lần sau đặt lại chỉ mất một tin nhắn.</p></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ 2i: Đối tác desktop ============ -->
+    <div class="dv-opt" id="2i">
+      <div class="dv-olabel"><a class="dv-oid" href="#2i">2i</a>Đối tác — desktop, lưới logo + dự án đã in</div>
+      <div class="dv-card" style="width:1200px;background:#FBFAF7">
+        <div style="display:flex;align-items:center;justify-content:space-between;height:66px;padding:0 36px;border-bottom:1px solid #E7E4DE">
+          <span style="font-family:Lora,serif;font-weight:600;font-size:19px;color:#1C1B1A">Hoàng Dung<span style="color:#24406B">.</span></span>
+          <div style="display:flex;align-items:center;gap:26px;font-size:13.5px;color:#4A4741"><span>Trang chủ</span><span>Sản phẩm</span><span>Blog</span><span>Giới thiệu</span><span style="color:#24406B;font-weight:600;border-bottom:2px solid #24406B;padding-bottom:2px">Đối tác</span></div>
+          <div style="display:flex;align-items:center;gap:18px"><span style="font-size:12px;font-weight:600;color:#1C1B1A">VI <span style="color:#C9C4BB">/</span> <span style="color:#9B968D">EN</span></span><div style="display:flex;align-items:center;gap:8px;height:42px;padding:0 18px;background:#0068FF;border-radius:99px"><div style="width:20px;height:20px;background:#fff;border-radius:99px;display:flex;align-items:center;justify-content:center;color:#0068FF;font-weight:700;font-size:11px">Z</div><span style="color:#fff;font-size:13px;font-weight:700">Báo giá Zalo</span></div></div>
+        </div>
+        <div style="padding:40px 36px 0"><p style="margin:0 0 6px;font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#24406B">Đối tác</p><h1 style="margin:0 0 8px;font-family:Lora,serif;font-size:32px;font-weight:600;color:#1C1B1A">200+ doanh nghiệp đã tin tưởng</h1><p style="margin:0;font-size:14px;color:#6E6A63">Một số đối tác tiêu biểu và ấn phẩm chúng tôi đã thực hiện.</p></div>
+        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:24px;padding:28px 36px 48px">
+          <div style="background:#FFFFFF;border:1px solid #E7E4DE;border-radius:12px;padding:24px"><div style="height:52px;width:120px;border-radius:4px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 8px,#E9E6E0 8px,#E9E6E0 16px);display:flex;align-items:center;justify-content:center;margin-bottom:14px"><span style="font-family:ui-monospace,Menlo,monospace;font-size:9px;color:#8A857C">logo</span></div><p style="margin:0 0 4px;font-family:Lora,serif;font-size:16px;font-weight:600;color:#1C1B1A">Chuỗi cà phê ABC</p><p style="margin:0;font-size:12.5px;line-height:1.65;color:#6E6A63">In 12.000 tem nhãn ly + túi giấy kraft cho 8 chi nhánh, giao hàng tháng.</p></div>
+          <div style="background:#FFFFFF;border:1px solid #E7E4DE;border-radius:12px;padding:24px"><div style="height:52px;width:120px;border-radius:4px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 8px,#E9E6E0 8px,#E9E6E0 16px);display:flex;align-items:center;justify-content:center;margin-bottom:14px"><span style="font-family:ui-monospace,Menlo,monospace;font-size:9px;color:#8A857C">logo</span></div><p style="margin:0 0 4px;font-family:Lora,serif;font-size:16px;font-weight:600;color:#1C1B1A">Công ty nội thất XYZ</p><p style="margin:0;font-size:12.5px;line-height:1.65;color:#6E6A63">Catalogue 48 trang cán mờ, bìa mỹ thuật ép kim — 2.000 cuốn/quý.</p></div>
+          <div style="background:#FFFFFF;border:1px solid #E7E4DE;border-radius:12px;padding:24px"><div style="height:52px;width:120px;border-radius:4px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 8px,#E9E6E0 8px,#E9E6E0 16px);display:flex;align-items:center;justify-content:center;margin-bottom:14px"><span style="font-family:ui-monospace,Menlo,monospace;font-size:9px;color:#8A857C">logo</span></div><p style="margin:0 0 4px;font-family:Lora,serif;font-size:16px;font-weight:600;color:#1C1B1A">Phòng khám DEF</p><p style="margin:0;font-size:12.5px;line-height:1.65;color:#6E6A63">Bộ nhận diện in: danh thiếp, kẹp hồ sơ, tờ rơi hướng dẫn bệnh nhân.</p></div>
+          <div style="background:#FFFFFF;border:1px solid #E7E4DE;border-radius:12px;padding:24px"><div style="height:52px;width:120px;border-radius:4px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 8px,#E9E6E0 8px,#E9E6E0 16px);display:flex;align-items:center;justify-content:center;margin-bottom:14px"><span style="font-family:ui-monospace,Menlo,monospace;font-size:9px;color:#8A857C">logo</span></div><p style="margin:0 0 4px;font-family:Lora,serif;font-size:16px;font-weight:600;color:#1C1B1A">Thương hiệu mỹ phẩm GHI</p><p style="margin:0;font-size:12.5px;line-height:1.65;color:#6E6A63">Hộp cứng nắp âm dương + tem niêm phong cho dòng quà tặng Tết.</p></div>
+          <div style="background:#FFFFFF;border:1px solid #E7E4DE;border-radius:12px;padding:24px"><div style="height:52px;width:120px;border-radius:4px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 8px,#E9E6E0 8px,#E9E6E0 16px);display:flex;align-items:center;justify-content:center;margin-bottom:14px"><span style="font-family:ui-monospace,Menlo,monospace;font-size:9px;color:#8A857C">logo</span></div><p style="margin:0 0 4px;font-family:Lora,serif;font-size:16px;font-weight:600;color:#1C1B1A">Trường mầm non JKL</p><p style="margin:0;font-size:12.5px;line-height:1.65;color:#6E6A63">Lịch để bàn, thiệp mời sự kiện và bộ sổ liên lạc in theo năm học.</p></div>
+          <div style="border:1.5px dashed #C9C4BB;border-radius:12px;padding:24px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center"><p style="margin:0 0 10px;font-size:13px;color:#6E6A63">Bạn muốn thành đối tác tiếp theo?</p><div style="display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 18px;background:#0068FF;border-radius:99px"><div style="width:20px;height:20px;background:#fff;border-radius:99px;display:flex;align-items:center;justify-content:center;color:#0068FF;font-weight:700;font-size:11px">Z</div><span style="color:#fff;font-size:13px;font-weight:700">Nhắn Zalo</span></div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ 2j: Admin dashboard ============ -->
+    <div class="dv-opt" id="2j">
+      <div class="dv-olabel"><a class="dv-oid" href="#2j">2j</a>Admin — dashboard (desktop; không serif, nền xám làm việc)</div>
+      <div class="dv-card" style="width:1200px;background:#F4F3F0;display:grid;grid-template-columns:220px 1fr">
+        <!-- sidebar -->
+        <div style="background:#1C1B1A;padding:20px 14px;display:flex;flex-direction:column;gap:4px;min-height:640px">
+          <div style="display:flex;align-items:center;gap:9px;padding:6px 10px 20px"><div style="width:28px;height:28px;background:#24406B;border-radius:6px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:12px">HD</div><span style="font-weight:700;font-size:13.5px;color:#FBFAF7">Quản trị</span></div>
+          <div style="display:flex;align-items:center;gap:10px;height:42px;padding:0 12px;border-radius:8px;background:#3B3936;color:#FBFAF7;font-size:13px;font-weight:600"><span style="width:16px;text-align:center">▦</span>Tổng quan</div>
+          <div style="display:flex;align-items:center;gap:10px;height:42px;padding:0 12px;border-radius:8px;color:#9B968D;font-size:13px"><span style="width:16px;text-align:center">▤</span>Sản phẩm</div>
+          <div style="display:flex;align-items:center;gap:10px;height:42px;padding:0 12px;border-radius:8px;color:#9B968D;font-size:13px"><span style="width:16px;text-align:center">✎</span>Blog</div>
+          <div style="display:flex;align-items:center;gap:10px;height:42px;padding:0 12px;border-radius:8px;color:#9B968D;font-size:13px"><span style="width:16px;text-align:center">◫</span>Đối tác</div>
+          <div style="margin-top:auto;display:flex;align-items:center;gap:10px;padding:10px 12px;border-top:1px solid #3B3936"><div style="width:28px;height:28px;border-radius:99px;background:#6E6A63;display:flex;align-items:center;justify-content:center;color:#fff;font-size:11px;font-weight:600">L</div><div><p style="margin:0;font-size:12px;font-weight:600;color:#FBFAF7">Chị Lan</p><p style="margin:0;font-size:10px;color:#9B968D">Biên tập viên</p></div></div>
+        </div>
+        <!-- main -->
+        <div style="padding:24px 28px">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:22px">
+            <h1 style="margin:0;font-size:20px;font-weight:700;color:#1C1B1A">Tổng quan</h1>
+            <div style="display:flex;align-items:center;gap:8px;height:44px;padding:0 18px;background:#24406B;border-radius:8px"><span style="color:#fff;font-size:13px;font-weight:600">+ Thêm sản phẩm</span></div>
+          </div>
+          <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:22px">
+            <div style="background:#FFFFFF;border:1px solid #E7E4DE;border-radius:12px;padding:16px 18px"><p style="margin:0 0 6px;font-size:11px;color:#9B968D;font-weight:600;text-transform:uppercase;letter-spacing:.06em">Sản phẩm</p><p style="margin:0;font-size:26px;font-weight:700;color:#1C1B1A">24</p><p style="margin:4px 0 0;font-size:11px;color:#6E6A63">3 bản nháp chưa đăng</p></div>
+            <div style="background:#FFFFFF;border:1px solid #E7E4DE;border-radius:12px;padding:16px 18px"><p style="margin:0 0 6px;font-size:11px;color:#9B968D;font-weight:600;text-transform:uppercase;letter-spacing:.06em">Bài blog</p><p style="margin:0;font-size:26px;font-weight:700;color:#1C1B1A">12</p><p style="margin:4px 0 0;font-size:11px;color:#6E6A63">Mới nhất: 12/06</p></div>
+            <div style="background:#FFFFFF;border:1px solid #E7E4DE;border-radius:12px;padding:16px 18px"><p style="margin:0 0 6px;font-size:11px;color:#9B968D;font-weight:600;text-transform:uppercase;letter-spacing:.06em">Đối tác</p><p style="margin:0;font-size:26px;font-weight:700;color:#1C1B1A">18</p><p style="margin:4px 0 0;font-size:11px;color:#6E6A63">2 chưa có mô tả</p></div>
+            <div style="background:#FFFFFF;border:1px solid #E7E4DE;border-radius:12px;padding:16px 18px"><p style="margin:0 0 6px;font-size:11px;color:#9B968D;font-weight:600;text-transform:uppercase;letter-spacing:.06em">Thiếu bản EN</p><p style="margin:0;font-size:26px;font-weight:700;color:#B4552D">5</p><p style="margin:4px 0 0;font-size:11px;color:#6E6A63">trang chưa dịch</p></div>
+          </div>
+          <div style="background:#FFFFFF;border:1px solid #E7E4DE;border-radius:12px;overflow:hidden">
+            <div style="display:flex;justify-content:space-between;align-items:center;padding:14px 18px;border-bottom:1px solid #EFEDE8"><p style="margin:0;font-size:13.5px;font-weight:700;color:#1C1B1A">Chỉnh sửa gần đây</p><span style="font-size:12px;font-weight:600;color:#24406B">Xem tất cả</span></div>
+            <div style="display:flex;align-items:center;gap:12px;padding:12px 18px;border-bottom:1px solid #EFEDE8"><div style="width:40px;height:32px;border-radius:4px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 6px,#E9E6E0 6px,#E9E6E0 12px)"></div><div style="flex:1"><p style="margin:0;font-size:13px;font-weight:600;color:#1C1B1A">Danh thiếp ép kim</p><p style="margin:0;font-size:11px;color:#9B968D">Sản phẩm · sửa 2 giờ trước · Chị Lan</p></div><span style="font-size:10.5px;font-weight:600;color:#1E7A46;background:#E7F3EC;padding:4px 10px;border-radius:99px">Đã đăng</span></div>
+            <div style="display:flex;align-items:center;gap:12px;padding:12px 18px;border-bottom:1px solid #EFEDE8"><div style="width:40px;height:32px;border-radius:4px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 6px,#E9E6E0 6px,#E9E6E0 12px)"></div><div style="flex:1"><p style="margin:0;font-size:13px;font-weight:600;color:#1C1B1A">Chọn định lượng giấy cho danh thiếp</p><p style="margin:0;font-size:11px;color:#9B968D">Blog · sửa hôm qua · Anh Minh</p></div><span style="font-size:10.5px;font-weight:600;color:#8A6D1E;background:#F6EFDC;padding:4px 10px;border-radius:99px">Bản nháp</span></div>
+            <div style="display:flex;align-items:center;gap:12px;padding:12px 18px"><div style="width:40px;height:32px;border-radius:4px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 6px,#E9E6E0 6px,#E9E6E0 12px)"></div><div style="flex:1"><p style="margin:0;font-size:13px;font-weight:600;color:#1C1B1A">Chuỗi cà phê ABC</p><p style="margin:0;font-size:11px;color:#9B968D">Đối tác · sửa 3 ngày trước · Chị Lan</p></div><span style="font-size:10.5px;font-weight:600;color:#1E7A46;background:#E7F3EC;padding:4px 10px;border-radius:99px">Đã đăng</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ 2k: Admin form + page builder ============ -->
+    <div class="dv-opt" id="2k">
+      <div class="dv-olabel"><a class="dv-oid" href="#2k">2k</a>Admin — form sản phẩm + page builder block cố định</div>
+      <div class="dv-card" style="width:1200px;background:#F4F3F0;display:grid;grid-template-columns:220px 1fr">
+        <div style="background:#1C1B1A;padding:20px 14px;display:flex;flex-direction:column;gap:4px">
+          <div style="display:flex;align-items:center;gap:9px;padding:6px 10px 20px"><div style="width:28px;height:28px;background:#24406B;border-radius:6px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:12px">HD</div><span style="font-weight:700;font-size:13.5px;color:#FBFAF7">Quản trị</span></div>
+          <div style="display:flex;align-items:center;gap:10px;height:42px;padding:0 12px;border-radius:8px;color:#9B968D;font-size:13px"><span style="width:16px;text-align:center">▦</span>Tổng quan</div>
+          <div style="display:flex;align-items:center;gap:10px;height:42px;padding:0 12px;border-radius:8px;background:#3B3936;color:#FBFAF7;font-size:13px;font-weight:600"><span style="width:16px;text-align:center">▤</span>Sản phẩm</div>
+          <div style="display:flex;align-items:center;gap:10px;height:42px;padding:0 12px;border-radius:8px;color:#9B968D;font-size:13px"><span style="width:16px;text-align:center">✎</span>Blog</div>
+          <div style="display:flex;align-items:center;gap:10px;height:42px;padding:0 12px;border-radius:8px;color:#9B968D;font-size:13px"><span style="width:16px;text-align:center">◫</span>Đối tác</div>
+        </div>
+        <div style="padding:24px 28px">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:18px">
+            <div><p style="margin:0 0 2px;font-size:11px;color:#9B968D">Sản phẩm / Chỉnh sửa</p><h1 style="margin:0;font-size:20px;font-weight:700;color:#1C1B1A">Danh thiếp ép kim</h1></div>
+            <div style="display:flex;gap:10px">
+              <div style="display:flex;border:1px solid #D8D4CC;border-radius:8px;overflow:hidden;font-size:12px;font-weight:600"><span style="padding:12px 14px;background:#24406B;color:#fff">Tiếng Việt</span><span style="padding:12px 14px;color:#6E6A63;background:#FFFFFF">English</span></div>
+              <div style="display:flex;align-items:center;height:44px;padding:0 16px;border:1px solid #D8D4CC;border-radius:8px;background:#FFFFFF"><span style="font-size:13px;font-weight:600;color:#4A4741">Xem trước</span></div>
+              <div style="display:flex;align-items:center;height:44px;padding:0 18px;background:#24406B;border-radius:8px"><span style="color:#fff;font-size:13px;font-weight:600">Lưu &amp; đăng</span></div>
+            </div>
+          </div>
+          <div style="display:grid;grid-template-columns:1fr 320px;gap:16px">
+            <!-- left column -->
+            <div style="display:flex;flex-direction:column;gap:16px">
+              <div style="background:#FFFFFF;border:1px solid #E7E4DE;border-radius:12px;padding:18px">
+                <p style="margin:0 0 12px;font-size:13px;font-weight:700;color:#1C1B1A">Thông tin cơ bản</p>
+                <p style="margin:0 0 5px;font-size:11.5px;font-weight:600;color:#6E6A63">Tên sản phẩm (VI)</p>
+                <div style="height:44px;border:1px solid #D8D4CC;border-radius:8px;display:flex;align-items:center;padding:0 14px;font-size:13.5px;color:#1C1B1A;margin-bottom:12px">Danh thiếp ép kim trên giấy mỹ thuật</div>
+                <p style="margin:0 0 5px;font-size:11.5px;font-weight:600;color:#6E6A63">Mô tả ngắn (VI)</p>
+                <div style="height:64px;border:1px solid #D8D4CC;border-radius:8px;padding:10px 14px;font-size:13px;color:#4A4741;line-height:1.5">Ép kim vàng/bạc sắc nét trên giấy mỹ thuật nhập khẩu…</div>
+              </div>
+              <!-- page builder -->
+              <div style="background:#FFFFFF;border:1px solid #E7E4DE;border-radius:12px;padding:18px">
+                <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:4px"><p style="margin:0;font-size:13px;font-weight:700;color:#1C1B1A">Nội dung mô tả — page builder</p><span style="font-size:11px;color:#9B968D">kéo ⠿ để sắp xếp</span></div>
+                <p style="margin:0 0 14px;font-size:11.5px;line-height:1.55;color:#9B968D">Kiểu dáng block cố định theo style guide — nhân viên chỉ nhập nội dung, không chọn màu/font.</p>
+                <div style="display:flex;flex-direction:column;gap:10px">
+                  <div style="border:1px solid #E7E4DE;border-radius:8px;display:flex;align-items:center;gap:12px;padding:12px 14px"><span style="color:#C9C4BB;font-size:14px;cursor:grab">⠿</span><span style="font-size:10px;font-weight:700;letter-spacing:.08em;color:#24406B;background:#EDF1F7;padding:3px 8px;border-radius:4px;text-transform:uppercase;flex:none">Tiêu đề</span><span style="font-family:Lora,serif;font-size:15px;font-weight:600;color:#1C1B1A">Vì sao chọn ép kim?</span><span style="margin-left:auto;color:#C9C4BB;font-size:13px">✕</span></div>
+                  <div style="border:1px solid #E7E4DE;border-radius:8px;display:flex;align-items:flex-start;gap:12px;padding:12px 14px"><span style="color:#C9C4BB;font-size:14px;cursor:grab">⠿</span><span style="font-size:10px;font-weight:700;letter-spacing:.08em;color:#24406B;background:#EDF1F7;padding:3px 8px;border-radius:4px;text-transform:uppercase;flex:none">Đoạn văn</span><span style="font-size:12.5px;line-height:1.6;color:#4A4741">Chi tiết ép kim bắt sáng tinh tế, không bong tróc theo thời gian…</span><span style="margin-left:auto;color:#C9C4BB;font-size:13px">✕</span></div>
+                  <div style="border:2px solid #24406B;border-radius:8px;display:flex;align-items:center;gap:12px;padding:12px 14px;background:#F8FAFC"><span style="color:#C9C4BB;font-size:14px;cursor:grab">⠿</span><span style="font-size:10px;font-weight:700;letter-spacing:.08em;color:#24406B;background:#EDF1F7;padding:3px 8px;border-radius:4px;text-transform:uppercase;flex:none">Ảnh full-width</span><div style="height:52px;flex:1;border-radius:4px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 8px,#E9E6E0 8px,#E9E6E0 16px);display:flex;align-items:center;justify-content:center"><span style="font-family:ui-monospace,Menlo,monospace;font-size:9px;color:#8A857C">keo-tha-anh.jpg</span></div><span style="color:#C9C4BB;font-size:13px">✕</span></div>
+                  <div style="border:1px solid #E7E4DE;border-radius:8px;display:flex;align-items:center;gap:12px;padding:12px 14px"><span style="color:#C9C4BB;font-size:14px;cursor:grab">⠿</span><span style="font-size:10px;font-weight:700;letter-spacing:.08em;color:#24406B;background:#EDF1F7;padding:3px 8px;border-radius:4px;text-transform:uppercase;flex:none">Trích dẫn</span><span style="font-family:Lora,serif;font-size:13px;font-style:italic;color:#1C1B1A">“Cam kết chất lượng hoặc phản hồi khách hàng.”</span><span style="margin-left:auto;color:#C9C4BB;font-size:13px">✕</span></div>
+                </div>
+                <div style="margin-top:14px;border-top:1px dashed #D8D4CC;padding-top:14px">
+                  <p style="margin:0 0 8px;font-size:11px;font-weight:600;color:#6E6A63">+ Thêm block</p>
+                  <div style="display:flex;flex-wrap:wrap;gap:8px">
+                    <span style="height:40px;display:inline-flex;align-items:center;padding:0 14px;border:1px solid #D8D4CC;border-radius:8px;font-size:12px;color:#1C1B1A;background:#FFFFFF">Tiêu đề</span>
+                    <span style="height:40px;display:inline-flex;align-items:center;padding:0 14px;border:1px solid #D8D4CC;border-radius:8px;font-size:12px;color:#1C1B1A;background:#FFFFFF">Đoạn văn</span>
+                    <span style="height:40px;display:inline-flex;align-items:center;padding:0 14px;border:1px solid #D8D4CC;border-radius:8px;font-size:12px;color:#1C1B1A;background:#FFFFFF">Ảnh full-width</span>
+                    <span style="height:40px;display:inline-flex;align-items:center;padding:0 14px;border:1px solid #D8D4CC;border-radius:8px;font-size:12px;color:#1C1B1A;background:#FFFFFF">Ảnh + Text 2 cột</span>
+                    <span style="height:40px;display:inline-flex;align-items:center;padding:0 14px;border:1px solid #D8D4CC;border-radius:8px;font-size:12px;color:#1C1B1A;background:#FFFFFF">Trích dẫn</span>
+                    <span style="height:40px;display:inline-flex;align-items:center;padding:0 14px;border:1px solid #D8D4CC;border-radius:8px;font-size:12px;color:#1C1B1A;background:#FFFFFF">So sánh 2 cột</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- right column -->
+            <div style="display:flex;flex-direction:column;gap:16px">
+              <div style="background:#FFFFFF;border:1px solid #E7E4DE;border-radius:12px;padding:18px">
+                <p style="margin:0 0 10px;font-size:13px;font-weight:700;color:#1C1B1A">Ảnh sản phẩm</p>
+                <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
+                  <div style="height:70px;border-radius:6px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 8px,#E9E6E0 8px,#E9E6E0 16px)"></div>
+                  <div style="height:70px;border-radius:6px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 8px,#E9E6E0 8px,#E9E6E0 16px)"></div>
+                  <div style="height:70px;border-radius:6px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 8px,#E9E6E0 8px,#E9E6E0 16px)"></div>
+                  <div style="height:70px;border-radius:6px;border:1.5px dashed #C9C4BB;display:flex;align-items:center;justify-content:center;font-size:11px;color:#9B968D">+ Thêm ảnh</div>
+                </div>
+              </div>
+              <div style="background:#FFFFFF;border:1px solid #E7E4DE;border-radius:12px;padding:18px">
+                <p style="margin:0 0 10px;font-size:13px;font-weight:700;color:#1C1B1A">Thông số kỹ thuật</p>
+                <p style="margin:0 0 5px;font-size:11.5px;font-weight:600;color:#6E6A63">Khổ giấy</p><div style="height:40px;border:1px solid #D8D4CC;border-radius:8px;display:flex;align-items:center;padding:0 12px;font-size:12.5px;color:#1C1B1A;margin-bottom:10px">90 × 54 mm</div>
+                <p style="margin:0 0 5px;font-size:11.5px;font-weight:600;color:#6E6A63">Chất liệu</p><div style="height:40px;border:1px solid #D8D4CC;border-radius:8px;display:flex;align-items:center;padding:0 12px;font-size:12.5px;color:#1C1B1A;margin-bottom:10px">Giấy mỹ thuật</div>
+                <p style="margin:0 0 5px;font-size:11.5px;font-weight:600;color:#6E6A63">Định lượng (gsm)</p><div style="height:40px;border:1px solid #D8D4CC;border-radius:8px;display:flex;align-items:center;padding:0 12px;font-size:12.5px;color:#1C1B1A;margin-bottom:10px">350</div>
+                <p style="margin:0 0 5px;font-size:11.5px;font-weight:600;color:#6E6A63">Cán màng</p><div style="height:40px;border:1px solid #D8D4CC;border-radius:8px;display:flex;align-items:center;justify-content:space-between;padding:0 12px;font-size:12.5px;color:#1C1B1A;margin-bottom:10px">Mờ 2 mặt <span style="color:#9B968D">▾</span></div>
+                <p style="margin:0 0 5px;font-size:11.5px;font-weight:600;color:#6E6A63">Số lượng tối thiểu</p><div style="height:40px;border:1px solid #D8D4CC;border-radius:8px;display:flex;align-items:center;padding:0 12px;font-size:12.5px;color:#1C1B1A">2 hộp (200 chiếc)</div>
+              </div>
+              <div style="background:#FFFFFF;border:1px solid #E7E4DE;border-radius:12px;padding:18px">
+                <p style="margin:0 0 10px;font-size:13px;font-weight:700;color:#1C1B1A">Hiển thị</p>
+                <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px"><span style="font-size:12.5px;color:#4A4741">Trạng thái</span><span style="font-size:10.5px;font-weight:600;color:#1E7A46;background:#E7F3EC;padding:4px 10px;border-radius:99px">Đã đăng</span></div>
+                <div style="display:flex;justify-content:space-between;align-items:center"><span style="font-size:12.5px;color:#4A4741">Sản phẩm nổi bật</span><div style="width:40px;height:24px;border-radius:99px;background:#24406B;position:relative"><span style="position:absolute;right:3px;top:3px;width:18px;height:18px;border-radius:99px;background:#fff"></span></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ 2l: Admin danh sách quản lý ============ -->
+    <div class="dv-opt" id="2l">
+      <div class="dv-olabel"><a class="dv-oid" href="#2l">2l</a>Admin — danh sách quản lý (blog/đối tác cùng mẫu) + empty state</div>
+      <div class="dv-card" style="width:1200px;background:#F4F3F0;display:grid;grid-template-columns:220px 1fr">
+        <div style="background:#1C1B1A;padding:20px 14px;display:flex;flex-direction:column;gap:4px">
+          <div style="display:flex;align-items:center;gap:9px;padding:6px 10px 20px"><div style="width:28px;height:28px;background:#24406B;border-radius:6px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:12px">HD</div><span style="font-weight:700;font-size:13.5px;color:#FBFAF7">Quản trị</span></div>
+          <div style="display:flex;align-items:center;gap:10px;height:42px;padding:0 12px;border-radius:8px;color:#9B968D;font-size:13px"><span style="width:16px;text-align:center">▦</span>Tổng quan</div>
+          <div style="display:flex;align-items:center;gap:10px;height:42px;padding:0 12px;border-radius:8px;color:#9B968D;font-size:13px"><span style="width:16px;text-align:center">▤</span>Sản phẩm</div>
+          <div style="display:flex;align-items:center;gap:10px;height:42px;padding:0 12px;border-radius:8px;background:#3B3936;color:#FBFAF7;font-size:13px;font-weight:600"><span style="width:16px;text-align:center">✎</span>Blog</div>
+          <div style="display:flex;align-items:center;gap:10px;height:42px;padding:0 12px;border-radius:8px;color:#9B968D;font-size:13px"><span style="width:16px;text-align:center">◫</span>Đối tác</div>
+        </div>
+        <div style="padding:24px 28px">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:16px">
+            <h1 style="margin:0;font-size:20px;font-weight:700;color:#1C1B1A">Bài viết blog</h1>
+            <div style="display:flex;gap:10px">
+              <div style="display:flex;align-items:center;gap:8px;width:240px;height:44px;background:#FFFFFF;border:1px solid #D8D4CC;border-radius:8px;padding:0 14px"><span style="color:#9B968D">⌕</span><span style="font-size:12.5px;color:#9B968D">Tìm bài viết…</span></div>
+              <div style="display:flex;align-items:center;height:44px;padding:0 18px;background:#24406B;border-radius:8px"><span style="color:#fff;font-size:13px;font-weight:600">+ Viết bài mới</span></div>
+            </div>
+          </div>
+          <div style="background:#FFFFFF;border:1px solid #E7E4DE;border-radius:12px;overflow:hidden;margin-bottom:16px">
+            <div style="display:grid;grid-template-columns:1fr 120px 110px 100px 80px;gap:12px;padding:10px 18px;background:#FAF9F6;border-bottom:1px solid #EFEDE8;font-size:10.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#9B968D"><span>Tiêu đề</span><span>Chuyên mục</span><span>Cập nhật</span><span>Trạng thái</span><span style="text-align:right">Thao tác</span></div>
+            <div style="display:grid;grid-template-columns:1fr 120px 110px 100px 80px;gap:12px;padding:13px 18px;border-bottom:1px solid #EFEDE8;align-items:center"><div style="display:flex;align-items:center;gap:10px"><div style="width:44px;height:32px;border-radius:4px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 6px,#E9E6E0 6px,#E9E6E0 12px)"></div><div><p style="margin:0;font-size:13px;font-weight:600;color:#1C1B1A">Chọn định lượng giấy cho danh thiếp</p><p style="margin:0;font-size:10.5px;color:#9B968D">VI ✓ · EN ✓</p></div></div><span style="font-size:12px;color:#4A4741">Chất liệu</span><span style="font-size:12px;color:#4A4741">12/06/2026</span><span><span style="font-size:10.5px;font-weight:600;color:#1E7A46;background:#E7F3EC;padding:4px 10px;border-radius:99px">Đã đăng</span></span><span style="text-align:right;color:#9B968D;font-size:14px">✎ &nbsp;🗑</span></div>
+            <div style="display:grid;grid-template-columns:1fr 120px 110px 100px 80px;gap:12px;padding:13px 18px;border-bottom:1px solid #EFEDE8;align-items:center"><div style="display:flex;align-items:center;gap:10px"><div style="width:44px;height:32px;border-radius:4px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 6px,#E9E6E0 6px,#E9E6E0 12px)"></div><div><p style="margin:0;font-size:13px;font-weight:600;color:#1C1B1A">Cán mờ hay cán bóng: khi nào dùng gì?</p><p style="margin:0;font-size:10.5px;color:#B4552D">VI ✓ · EN chưa dịch</p></div></div><span style="font-size:12px;color:#4A4741">Kỹ thuật</span><span style="font-size:12px;color:#4A4741">02/06/2026</span><span><span style="font-size:10.5px;font-weight:600;color:#1E7A46;background:#E7F3EC;padding:4px 10px;border-radius:99px">Đã đăng</span></span><span style="text-align:right;color:#9B968D;font-size:14px">✎ &nbsp;🗑</span></div>
+            <div style="display:grid;grid-template-columns:1fr 120px 110px 100px 80px;gap:12px;padding:13px 18px;align-items:center"><div style="display:flex;align-items:center;gap:10px"><div style="width:44px;height:32px;border-radius:4px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 6px,#E9E6E0 6px,#E9E6E0 12px)"></div><div><p style="margin:0;font-size:13px;font-weight:600;color:#1C1B1A">Checklist chuẩn bị file in offset</p><p style="margin:0;font-size:10.5px;color:#9B968D">VI ✓ · EN ✓</p></div></div><span style="font-size:12px;color:#4A4741">Quy trình</span><span style="font-size:12px;color:#4A4741">24/05/2026</span><span><span style="font-size:10.5px;font-weight:600;color:#8A6D1E;background:#F6EFDC;padding:4px 10px;border-radius:99px">Bản nháp</span></span><span style="text-align:right;color:#9B968D;font-size:14px">✎ &nbsp;🗑</span></div>
+          </div>
+          <div style="background:#FFFFFF;border:1px solid #E7E4DE;border-radius:12px;padding:30px;text-align:center">
+            <p style="margin:0 0 4px;font-family:ui-monospace,Menlo,monospace;font-size:10px;color:#8A857C">empty state — mục Đối tác khi chưa có dữ liệu</p>
+            <div style="width:52px;height:52px;border-radius:99px;background:#F1EFEA;margin:10px auto 12px;display:flex;align-items:center;justify-content:center;font-size:20px;color:#9B968D">◫</div>
+            <p style="margin:0 0 4px;font-size:15px;font-weight:700;color:#1C1B1A">Chưa có đối tác nào</p>
+            <p style="margin:0 0 14px;font-size:12.5px;color:#6E6A63">Thêm đối tác đầu tiên kèm logo và mô tả dự án đã in.</p>
+            <div style="display:inline-flex;align-items:center;height:44px;padding:0 18px;background:#24406B;border-radius:8px"><span style="color:#fff;font-size:13px;font-weight:600">+ Thêm đối tác</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ 2m: Style guide ============ -->
+    <div class="dv-opt" id="2m">
+      <div class="dv-olabel"><a class="dv-oid" href="#2m">2m</a>Style guide — token dùng chung cho web + admin + page builder</div>
+      <div class="dv-card" style="width:760px;padding:28px;background:#FFFFFF">
+        <p style="margin:0 0 4px;font-family:Lora,serif;font-size:22px;font-weight:600;color:#1C1B1A">Hoàng Dung — Style Guide</p>
+        <p style="margin:0 0 22px;font-size:12px;color:#9B968D">Token đặt theo Tailwind: mở rộng <span style="font-family:ui-monospace,Menlo,monospace;font-size:11px;background:#F4F3F0;padding:2px 6px;border-radius:4px">theme.extend.colors</span> và <span style="font-family:ui-monospace,Menlo,monospace;font-size:11px;background:#F4F3F0;padding:2px 6px;border-radius:4px">fontFamily</span></p>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:28px">
+          <div>
+            <p style="margin:0 0 10px;font-size:10.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#9B968D">Màu sắc</p>
+            <div style="display:flex;flex-direction:column;gap:8px">
+              <div style="display:flex;align-items:center;gap:10px"><div style="width:38px;height:38px;border-radius:8px;background:#1C1B1A"></div><div><p style="margin:0;font-size:12px;font-weight:600;color:#1C1B1A">ink — chữ chính</p><p style="margin:0;font-family:ui-monospace,Menlo,monospace;font-size:10px;color:#9B968D">#1C1B1A</p></div></div>
+              <div style="display:flex;align-items:center;gap:10px"><div style="width:38px;height:38px;border-radius:8px;background:#6E6A63"></div><div><p style="margin:0;font-size:12px;font-weight:600;color:#1C1B1A">muted — chữ phụ</p><p style="margin:0;font-family:ui-monospace,Menlo,monospace;font-size:10px;color:#9B968D">#6E6A63 (4.5:1 trên nền giấy)</p></div></div>
+              <div style="display:flex;align-items:center;gap:10px"><div style="width:38px;height:38px;border-radius:8px;background:#24406B"></div><div><p style="margin:0;font-size:12px;font-weight:600;color:#1C1B1A">navy — nhấn thương hiệu</p><p style="margin:0;font-family:ui-monospace,Menlo,monospace;font-size:10px;color:#9B968D">#24406B</p></div></div>
+              <div style="display:flex;align-items:center;gap:10px"><div style="width:38px;height:38px;border-radius:8px;background:#0068FF"></div><div><p style="margin:0;font-size:12px;font-weight:600;color:#1C1B1A">zalo — chỉ dùng cho CTA Zalo</p><p style="margin:0;font-family:ui-monospace,Menlo,monospace;font-size:10px;color:#9B968D">#0068FF</p></div></div>
+              <div style="display:flex;align-items:center;gap:10px"><div style="width:38px;height:38px;border-radius:8px;background:#FBFAF7;border:1px solid #E7E4DE"></div><div><p style="margin:0;font-size:12px;font-weight:600;color:#1C1B1A">paper — nền web</p><p style="margin:0;font-family:ui-monospace,Menlo,monospace;font-size:10px;color:#9B968D">#FBFAF7 · admin: #F4F3F0</p></div></div>
+              <div style="display:flex;align-items:center;gap:10px"><div style="width:38px;height:38px;border-radius:8px;background:#E7E4DE"></div><div><p style="margin:0;font-size:12px;font-weight:600;color:#1C1B1A">border</p><p style="margin:0;font-family:ui-monospace,Menlo,monospace;font-size:10px;color:#9B968D">#E7E4DE · input: #D8D4CC</p></div></div>
+              <div style="display:flex;align-items:center;gap:10px"><div style="width:38px;height:38px;border-radius:8px;background:#1E7A46"></div><div><p style="margin:0;font-size:12px;font-weight:600;color:#1C1B1A">success / warning</p><p style="margin:0;font-family:ui-monospace,Menlo,monospace;font-size:10px;color:#9B968D">#1E7A46 · #8A6D1E · #B4552D</p></div></div>
+            </div>
+          </div>
+          <div>
+            <p style="margin:0 0 10px;font-size:10.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#9B968D">Typography</p>
+            <p style="margin:0;font-family:Lora,serif;font-size:24px;font-weight:600;color:#1C1B1A">Lora 600</p>
+            <p style="margin:2px 0 12px;font-size:11px;color:#9B968D">Tiêu đề trang &amp; tên sản phẩm (chỉ trang public). H1 28–44px, H2 19–26px</p>
+            <p style="margin:0;font-size:16px;font-weight:600;color:#1C1B1A">Be Vietnam Pro 600 — UI, nút, label</p>
+            <p style="margin:2px 0 12px;font-size:13.5px;line-height:1.7;color:#4A4741">Be Vietnam Pro 400 — nội dung, 13.5–15px, line-height 1.7+</p>
+            <p style="margin:0 0 16px;font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#24406B">Label uppercase 11px / .14em — navy</p>
+            <p style="margin:0 0 10px;font-size:10.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#9B968D">Buttons — cao ≥ 44px</p>
+            <div style="display:flex;flex-direction:column;gap:8px;margin-bottom:16px">
+              <div style="display:inline-flex;align-items:center;gap:9px;height:48px;background:#0068FF;border-radius:99px;justify-content:center"><div style="width:20px;height:20px;background:#fff;border-radius:99px;display:flex;align-items:center;justify-content:center;color:#0068FF;font-weight:700;font-size:11px">Z</div><span style="color:#fff;font-size:13.5px;font-weight:700">CTA Zalo — pill, chỉ 1/màn hình</span></div>
+              <div style="display:flex;gap:8px">
+                <div style="flex:1;display:inline-flex;align-items:center;height:44px;background:#24406B;border-radius:8px;justify-content:center"><span style="color:#fff;font-size:12.5px;font-weight:600">Admin primary — 8px</span></div>
+                <div style="flex:1;display:inline-flex;align-items:center;height:44px;border:1.5px solid #1C1B1A;border-radius:99px;justify-content:center"><span style="color:#1C1B1A;font-size:12.5px;font-weight:600">Web secondary</span></div>
+              </div>
+            </div>
+            <p style="margin:0 0 10px;font-size:10.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#9B968D">Card &amp; bo góc</p>
+            <p style="margin:0;font-size:12px;line-height:1.7;color:#4A4741">Ảnh: bo <strong>2px</strong> (chất editorial) · Card/input: <strong>8–12px</strong> · Pill/chip: <strong>999px</strong>. Card trắng + viền 1px, không đổ bóng (trừ CTA Zalo). Khoảng cách theo bậc 4px.</p>
+          </div>
+        </div>
+        <div style="margin-top:22px;border-top:1px solid #E7E4DE;padding-top:16px">
+          <p style="margin:0 0 10px;font-size:10.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#9B968D">6 block page-builder (kiểu dáng khóa cứng)</p>
+          <div style="display:flex;flex-wrap:wrap;gap:8px">
+            <span style="font-size:11.5px;padding:6px 12px;border:1px solid #E7E4DE;border-radius:99px;color:#4A4741">1 · Tiêu đề (Lora 600)</span>
+            <span style="font-size:11.5px;padding:6px 12px;border:1px solid #E7E4DE;border-radius:99px;color:#4A4741">2 · Đoạn văn</span>
+            <span style="font-size:11.5px;padding:6px 12px;border:1px solid #E7E4DE;border-radius:99px;color:#4A4741">3 · Ảnh full-width</span>
+            <span style="font-size:11.5px;padding:6px 12px;border:1px solid #E7E4DE;border-radius:99px;color:#4A4741">4 · Ảnh + Text 2 cột (đảo được trái/phải)</span>
+            <span style="font-size:11.5px;padding:6px 12px;border:1px solid #E7E4DE;border-radius:99px;color:#4A4741">5 · Trích dẫn (serif nghiêng, căn giữa)</span>
+            <span style="font-size:11.5px;padding:6px 12px;border:1px solid #E7E4DE;border-radius:99px;color:#4A4741">6 · So sánh 2 cột</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+
+
+
+  </div>
+  <p class="dv-next">Tiếp theo: "đổi ảnh placeholder thành ảnh thật tôi gửi" · "chỉnh block builder trong admin" · "xuất style guide riêng cho dev"</p>
+</section>
+
+<section class="dv-turn" id="t1">
+  <div class="dv-thd"><a class="dv-tid" href="#t1">1</a><span class="dv-tname">Trang chi tiết sản phẩm — 3 phương án mobile + hệ màu/chữ</span></div>
+  <p class="dv-intro">Giả định tôi chốt thay bạn: chữ <strong>Be Vietnam Pro</strong> (hỗ trợ tiếng Việt tốt, có sẵn trên Google Fonts, dễ dùng với Tailwind) — phương án <a class="dv-oid" href="#1b">1b</a> thêm serif <strong>Lora</strong> cho tiêu đề để gợi chất in cao cấp. Nền trắng ấm, chữ đen mực, 1 màu nhấn <strong>navy</strong>; nút Zalo giữ <strong>xanh Zalo #0068FF</strong> để nhận diện tức thì. Ba phương án khác nhau ở bố cục gallery, cách trình bày bảng thông số và thanh CTA sticky. Ảnh là placeholder — thay bằng ảnh chụp thật.</p>
+
+  <div class="dv-opts">
+
+    <!-- ============ 1a ============ -->
+    <div class="dv-opt" id="1a">
+      <div class="dv-olabel"><a class="dv-oid" href="#1a">1a</a>Chuẩn mực — table thông số kẻ dòng, CTA bar phẳng</div>
+      <div class="dv-card" style="width:390px;background:#FAFAF8">
+        <!-- header -->
+        <div style="display:flex;align-items:center;justify-content:space-between;height:56px;padding:0 16px;background:#FFFFFF;border-bottom:1px solid #E7E4DE">
+          <div style="display:flex;align-items:center;gap:9px">
+            <div style="width:30px;height:30px;background:#24406B;border-radius:6px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:14px">HD</div>
+            <div style="display:flex;flex-direction:column">
+              <span style="font-weight:700;font-size:14px;color:#1C1B1A;line-height:1.1">Hoàng Dung</span>
+              <span style="font-size:9px;letter-spacing:.12em;color:#6E6A63;text-transform:uppercase">Photocopy · In ấn</span>
+            </div>
+          </div>
+          <div style="display:flex;align-items:center;gap:12px">
+            <div style="display:flex;border:1px solid #E7E4DE;border-radius:6px;overflow:hidden;font-size:11px;font-weight:600">
+              <span style="padding:5px 8px;background:#24406B;color:#fff">VI</span>
+              <span style="padding:5px 8px;color:#6E6A63">EN</span>
+            </div>
+            <div style="display:flex;flex-direction:column;gap:4px;padding:6px 2px">
+              <span style="width:18px;height:2px;background:#1C1B1A;border-radius:2px"></span>
+              <span style="width:18px;height:2px;background:#1C1B1A;border-radius:2px"></span>
+              <span style="width:12px;height:2px;background:#1C1B1A;border-radius:2px"></span>
+            </div>
+          </div>
+        </div>
+        <!-- breadcrumb -->
+        <div style="padding:12px 16px 0;font-size:11.5px;color:#6E6A63">Trang chủ / Danh thiếp / <span style="color:#1C1B1A;font-weight:500">Danh thiếp ép kim</span></div>
+        <!-- gallery -->
+        <div style="padding:12px 16px 0">
+          <div style="position:relative;height:280px;border-radius:10px;overflow:hidden;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 12px,#E9E6E0 12px,#E9E6E0 24px);display:flex;align-items:center;justify-content:center">
+            <span style="font-family:ui-monospace,Menlo,monospace;font-size:11px;color:#8A857C;background:#FFFFFFCC;padding:4px 8px;border-radius:4px">ảnh sản phẩm 4:3 — chạm để zoom</span>
+            <div style="position:absolute;right:10px;bottom:10px;width:34px;height:34px;background:#FFFFFF;border:1px solid #E7E4DE;border-radius:8px;display:flex;align-items:center;justify-content:center;color:#1C1B1A;font-size:15px;font-weight:600">⤢</div>
+          </div>
+          <div style="display:flex;justify-content:center;gap:6px;padding:10px 0 0">
+            <span style="width:18px;height:6px;border-radius:3px;background:#24406B"></span>
+            <span style="width:6px;height:6px;border-radius:3px;background:#D8D4CC"></span>
+            <span style="width:6px;height:6px;border-radius:3px;background:#D8D4CC"></span>
+            <span style="width:6px;height:6px;border-radius:3px;background:#D8D4CC"></span>
+          </div>
+        </div>
+        <!-- title -->
+        <div style="padding:14px 16px 0">
+          <span style="display:inline-block;font-size:10.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#24406B;background:#EDF1F7;padding:4px 9px;border-radius:4px">Danh thiếp</span>
+          <h1 style="margin:8px 0 4px;font-size:22px;line-height:1.25;font-weight:700;color:#1C1B1A;text-wrap:pretty">Danh thiếp ép kim trên giấy mỹ thuật</h1>
+          <p style="margin:0;font-size:13.5px;line-height:1.6;color:#6E6A63">Ép kim vàng/bạc sắc nét, giấy mỹ thuật nhập khẩu — dành cho doanh nghiệp cần ấn tượng đầu tiên chỉn chu.</p>
+        </div>
+        <!-- spec table -->
+        <div style="padding:18px 16px 0">
+          <h2 style="margin:0 0 10px;font-size:15px;font-weight:700;color:#1C1B1A">Thông số kỹ thuật</h2>
+          <div style="background:#FFFFFF;border:1px solid #E7E4DE;border-radius:10px;overflow:hidden">
+            <div style="display:flex;justify-content:space-between;gap:12px;padding:12px 14px;border-bottom:1px solid #EFEDE8"><span style="font-size:13px;color:#6E6A63">Khổ giấy</span><span style="font-size:13px;font-weight:600;color:#1C1B1A">90 × 54 mm</span></div>
+            <div style="display:flex;justify-content:space-between;gap:12px;padding:12px 14px;border-bottom:1px solid #EFEDE8"><span style="font-size:13px;color:#6E6A63">Chất liệu</span><span style="font-size:13px;font-weight:600;color:#1C1B1A;text-align:right">Giấy mỹ thuật</span></div>
+            <div style="display:flex;justify-content:space-between;gap:12px;padding:12px 14px;border-bottom:1px solid #EFEDE8"><span style="font-size:13px;color:#6E6A63">Định lượng</span><span style="font-size:13px;font-weight:600;color:#1C1B1A">350 gsm</span></div>
+            <div style="display:flex;justify-content:space-between;gap:12px;padding:12px 14px;border-bottom:1px solid #EFEDE8"><span style="font-size:13px;color:#6E6A63">Cán màng</span><span style="font-size:13px;font-weight:600;color:#1C1B1A">Mờ 2 mặt</span></div>
+            <div style="display:flex;justify-content:space-between;gap:12px;padding:12px 14px"><span style="font-size:13px;color:#6E6A63">Số lượng tối thiểu</span><span style="font-size:13px;font-weight:600;color:#1C1B1A">2 hộp (200 chiếc)</span></div>
+          </div>
+        </div>
+        <!-- description blocks -->
+        <div style="padding:22px 16px 0">
+          <h2 style="margin:0 0 8px;font-size:17px;font-weight:700;color:#1C1B1A">Vì sao chọn ép kim?</h2>
+          <p style="margin:0 0 14px;font-size:13.5px;line-height:1.7;color:#4A4741;text-wrap:pretty">Chi tiết ép kim bắt sáng tinh tế, không bong tróc theo thời gian. Chúng tôi cân chỉnh vị trí ép theo từng thiết kế để đường nét luôn sắc gọn.</p>
+          <div style="height:150px;border-radius:10px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 12px,#E9E6E0 12px,#E9E6E0 24px);display:flex;align-items:center;justify-content:center;margin-bottom:14px"><span style="font-family:ui-monospace,Menlo,monospace;font-size:11px;color:#8A857C">block: ảnh full-width</span></div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:center;margin-bottom:14px">
+            <div style="height:110px;border-radius:10px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 12px,#E9E6E0 12px,#E9E6E0 24px);display:flex;align-items:center;justify-content:center"><span style="font-family:ui-monospace,Menlo,monospace;font-size:10px;color:#8A857C">ảnh + text</span></div>
+            <p style="margin:0;font-size:12.5px;line-height:1.6;color:#4A4741">Block 2 cột: ảnh cận cảnh chất liệu đi kèm chú giải ngắn.</p>
+          </div>
+          <div style="border-left:3px solid #24406B;padding:2px 0 2px 14px;margin-bottom:6px">
+            <p style="margin:0;font-size:14px;line-height:1.6;color:#1C1B1A;font-style:italic">“Block trích dẫn — dùng cho cam kết chất lượng hoặc phản hồi khách hàng.”</p>
+          </div>
+        </div>
+        <!-- related -->
+        <div style="padding:22px 0 0">
+          <div style="display:flex;justify-content:space-between;align-items:baseline;padding:0 16px 10px"><h2 style="margin:0;font-size:15px;font-weight:700;color:#1C1B1A">Sản phẩm liên quan</h2><span style="font-size:12px;font-weight:600;color:#24406B">Xem tất cả →</span></div>
+          <div style="display:flex;gap:10px;padding:0 16px 4px;overflow:hidden">
+            <div style="flex:none;width:132px;background:#fff;border:1px solid #E7E4DE;border-radius:10px;overflow:hidden"><div style="height:92px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 10px,#E9E6E0 10px,#E9E6E0 20px)"></div><div style="padding:9px 10px 11px"><p style="margin:0;font-size:12px;font-weight:600;color:#1C1B1A;line-height:1.35">Danh thiếp cán mờ</p><p style="margin:3px 0 0;font-size:10.5px;color:#6E6A63">Từ 2 hộp</p></div></div>
+            <div style="flex:none;width:132px;background:#fff;border:1px solid #E7E4DE;border-radius:10px;overflow:hidden"><div style="height:92px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 10px,#E9E6E0 10px,#E9E6E0 20px)"></div><div style="padding:9px 10px 11px"><p style="margin:0;font-size:12px;font-weight:600;color:#1C1B1A;line-height:1.35">Catalogue A4</p><p style="margin:3px 0 0;font-size:10.5px;color:#6E6A63">Từ 100 cuốn</p></div></div>
+            <div style="flex:none;width:132px;background:#fff;border:1px solid #E7E4DE;border-radius:10px;overflow:hidden"><div style="height:92px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 10px,#E9E6E0 10px,#E9E6E0 20px)"></div><div style="padding:9px 10px 11px"><p style="margin:0;font-size:12px;font-weight:600;color:#1C1B1A;line-height:1.35">Tem nhãn decal</p><p style="margin:3px 0 0;font-size:10.5px;color:#6E6A63">Từ 500 tem</p></div></div>
+          </div>
+        </div>
+        <div style="height:18px"></div>
+        <!-- sticky CTA -->
+        <div style="position:relative">
+          <div style="position:absolute;top:-22px;right:12px;font-family:ui-monospace,Menlo,monospace;font-size:9.5px;color:#8A857C">↓ sticky đáy màn hình</div>
+          <div style="background:#FFFFFF;border-top:1px solid #E7E4DE;padding:10px 16px 14px;box-shadow:0 -6px 16px rgba(28,27,26,.06)">
+            <div style="display:flex;align-items:center;gap:10px;height:52px;background:#0068FF;border-radius:10px;justify-content:center">
+              <div style="width:26px;height:26px;background:#FFFFFF;border-radius:7px;display:flex;align-items:center;justify-content:center;color:#0068FF;font-weight:700;font-size:14px">Z</div>
+              <span style="color:#fff;font-size:15px;font-weight:700">Liên hệ báo giá qua Zalo</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ 1b ============ -->
+    <div class="dv-opt" id="1b">
+      <div class="dv-olabel"><a class="dv-oid" href="#1b">1b</a>Editorial — serif Lora, ảnh full-bleed, thông số dạng lưới</div>
+      <div class="dv-card" style="width:390px;background:#FBFAF7">
+        <!-- header -->
+        <div style="display:flex;align-items:center;justify-content:space-between;height:56px;padding:0 16px;background:#FBFAF7">
+          <span style="font-family:Lora,serif;font-weight:600;font-size:17px;color:#1C1B1A">Hoàng Dung<span style="color:#24406B">.</span></span>
+          <div style="display:flex;align-items:center;gap:14px">
+            <span style="font-size:11.5px;font-weight:600;color:#1C1B1A">VI <span style="color:#C9C4BB">/</span> <span style="color:#9B968D">EN</span></span>
+            <div style="display:flex;flex-direction:column;gap:4px;padding:6px 2px">
+              <span style="width:18px;height:1.5px;background:#1C1B1A"></span>
+              <span style="width:18px;height:1.5px;background:#1C1B1A"></span>
+            </div>
+          </div>
+        </div>
+        <!-- full-bleed gallery -->
+        <div style="position:relative;height:300px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 12px,#E9E6E0 12px,#E9E6E0 24px);display:flex;align-items:center;justify-content:center">
+          <span style="font-family:ui-monospace,Menlo,monospace;font-size:11px;color:#8A857C;background:#FFFFFFCC;padding:4px 8px;border-radius:4px">ảnh full-bleed — vuốt ngang, chạm để zoom</span>
+          <div style="position:absolute;left:16px;bottom:12px;background:#1C1B1AB3;color:#fff;font-size:11px;padding:4px 9px;border-radius:99px">1 / 5</div>
+        </div>
+        <!-- title -->
+        <div style="padding:18px 20px 0">
+          <p style="margin:0 0 6px;font-size:10.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#24406B">Danh thiếp</p>
+          <h1 style="margin:0 0 8px;font-family:Lora,serif;font-size:25px;line-height:1.25;font-weight:600;color:#1C1B1A;text-wrap:pretty">Danh thiếp ép kim trên giấy mỹ thuật</h1>
+          <p style="margin:0;font-size:13.5px;line-height:1.65;color:#6E6A63">Ép kim vàng/bạc sắc nét trên giấy mỹ thuật nhập khẩu, cho ấn tượng đầu tiên chỉn chu.</p>
+        </div>
+        <!-- spec grid -->
+        <div style="padding:18px 20px 0">
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:1px;background:#E7E4DE;border:1px solid #E7E4DE;border-radius:12px;overflow:hidden">
+            <div style="background:#FFFFFF;padding:12px 14px"><p style="margin:0 0 3px;font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:#9B968D;font-weight:600">Khổ giấy</p><p style="margin:0;font-size:14px;font-weight:600;color:#1C1B1A">90 × 54 mm</p></div>
+            <div style="background:#FFFFFF;padding:12px 14px"><p style="margin:0 0 3px;font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:#9B968D;font-weight:600">Chất liệu</p><p style="margin:0;font-size:14px;font-weight:600;color:#1C1B1A">Giấy mỹ thuật</p></div>
+            <div style="background:#FFFFFF;padding:12px 14px"><p style="margin:0 0 3px;font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:#9B968D;font-weight:600">Định lượng</p><p style="margin:0;font-size:14px;font-weight:600;color:#1C1B1A">350 gsm</p></div>
+            <div style="background:#FFFFFF;padding:12px 14px"><p style="margin:0 0 3px;font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:#9B968D;font-weight:600">Cán màng</p><p style="margin:0;font-size:14px;font-weight:600;color:#1C1B1A">Mờ 2 mặt</p></div>
+            <div style="background:#FFFFFF;padding:12px 14px;grid-column:1 / -1"><p style="margin:0 0 3px;font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:#9B968D;font-weight:600">Số lượng tối thiểu</p><p style="margin:0;font-size:14px;font-weight:600;color:#1C1B1A">2 hộp (200 chiếc)</p></div>
+          </div>
+        </div>
+        <!-- description blocks -->
+        <div style="padding:24px 20px 0">
+          <h2 style="margin:0 0 8px;font-family:Lora,serif;font-size:19px;font-weight:600;color:#1C1B1A">Vì sao chọn ép kim?</h2>
+          <p style="margin:0 0 16px;font-size:13.5px;line-height:1.75;color:#4A4741;text-wrap:pretty">Chi tiết ép kim bắt sáng tinh tế, không bong tróc theo thời gian. Vị trí ép được cân chỉnh theo từng thiết kế.</p>
+          <div style="text-align:center;padding:6px 8px 18px">
+            <p style="margin:0;font-family:Lora,serif;font-size:17px;line-height:1.55;color:#1C1B1A;font-style:italic">“Block trích dẫn kiểu editorial — căn giữa, serif nghiêng.”</p>
+            <p style="margin:8px 0 0;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#9B968D">— Khách hàng doanh nghiệp</p>
+          </div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:center">
+            <p style="margin:0;font-size:12.5px;line-height:1.65;color:#4A4741">Block 2 cột: text trước, ảnh sau — nhịp đọc xen kẽ.</p>
+            <div style="height:110px;border-radius:2px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 12px,#E9E6E0 12px,#E9E6E0 24px);display:flex;align-items:center;justify-content:center"><span style="font-family:ui-monospace,Menlo,monospace;font-size:10px;color:#8A857C">ảnh</span></div>
+          </div>
+        </div>
+        <!-- related -->
+        <div style="padding:26px 20px 0">
+          <p style="margin:0 0 12px;font-size:10.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#9B968D;border-top:1px solid #E7E4DE;padding-top:16px">Sản phẩm liên quan</p>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
+            <div><div style="height:104px;border-radius:2px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 10px,#E9E6E0 10px,#E9E6E0 20px)"></div><p style="margin:8px 0 0;font-family:Lora,serif;font-size:13.5px;font-weight:600;color:#1C1B1A">Danh thiếp cán mờ</p><p style="margin:2px 0 0;font-size:11px;color:#9B968D">Từ 2 hộp</p></div>
+            <div><div style="height:104px;border-radius:2px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 10px,#E9E6E0 10px,#E9E6E0 20px)"></div><p style="margin:8px 0 0;font-family:Lora,serif;font-size:13.5px;font-weight:600;color:#1C1B1A">Catalogue A4</p><p style="margin:2px 0 0;font-size:11px;color:#9B968D">Từ 100 cuốn</p></div>
+          </div>
+        </div>
+        <div style="height:22px"></div>
+        <!-- sticky CTA pill -->
+        <div style="position:relative">
+          <div style="position:absolute;top:-20px;right:16px;font-family:ui-monospace,Menlo,monospace;font-size:9.5px;color:#8A857C">↓ sticky, pill nổi có lề</div>
+          <div style="padding:0 16px 16px;background:linear-gradient(to top,#FBFAF7 70%,#FBFAF700)">
+            <div style="display:flex;gap:10px">
+              <div style="flex:1;display:flex;align-items:center;gap:10px;height:52px;background:#0068FF;border-radius:99px;justify-content:center;box-shadow:0 8px 20px rgba(0,104,255,.28)">
+                <div style="width:24px;height:24px;background:#FFFFFF;border-radius:99px;display:flex;align-items:center;justify-content:center;color:#0068FF;font-weight:700;font-size:12.5px">Z</div>
+                <span style="color:#fff;font-size:14.5px;font-weight:700">Báo giá qua Zalo</span>
+              </div>
+              <div style="width:52px;height:52px;border-radius:99px;background:#FFFFFF;border:1px solid #E7E4DE;display:flex;align-items:center;justify-content:center;font-size:17px">✆</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ 1c ============ -->
+    <div class="dv-opt" id="1c">
+      <div class="dv-olabel"><a class="dv-oid" href="#1c">1c</a>Kỹ thuật — thumbnail rail, thông số dotted-leader, CTA đôi</div>
+      <div class="dv-card" style="width:390px;background:#FAFAF8">
+        <!-- header navy -->
+        <div style="display:flex;align-items:center;justify-content:space-between;height:56px;padding:0 16px;background:#24406B">
+          <div style="display:flex;align-items:center;gap:9px">
+            <div style="width:28px;height:28px;background:#FFFFFF;border-radius:6px;display:flex;align-items:center;justify-content:center;color:#24406B;font-weight:700;font-size:13px">HD</div>
+            <span style="font-weight:700;font-size:14.5px;color:#FFFFFF">Hoàng Dung</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:12px">
+            <span style="font-size:11.5px;font-weight:600;color:#FFFFFF">VI <span style="color:#7E93B5">| EN</span></span>
+            <div style="display:flex;flex-direction:column;gap:4px;padding:6px 2px">
+              <span style="width:18px;height:2px;background:#FFFFFF;border-radius:2px"></span>
+              <span style="width:18px;height:2px;background:#FFFFFF;border-radius:2px"></span>
+            </div>
+          </div>
+        </div>
+        <!-- gallery with thumbs -->
+        <div style="padding:14px 16px 0">
+          <div style="position:relative;height:260px;border:1px solid #E7E4DE;border-radius:8px;overflow:hidden;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 12px,#E9E6E0 12px,#E9E6E0 24px);display:flex;align-items:center;justify-content:center">
+            <span style="font-family:ui-monospace,Menlo,monospace;font-size:11px;color:#8A857C;background:#FFFFFFCC;padding:4px 8px;border-radius:4px">ảnh chính — chạm để zoom</span>
+          </div>
+          <div style="display:flex;gap:8px;padding-top:8px">
+            <div style="width:62px;height:48px;border-radius:6px;border:2px solid #24406B;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 8px,#E9E6E0 8px,#E9E6E0 16px)"></div>
+            <div style="width:62px;height:48px;border-radius:6px;border:1px solid #E7E4DE;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 8px,#E9E6E0 8px,#E9E6E0 16px)"></div>
+            <div style="width:62px;height:48px;border-radius:6px;border:1px solid #E7E4DE;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 8px,#E9E6E0 8px,#E9E6E0 16px)"></div>
+            <div style="width:62px;height:48px;border-radius:6px;border:1px solid #E7E4DE;display:flex;align-items:center;justify-content:center;font-size:11px;color:#6E6A63;background:#F1EFEA">+2</div>
+          </div>
+        </div>
+        <!-- title -->
+        <div style="padding:16px 16px 0">
+          <h1 style="margin:0 0 4px;font-size:21px;line-height:1.3;font-weight:700;color:#1C1B1A;text-wrap:pretty">Danh thiếp ép kim trên giấy mỹ thuật</h1>
+          <p style="margin:0;font-size:12px;color:#6E6A63">Mã: <span style="font-family:ui-monospace,Menlo,monospace;color:#1C1B1A">DT-EK-350</span> · Danh mục: Danh thiếp</p>
+        </div>
+        <!-- spec sheet -->
+        <div style="padding:16px 16px 0">
+          <div style="background:#FFFFFF;border:1px solid #E7E4DE;border-radius:8px;padding:14px 14px 6px">
+            <p style="margin:0 0 10px;font-size:10.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#24406B">Thông số kỹ thuật</p>
+            <div style="display:flex;align-items:baseline;gap:8px;padding:0 0 10px"><span style="font-size:13px;color:#6E6A63;flex:none">Khổ giấy</span><span style="flex:1;border-bottom:1px dotted #C9C4BB;transform:translateY(-3px)"></span><span style="font-family:ui-monospace,Menlo,monospace;font-size:12.5px;color:#1C1B1A;flex:none">90×54 mm</span></div>
+            <div style="display:flex;align-items:baseline;gap:8px;padding:0 0 10px"><span style="font-size:13px;color:#6E6A63;flex:none">Chất liệu</span><span style="flex:1;border-bottom:1px dotted #C9C4BB;transform:translateY(-3px)"></span><span style="font-family:ui-monospace,Menlo,monospace;font-size:12.5px;color:#1C1B1A;flex:none">Giấy mỹ thuật</span></div>
+            <div style="display:flex;align-items:baseline;gap:8px;padding:0 0 10px"><span style="font-size:13px;color:#6E6A63;flex:none">Định lượng</span><span style="flex:1;border-bottom:1px dotted #C9C4BB;transform:translateY(-3px)"></span><span style="font-family:ui-monospace,Menlo,monospace;font-size:12.5px;color:#1C1B1A;flex:none">350 gsm</span></div>
+            <div style="display:flex;align-items:baseline;gap:8px;padding:0 0 10px"><span style="font-size:13px;color:#6E6A63;flex:none">Cán màng</span><span style="flex:1;border-bottom:1px dotted #C9C4BB;transform:translateY(-3px)"></span><span style="font-family:ui-monospace,Menlo,monospace;font-size:12.5px;color:#1C1B1A;flex:none">Mờ 2 mặt</span></div>
+            <div style="display:flex;align-items:baseline;gap:8px;padding:0 0 10px"><span style="font-size:13px;color:#6E6A63;flex:none">SL tối thiểu</span><span style="flex:1;border-bottom:1px dotted #C9C4BB;transform:translateY(-3px)"></span><span style="font-family:ui-monospace,Menlo,monospace;font-size:12.5px;color:#1C1B1A;flex:none">2 hộp</span></div>
+          </div>
+        </div>
+        <!-- description blocks -->
+        <div style="padding:20px 16px 0">
+          <div style="display:flex;align-items:baseline;gap:10px;margin-bottom:8px"><span style="font-family:ui-monospace,Menlo,monospace;font-size:11px;color:#24406B;font-weight:700">01</span><h2 style="margin:0;font-size:16px;font-weight:700;color:#1C1B1A">Vì sao chọn ép kim?</h2></div>
+          <p style="margin:0 0 14px;font-size:13.5px;line-height:1.7;color:#4A4741;text-wrap:pretty">Chi tiết ép kim bắt sáng tinh tế, không bong tróc theo thời gian.</p>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:6px">
+            <div style="background:#FFFFFF;border:1px solid #E7E4DE;border-radius:8px;padding:12px"><p style="margin:0 0 4px;font-size:11px;font-weight:700;color:#24406B;text-transform:uppercase;letter-spacing:.06em">In offset</p><p style="margin:0;font-size:12px;line-height:1.55;color:#4A4741">Block so sánh chia cột — vế trái</p></div>
+            <div style="background:#FFFFFF;border:1px solid #E7E4DE;border-radius:8px;padding:12px"><p style="margin:0 0 4px;font-size:11px;font-weight:700;color:#24406B;text-transform:uppercase;letter-spacing:.06em">Ép kim</p><p style="margin:0;font-size:12px;line-height:1.55;color:#4A4741">Block so sánh chia cột — vế phải</p></div>
+          </div>
+        </div>
+        <!-- related -->
+        <div style="padding:20px 0 0">
+          <div style="display:flex;justify-content:space-between;align-items:baseline;padding:0 16px 10px"><h2 style="margin:0;font-size:15px;font-weight:700;color:#1C1B1A">Sản phẩm liên quan</h2></div>
+          <div style="display:flex;gap:10px;padding:0 16px 4px;overflow:hidden">
+            <div style="flex:none;width:150px;background:#fff;border:1px solid #E7E4DE;border-radius:8px;overflow:hidden"><div style="height:96px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 10px,#E9E6E0 10px,#E9E6E0 20px)"></div><div style="padding:9px 10px 11px"><p style="margin:0;font-size:12px;font-weight:600;color:#1C1B1A">Tờ rơi A5</p><p style="margin:3px 0 0;font-family:ui-monospace,Menlo,monospace;font-size:10px;color:#6E6A63">150gsm · từ 500 tờ</p></div></div>
+            <div style="flex:none;width:150px;background:#fff;border:1px solid #E7E4DE;border-radius:8px;overflow:hidden"><div style="height:96px;background:repeating-linear-gradient(45deg,#F1EFEA,#F1EFEA 10px,#E9E6E0 10px,#E9E6E0 20px)"></div><div style="padding:9px 10px 11px"><p style="margin:0;font-size:12px;font-weight:600;color:#1C1B1A">Hộp giấy cứng</p><p style="margin:3px 0 0;font-family:ui-monospace,Menlo,monospace;font-size:10px;color:#6E6A63">theo yêu cầu</p></div></div>
+          </div>
+        </div>
+        <div style="height:18px"></div>
+        <!-- sticky dual CTA -->
+        <div style="position:relative">
+          <div style="position:absolute;top:-22px;right:12px;font-family:ui-monospace,Menlo,monospace;font-size:9.5px;color:#8A857C">↓ sticky, CTA đôi</div>
+          <div style="background:#FFFFFF;border-top:1px solid #E7E4DE;padding:10px 16px 14px;display:flex;gap:10px">
+            <div style="width:52px;height:52px;border-radius:10px;border:1.5px solid #24406B;display:flex;align-items:center;justify-content:center;color:#24406B;font-size:17px">✆</div>
+            <div style="flex:1;display:flex;align-items:center;gap:10px;height:52px;background:#0068FF;border-radius:10px;justify-content:center">
+              <div style="width:26px;height:26px;background:#FFFFFF;border-radius:7px;display:flex;align-items:center;justify-content:center;color:#0068FF;font-weight:700;font-size:14px">Z</div>
+              <span style="color:#fff;font-size:15px;font-weight:700">Báo giá qua Zalo</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ 1d mini style guide ============ -->
+    <div class="dv-opt" id="1d">
+      <div class="dv-olabel"><a class="dv-oid" href="#1d">1d</a>Hệ màu &amp; chữ dùng chung (tóm tắt)</div>
+      <div class="dv-card" style="width:340px;padding:20px">
+        <p style="margin:0 0 10px;font-size:10.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#9B968D">Bảng màu</p>
+        <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-bottom:6px">
+          <div style="height:44px;border-radius:8px;background:#1C1B1A"></div>
+          <div style="height:44px;border-radius:8px;background:#24406B"></div>
+          <div style="height:44px;border-radius:8px;background:#0068FF"></div>
+          <div style="height:44px;border-radius:8px;background:#FAFAF8;border:1px solid #E7E4DE"></div>
+          <div style="height:44px;border-radius:8px;background:#E7E4DE"></div>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:8px;font-family:ui-monospace,Menlo,monospace;font-size:8.5px;color:#6E6A63;text-align:center;margin-bottom:18px">
+          <span>mực<br>1C1B1A</span><span>navy<br>24406B</span><span>Zalo<br>0068FF</span><span>giấy<br>FAFAF8</span><span>viền<br>E7E4DE</span>
+        </div>
+        <p style="margin:0 0 10px;font-size:10.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#9B968D">Typography</p>
+        <p style="margin:0 0 2px;font-size:20px;font-weight:700;color:#1C1B1A">Be Vietnam Pro — tiêu đề &amp; UI</p>
+        <p style="margin:0 0 10px;font-size:13.5px;line-height:1.6;color:#4A4741">Be Vietnam Pro 400 cho nội dung, hỗ trợ tiếng Việt đầy đủ, có sẵn trên Google Fonts.</p>
+        <p style="margin:0 0 18px;font-family:Lora,serif;font-size:18px;font-style:italic;color:#1C1B1A">Lora — chỉ dùng nếu chọn hướng <a class="dv-oid" href="#1b">1b</a></p>
+        <p style="margin:0 0 10px;font-size:10.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#9B968D">Buttons (cao ≥ 44px)</p>
+        <div style="display:flex;flex-direction:column;gap:8px">
+          <div style="display:flex;align-items:center;gap:9px;height:48px;background:#0068FF;border-radius:10px;justify-content:center"><div style="width:22px;height:22px;background:#fff;border-radius:6px;display:flex;align-items:center;justify-content:center;color:#0068FF;font-weight:700;font-size:12px">Z</div><span style="color:#fff;font-size:14px;font-weight:700">CTA chính — Zalo</span></div>
+          <div style="display:flex;align-items:center;height:48px;background:#24406B;border-radius:10px;justify-content:center"><span style="color:#fff;font-size:14px;font-weight:600">Nút phụ — navy</span></div>
+          <div style="display:flex;align-items:center;height:48px;background:#FFFFFF;border:1.5px solid #E7E4DE;border-radius:10px;justify-content:center"><span style="color:#1C1B1A;font-size:14px;font-weight:600">Nút viền — trung tính</span></div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+  <p class="dv-next">Tiếp theo: "chốt <a class="dv-oid" href="#1a">1a</a>, làm bản desktop + các trang còn lại" · "lấy bố cục <a class="dv-oid" href="#1a">1a</a> nhưng dùng serif của <a class="dv-oid" href="#1b">1b</a>" · "cho xem thêm hướng khác"</p>
+</section>
+
+</x-dc>
+</body>
+</html>
