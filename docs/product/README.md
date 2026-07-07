@@ -12,9 +12,18 @@ structure is healthier than fake product truth.
 
 ## Current Product Contracts
 
-- `symphony-web-ui-controller.md` - Local Web UI controller for Harness Symphony
-  task execution, review, dependency blocking, Codex event logs, PR review, and
-  sync.
+Derived from `SPEC.md` (Photocopy Hoàng Dung catalog website) on 2026-07-07;
+see `spec-intake.md` for the decomposition record.
+
+- `overview.md` - Business goals, constraints, stack, sitemap, contact
+  behavior, non-functional requirements.
+- `catalog.md` - Product types, products, images, listing/detail behavior.
+- `page-builder.md` - Custom locked 6-block content builder.
+- `blog.md` - Bilingual blog with shared block bodies.
+- `partners-and-about.md` - Partners grid and About page content.
+- `permissions.md` - Auth, RBAC matrix, RLS enforcement (hard gate).
+- `i18n-seo.md` - Bilingual routing and technical SEO requirements.
+- `design-system.md` - Design tokens and pointer to the UI mockup contract.
 
 ## Update Rule
 
