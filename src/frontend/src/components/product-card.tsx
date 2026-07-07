@@ -9,10 +9,13 @@ export function ProductCard({
   product,
   locale,
   showCategory = true,
+  showMeta = true,
 }: {
   product: Product;
   locale: Locale;
   showCategory?: boolean;
+  /** Homepage featured cards (mockup 2d) omit the meta line. */
+  showMeta?: boolean;
 }) {
   const type = productTypeOf(product);
   return (
@@ -31,9 +34,11 @@ export function ProductCard({
       <p className="mt-1 font-serif text-[13.5px] font-semibold leading-[1.35] text-ink md:text-[15.5px]">
         {productName(product, locale)}
       </p>
-      <p className="mt-[3px] text-[11px] text-faint md:text-xs">
-        {localized(product.cardMetaVi, product.cardMetaEn, locale)}
-      </p>
+      {showMeta && (
+        <p className="mt-[3px] text-[11px] text-faint md:text-xs">
+          {localized(product.cardMetaVi, product.cardMetaEn, locale)}
+        </p>
+      )}
     </Link>
   );
 }

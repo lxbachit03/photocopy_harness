@@ -59,6 +59,13 @@ export async function getProducts(filter: ProductFilter = {}): Promise<Product[]
   return result;
 }
 
+export async function getFeaturedProducts(limit = 3): Promise<Product[]> {
+  return products
+    .filter(isPubliclyVisible)
+    .filter((p) => p.featured)
+    .slice(0, limit);
+}
+
 export async function getProductBySlug(slug: string): Promise<Product | undefined> {
   return products.filter(isPubliclyVisible).find((p) => p.slug === slug);
 }

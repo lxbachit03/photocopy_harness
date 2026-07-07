@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 104" width="240" height="104" role="img" aria-label="HÒA BÌNH">
+  <circle cx="24" cy="52" r="13" fill="#6E6A63"/><circle cx="40" cy="52" r="13" fill="none" stroke="#6E6A63" stroke-width="3.5"/>
+  <text x="60" y="57" font-family="'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="2" fill="#6E6A63">HÒA BÌNH</text>
+  <text x="60" y="74" font-family="'Helvetica Neue', Arial, sans-serif" font-size="9" letter-spacing="3" fill="#6E6A63" opacity=".55">COFFEE</text>
+</svg>

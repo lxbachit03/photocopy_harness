@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 104" width="240" height="104" role="img" aria-label="Mekong Foods">
+  <path d="M12 46 Q21 40 30 46 T48 46 M12 56 Q21 50 30 56 T48 56" fill="none" stroke="#6E6A63" stroke-width="3.5" stroke-linecap="round"/>
+  <text x="60" y="57" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-weight="600" letter-spacing="0" fill="#6E6A63">Mekong Foods</text>
+  <text x="60" y="74" font-family="'Helvetica Neue', Arial, sans-serif" font-size="9" letter-spacing="3" fill="#6E6A63" opacity=".55">FOOD</text>
+</svg>

@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import {
   foldDiacritics,
+  getFeaturedProducts,
   getProductBySlug,
   getProducts,
   getRelatedProducts,
@@ -53,6 +54,15 @@ describe("search", () => {
   it("combines search with type filter", async () => {
     const result = await getProducts({ cat: "danh-thiep", q: "ep kim" });
     expect(result.map((p) => p.slug)).toEqual(["danh-thiep-ep-kim"]);
+  });
+});
+
+describe("featured products", () => {
+  it("returns only featured, published products up to the limit", async () => {
+    const result = await getFeaturedProducts(3);
+    expect(result.length).toBeGreaterThan(0);
+    expect(result.length).toBeLessThanOrEqual(3);
+    expect(result.every((p) => p.featured && p.status === "published")).toBe(true);
   });
 });
 

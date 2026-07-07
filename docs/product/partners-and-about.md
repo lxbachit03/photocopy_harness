@@ -12,6 +12,16 @@
 | description_vi / _en | text | Short "printed project" description |
 | sort_order | int | Grid order |
 
+### Homepage Logo Carousel (US-004, added 2026-07-08)
+
+The homepage "customers" section is an auto-scrolling carousel of partner
+logos (human-requested addition; not in mockup `2d`). It renders partners in
+`sort_order`, pauses on hover and under `prefers-reduced-motion`, and keeps
+partner names in the SSR HTML. Ten sample partners with placeholder SVG
+wordmark logos (`src/frontend/public/partners/`) stand in until the owner
+provides the real client list — same checklist item as the "200+" trust-band
+figure.
+
 ### Public Page (mockups `2i`, `3c`)
 
 - Serif H1 ("200+ doanh nghiệp đã tin tưởng" — the number is a placeholder
