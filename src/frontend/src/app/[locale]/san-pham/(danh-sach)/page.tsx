@@ -82,7 +82,13 @@ export default async function ProductListingPage({ params, searchParams }: PageP
       </div>
 
       <div className="pt-3 md:pt-5">
-        <FilterChips types={types} locale={locale} activeCat={cat} q={q} />
+        <FilterChips
+          items={types.map((t) => ({ slug: t.slug, labelVi: t.nameVi, labelEn: t.nameEn }))}
+          basePath="/san-pham"
+          locale={locale}
+          activeCat={cat}
+          q={q}
+        />
       </div>
 
       <div className="grid grid-cols-2 gap-3.5 pt-[18px] md:grid-cols-4 md:gap-6 md:pt-7">

@@ -2,6 +2,7 @@ import Link from "next/link";
 import { PartnerCarousel } from "../../components/partner-carousel";
 import { ProductCard } from "../../components/product-card";
 import { StripedPlaceholder } from "../../components/striped-placeholder";
+import { TrustBand } from "../../components/trust-band";
 import { ZaloButton } from "../../components/zalo-button";
 import { getFeaturedProducts, getProductTypes } from "../../lib/catalog/queries";
 import { getPartners } from "../../lib/partners/queries";
@@ -61,33 +62,6 @@ export default async function HomePage({
   ]);
   const listingPath = localePath(locale, "/san-pham");
 
-  const trustBand = [
-    {
-      number: localized("20 năm", "20 years", locale),
-      desktop: localized(
-        "kinh nghiệm in ấn & gia công",
-        "of printing & finishing experience",
-        locale,
-      ),
-      mobile: localized("kinh nghiệm", "experience", locale),
-    },
-    {
-      // Placeholder figure — owner to confirm the real number (US-004 checklist).
-      number: "200+",
-      desktop: localized("doanh nghiệp đã hợp tác", "businesses served", locale),
-      mobile: localized("đối tác", "partners", locale),
-    },
-    {
-      number: "24h",
-      desktop: localized(
-        "in nhanh với ấn phẩm phổ thông",
-        "quick printing for standard items",
-        locale,
-      ),
-      mobile: localized("in nhanh", "quick print", locale),
-    },
-  ];
-
   return (
     <main className="flex-1 pb-5 md:pb-0">
       {/* Hero — desktop: text | image; mobile: image first */}
@@ -133,23 +107,8 @@ export default async function HomePage({
       </div>
 
       {/* Trust band */}
-      <div className="mx-auto mt-6 grid w-full max-w-[1200px] grid-cols-3 border-y border-line max-md:mx-5 max-md:w-auto md:mt-0">
-        {trustBand.map((cell, index) => (
-          <div
-            key={cell.number}
-            className={`px-1.5 py-4 text-center md:px-9 md:py-7 md:text-left ${
-              index < 2 ? "border-r border-line" : ""
-            }`}
-          >
-            <p className="font-serif text-xl font-semibold text-ink md:text-[34px]">
-              {cell.number}
-            </p>
-            <p className="mt-0.5 text-[10px] text-muted md:mt-1 md:text-[12.5px]">
-              <span className="md:hidden">{cell.mobile}</span>
-              <span className="hidden md:inline">{cell.desktop}</span>
-            </p>
-          </div>
-        ))}
+      <div className="mt-6 md:mt-0">
+        <TrustBand locale={locale} />
       </div>
 
       <div className="mx-auto w-full max-w-[1200px] px-5 md:px-9">

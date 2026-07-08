@@ -1,24 +1,40 @@
 import Link from "next/link";
 import { localized, type Locale } from "../lib/i18n";
-import type { ProductType } from "../lib/catalog/types";
 import { localePath } from "../lib/site";
 
-function chipHref(locale: Locale, cat: string | undefined, q: string | undefined) {
+export interface ChipItem {
+  slug: string;
+  labelVi: string;
+  labelEn?: string;
+}
+
+function chipHref(
+  locale: Locale,
+  basePath: string,
+  cat: string | undefined,
+  q: string | undefined,
+) {
   const params = new URLSearchParams();
   if (cat) params.set("cat", cat);
   if (q) params.set("q", q);
   const qs = params.toString();
-  return `${localePath(locale, "/san-pham")}${qs ? `?${qs}` : ""}`;
+  return `${localePath(locale, basePath)}${qs ? `?${qs}` : ""}`;
 }
 
-/** Single-select product-type filter chips; horizontal scroll on mobile. */
+/**
+ * Single-select filter chips over the `?cat=` query param; horizontal
+ * scroll on mobile. Shared by the product listing and the blog list.
+ */
 export function FilterChips({
-  types,
+  items,
+  basePath,
   locale,
   activeCat,
   q,
 }: {
-  types: ProductType[];
+  items: ChipItem[];
+  /** Locale-less path the chips link to, e.g. "/san-pham" or "/blog". */
+  basePath: string;
   locale: Locale;
   activeCat?: string;
   q?: string;
@@ -30,16 +46,19 @@ export function FilterChips({
 
   return (
     <div className="scrollbar-none -mx-4 flex gap-2 overflow-x-auto px-4 md:mx-0 md:flex-wrap md:px-0">
-      <Link href={chipHref(locale, undefined, q)} className={activeCat ? idle : active}>
+      <Link
+        href={chipHref(locale, basePath, undefined, q)}
+        className={activeCat ? idle : active}
+      >
         {localized("Tất cả", "All", locale)}
       </Link>
-      {types.map((type) => (
+      {items.map((item) => (
         <Link
-          key={type.slug}
-          href={chipHref(locale, type.slug, q)}
-          className={activeCat === type.slug ? active : idle}
+          key={item.slug}
+          href={chipHref(locale, basePath, item.slug, q)}
+          className={activeCat === item.slug ? active : idle}
         >
-          {localized(type.nameVi, type.nameEn, locale)}
+          {localized(item.labelVi, item.labelEn, locale)}
         </Link>
       ))}
     </div>
