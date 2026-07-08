@@ -98,6 +98,17 @@ None yet.
   featured names present while non-featured and draft products are absent,
   category links carry `?cat=`, all 10 partner names in SSR HTML, marquee
   class present, CTA band copy, EN hero + EN carousel heading, root 308 → /vi.
+2026-07-08 (carousel fix, intervention #2 — human reported the loop frozen):
+
+- Cause: `prefers-reduced-motion` paused the marquee at position 0 forever
+  (the reporter's machine has Reduce Motion on), hiding most logos; the
+  -50% loop also had a 24px seam because copy gaps weren't in the period.
+- Fix verified in real Chromium via playwright-core: normal mode
+  `playState=running`, transform advances, `copy width == track/2` exactly
+  (seamless); with `reducedMotion: reduce` the animation is `none`, the
+  duplicate copy is `display:none`, and all 10 logos render as a static
+  wrapped grid. `npm test` 22/22; lint + build pass.
+
 - Platform: headless-Chromium screenshots at 390px and 1200px match mockups
   `2d`/`2e` (desktop hero 2-col with full-bleed image, trust band, featured
   3-col, 6 category cards, navy CTA band; mobile image-first hero, stacked

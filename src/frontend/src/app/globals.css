@@ -51,7 +51,9 @@ body {
 
 @utility animate-marquee {
   animation: marquee 35s linear infinite;
+  /* Reduced motion: the carousel becomes a static wrapped grid instead
+     (see PartnerCarousel), so kill the animation rather than pause it. */
   @media (prefers-reduced-motion: reduce) {
-    animation-play-state: paused;
+    animation: none;
   }
 }
