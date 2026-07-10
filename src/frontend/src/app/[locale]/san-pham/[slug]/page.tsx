@@ -95,7 +95,7 @@ export default async function ProductDetailPage({ params }: PageProps) {
         </nav>
 
         <div className="grid gap-0 md:grid-cols-[1.1fr_1fr] md:gap-11 md:pt-5">
-          <ProductGallery images={images} />
+          <ProductGallery images={images} name={name} />
           <div className="px-5 pt-[18px] md:px-0 md:pt-0">
             <p className="mb-1.5 text-[10.5px] font-semibold uppercase tracking-[0.14em] text-navy md:mb-2 md:text-[11px]">
               {typeName}

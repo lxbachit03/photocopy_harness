@@ -5,7 +5,7 @@ Mockups: `3d` (lightbox mobile), `3e` (lightbox desktop).
 
 ## Status
 
-planned
+implemented
 
 ## Lane
 
@@ -72,4 +72,24 @@ None.
 
 ## Evidence
 
-None yet.
+2026-07-10:
+
+- Unit: `npm test` 51/51 pass (9 new in `src/lib/lightbox.test.ts`:
+  wrap/clamp navigation, zoom toggle + label, swipe gesture rules incl.
+  no-dismiss-while-zoomed).
+- Integration: `npm run lint` + `npm run build` pass; `qrcode` dependency
+  added for build-time SVG generation (no client JS, no API).
+- E2E (Playwright, prod server): desktop 1200 — click main image opens the
+  dialog with name + "· n / 5" counter, ArrowRight advances to 2/5, Zoom
+  control toggles 100%↔200% (`scale(2)` applied), Esc closes and removes
+  the body flag; "+N" cell opens at image 5. Mobile 390 — tap opens; the
+  sticky Zalo CTA computes `display:none` while open; zoom pill and arrows
+  hidden per mockup 3d; body scroll locked. QR card renders beside the
+  scan caption on desktop.
+- Platform: screenshots 390/1200 match `3d`/`3e` (overlay `#131211`, header
+  layout, 44px close, 48px arrows, thumbnail strip with active white
+  outline and 50% siblings). Reduced motion: the lightbox has no entrance
+  animation and uses `motion-safe:` transitions only, so open/close/zoom
+  are static-safe by construction.
+- Touch gestures (pinch beyond double-tap 2×) are unit-covered via
+  `swipeAction`; real-device pinch-zoom left to manual QA at launch.

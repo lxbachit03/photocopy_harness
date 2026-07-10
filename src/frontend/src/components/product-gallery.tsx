@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import { useState } from "react";
+import { Lightbox } from "./lightbox";
 import { StripedPlaceholder } from "./striped-placeholder";
 
 export interface GalleryImage {
@@ -44,11 +45,19 @@ function CounterPill({ current, total }: { current: number; total: number }) {
 /**
  * Detail-page gallery per mockups `2a` (desktop: main image + 86×64
  * thumbnails with a "+N" overflow cell) and `1b` (mobile: full-bleed
- * swipeable strip with a counter pill). The lightbox on click is E06 scope.
+ * swipeable strip with a counter pill). Click/tap opens the lightbox
+ * (mockups `3d`/`3e`) at the tapped image — US-008.
  */
-export function ProductGallery({ images }: { images: GalleryImage[] }) {
+export function ProductGallery({
+  images,
+  name,
+}: {
+  images: GalleryImage[];
+  name: string;
+}) {
   const [active, setActive] = useState(0);
   const [mobileIndex, setMobileIndex] = useState(0);
+  const [lightboxAt, setLightboxAt] = useState<number | null>(null);
 
   if (images.length === 0) {
     return <StripedPlaceholder className="h-[300px] w-full md:h-[440px]" />;
@@ -69,10 +78,16 @@ export function ProductGallery({ images }: { images: GalleryImage[] }) {
             setMobileIndex(Math.round(el.scrollLeft / el.clientWidth));
           }}
         >
-          {images.map((image) => (
-            <div key={image.id} className="w-full shrink-0 snap-center">
+          {images.map((image, index) => (
+            <button
+              key={image.id}
+              type="button"
+              aria-label={image.alt}
+              onClick={() => setLightboxAt(index)}
+              className="w-full shrink-0 snap-center"
+            >
               <GalleryImageView image={image} className="h-[300px] w-full !rounded-none" />
-            </div>
+            </button>
           ))}
         </div>
         <CounterPill current={mobileIndex + 1} total={images.length} />
@@ -81,7 +96,14 @@ export function ProductGallery({ images }: { images: GalleryImage[] }) {
       {/* Desktop: main image + thumbnail row */}
       <div className="hidden md:block">
         <div className="relative">
-          <GalleryImageView image={images[active]} className="h-[440px] w-full" />
+          <button
+            type="button"
+            aria-label={images[active].alt}
+            onClick={() => setLightboxAt(active)}
+            className="block w-full cursor-zoom-in"
+          >
+            <GalleryImageView image={images[active]} className="h-[440px] w-full" />
+          </button>
           <CounterPill current={active + 1} total={images.length} />
         </div>
         {images.length > 1 && (
@@ -103,13 +125,27 @@ export function ProductGallery({ images }: { images: GalleryImage[] }) {
               </button>
             ))}
             {collapse && (
-              <div className="flex h-16 w-[86px] items-center justify-center rounded-[2px] border border-line bg-[#F1EFEA] text-xs text-muted">
+              <button
+                type="button"
+                aria-label={`+${overflowCount}`}
+                onClick={() => setLightboxAt(maxThumbs)}
+                className="flex h-16 w-[86px] items-center justify-center rounded-[2px] border border-line bg-[#F1EFEA] text-xs text-muted"
+              >
                 +{overflowCount}
-              </div>
+              </button>
             )}
           </div>
         )}
       </div>
+
+      {lightboxAt !== null && (
+        <Lightbox
+          images={images}
+          name={name}
+          initialIndex={lightboxAt}
+          onClose={() => setLightboxAt(null)}
+        />
+      )}
     </div>
   );
 }

@@ -57,3 +57,12 @@ body {
     animation: none;
   }
 }
+
+/* Image lightbox (US-008): lock scroll and hide the mobile sticky Zalo CTA
+   while the overlay is open (docs/product/overview.md contact behavior). */
+body[data-lightbox-open] {
+  overflow: hidden;
+}
+body[data-lightbox-open] .js-sticky-cta {
+  display: none;
+}
