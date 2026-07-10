@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { PartnerCarousel } from "../../components/partner-carousel";
 import { ProductCard } from "../../components/product-card";
@@ -7,9 +8,24 @@ import { ZaloButton } from "../../components/zalo-button";
 import { getFeaturedProducts, getProductTypes } from "../../lib/catalog/queries";
 import { getPartners } from "../../lib/partners/queries";
 import { isLocale, localized, type Locale } from "../../lib/i18n";
+import { pageAlternates, pageOpenGraph, siteMetaByLocale } from "../../lib/seo";
 import { localePath } from "../../lib/site";
 
 /** Homepage per mockups 2d (desktop) and 2e (mobile) — US-004. */
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}): Promise<Metadata> {
+  const { locale: raw } = await params;
+  const locale: Locale = isLocale(raw) ? raw : "vi";
+  const { title, description } = siteMetaByLocale[locale];
+  return {
+    alternates: pageAlternates(locale, ""),
+    openGraph: pageOpenGraph(locale, "", title, description),
+  };
+}
 
 function SecondaryButton({ href, label }: { href: string; label: string }) {
   return (

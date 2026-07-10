@@ -11,6 +11,7 @@ import {
 } from "../../../lib/blog/queries";
 import type { Post } from "../../../lib/blog/types";
 import { isLocale, localized, type Locale } from "../../../lib/i18n";
+import { pageAlternates, pageOpenGraph } from "../../../lib/seo";
 import { localePath } from "../../../lib/site";
 
 /** Blog list per mockups 2f (desktop) and 3a (mobile) — US-005. */
@@ -23,17 +24,21 @@ type PageProps = {
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { locale: raw } = await params;
   const locale: Locale = isLocale(raw) ? raw : "vi";
+  const title = localized(
+    "Kiến thức in ấn — Photocopy Hoàng Dung",
+    "Printing know-how — Photocopy Hoang Dung",
+    locale,
+  );
+  const description = localized(
+    "Bài viết về chất liệu, kỹ thuật và quy trình in ấn từ xưởng in 20 năm kinh nghiệm.",
+    "Articles on materials, techniques, and printing process from a 20-year print shop.",
+    locale,
+  );
   return {
-    title: localized(
-      "Kiến thức in ấn — Photocopy Hoàng Dung",
-      "Printing know-how — Photocopy Hoang Dung",
-      locale,
-    ),
-    description: localized(
-      "Bài viết về chất liệu, kỹ thuật và quy trình in ấn từ xưởng in 20 năm kinh nghiệm.",
-      "Articles on materials, techniques, and printing process from a 20-year print shop.",
-      locale,
-    ),
+    title,
+    description,
+    alternates: pageAlternates(locale, "/blog"),
+    openGraph: pageOpenGraph(locale, "/blog", title, description),
   };
 }
 

@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { SiteFooter } from "../../components/site-footer";
 import { SiteHeader } from "../../components/site-header";
 import { isLocale, locales, type Locale } from "../../lib/i18n";
+import { siteMetaByLocale, siteUrl } from "../../lib/seo";
 import "../globals.css";
 
 const beVietnamPro = Be_Vietnam_Pro({
@@ -23,26 +24,17 @@ export function generateStaticParams() {
   return locales.map((locale) => ({ locale }));
 }
 
-const metadataByLocale: Record<Locale, Metadata> = {
-  vi: {
-    title: "Photocopy Hoàng Dung — In ấn chuyên nghiệp từ 2006",
-    description:
-      "Danh thiếp, catalogue, tờ rơi, hộp giấy, túi giấy, tem nhãn. Xưởng in gia đình 20 năm kinh nghiệm.",
-  },
-  en: {
-    title: "Photocopy Hoang Dung — Professional printing since 2006",
-    description:
-      "Business cards, catalogues, flyers, paper boxes, paper bags, labels. A family print shop with 20 years of experience.",
-  },
-};
-
 export async function generateMetadata({
   params,
 }: {
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
-  const { locale } = await params;
-  return metadataByLocale[isLocale(locale) ? locale : "vi"];
+  const { locale: raw } = await params;
+  const locale: Locale = isLocale(raw) ? raw : "vi";
+  return {
+    metadataBase: new URL(siteUrl),
+    ...siteMetaByLocale[locale],
+  };
 }
 
 export default async function RootLayout({

@@ -14,6 +14,12 @@ import {
 } from "../../../../lib/catalog/queries";
 import { specRows } from "../../../../lib/catalog/specs";
 import { isLocale, localized, type Locale } from "../../../../lib/i18n";
+import {
+  pageAlternates,
+  pageOpenGraph,
+  productJsonLd,
+  serializeJsonLd,
+} from "../../../../lib/seo";
 import { localePath } from "../../../../lib/site";
 
 type PageProps = {
@@ -25,13 +31,21 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const locale: Locale = isLocale(raw) ? raw : "vi";
   const product = await getProductBySlug(slug);
   if (!product) return {};
+  const path = `/san-pham/${product.slug}`;
+  const title = `${productName(product, locale)} — Photocopy Hoàng Dung`;
+  const description = localized(
+    product.shortDescriptionVi,
+    product.shortDescriptionEn,
+    locale,
+  );
+  const images = [...product.images]
+    .sort((a, b) => a.sortOrder - b.sortOrder)
+    .map((image) => image.url);
   return {
-    title: `${productName(product, locale)} — Photocopy Hoàng Dung`,
-    description: localized(
-      product.shortDescriptionVi,
-      product.shortDescriptionEn,
-      locale,
-    ),
+    title,
+    description,
+    alternates: pageAlternates(locale, path),
+    openGraph: pageOpenGraph(locale, path, title, description, { images }),
   };
 }
 
@@ -58,6 +72,12 @@ export default async function ProductDetailPage({ params }: PageProps) {
 
   return (
     <main className="flex-1 pb-[88px] md:pb-6">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: serializeJsonLd(productJsonLd(product, locale)),
+        }}
+      />
       <div className="mx-auto w-full max-w-[1200px] md:px-9">
         {/* Breadcrumb (desktop only; mobile mockup 1b goes straight to the gallery) */}
         <nav className="hidden pt-[18px] text-[12.5px] text-faint md:block">

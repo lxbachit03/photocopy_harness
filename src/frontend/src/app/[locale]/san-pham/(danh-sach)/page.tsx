@@ -6,6 +6,7 @@ import { SearchInput } from "../../../../components/search-input";
 import { ZaloButton } from "../../../../components/zalo-button";
 import { getProducts, getProductTypes } from "../../../../lib/catalog/queries";
 import { isLocale, localized, type Locale } from "../../../../lib/i18n";
+import { pageAlternates, pageOpenGraph } from "../../../../lib/seo";
 
 type PageProps = {
   params: Promise<{ locale: string }>;
@@ -15,17 +16,21 @@ type PageProps = {
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { locale: raw } = await params;
   const locale: Locale = isLocale(raw) ? raw : "vi";
+  const title = localized(
+    "Sản phẩm in ấn — Photocopy Hoàng Dung",
+    "Printed products — Photocopy Hoang Dung",
+    locale,
+  );
+  const description = localized(
+    "Danh thiếp, catalogue, tờ rơi, hộp giấy, túi giấy, tem nhãn — in offset và in nhanh, báo giá qua Zalo.",
+    "Business cards, catalogues, flyers, paper boxes, paper bags, labels — offset and quick printing, quotes via Zalo.",
+    locale,
+  );
   return {
-    title: localized(
-      "Sản phẩm in ấn — Photocopy Hoàng Dung",
-      "Printed products — Photocopy Hoang Dung",
-      locale,
-    ),
-    description: localized(
-      "Danh thiếp, catalogue, tờ rơi, hộp giấy, túi giấy, tem nhãn — in offset và in nhanh, báo giá qua Zalo.",
-      "Business cards, catalogues, flyers, paper boxes, paper bags, labels — offset and quick printing, quotes via Zalo.",
-      locale,
-    ),
+    title,
+    description,
+    alternates: pageAlternates(locale, "/san-pham"),
+    openGraph: pageOpenGraph(locale, "/san-pham", title, description),
   };
 }
 

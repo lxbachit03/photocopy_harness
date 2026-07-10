@@ -4,6 +4,7 @@ import { TrustBand } from "../../../components/trust-band";
 import { ZaloButton } from "../../../components/zalo-button";
 import { getSiteContent } from "../../../lib/site-content/seed";
 import { isLocale, localized, type Locale } from "../../../lib/i18n";
+import { pageAlternates, pageOpenGraph } from "../../../lib/seo";
 
 /** About page per mockups 2h (desktop) and 3b (mobile) — US-006. */
 
@@ -12,17 +13,21 @@ type PageProps = { params: Promise<{ locale: string }> };
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { locale: raw } = await params;
   const locale: Locale = isLocale(raw) ? raw : "vi";
+  const title = localized(
+    "Giới thiệu — Photocopy Hoàng Dung",
+    "About — Photocopy Hoang Dung",
+    locale,
+  );
+  const description = localized(
+    "Một xưởng in gia đình, làm nghề từ 2006 — in offset, in nhanh và gia công sau in.",
+    "A family print shop working since 2006 — offset printing, quick printing, and finishing.",
+    locale,
+  );
   return {
-    title: localized(
-      "Giới thiệu — Photocopy Hoàng Dung",
-      "About — Photocopy Hoang Dung",
-      locale,
-    ),
-    description: localized(
-      "Một xưởng in gia đình, làm nghề từ 2006 — in offset, in nhanh và gia công sau in.",
-      "A family print shop working since 2006 — offset printing, quick printing, and finishing.",
-      locale,
-    ),
+    title,
+    description,
+    alternates: pageAlternates(locale, "/gioi-thieu"),
+    openGraph: pageOpenGraph(locale, "/gioi-thieu", title, description),
   };
 }
 

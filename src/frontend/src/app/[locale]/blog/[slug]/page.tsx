@@ -11,6 +11,7 @@ import {
   readMinutes,
 } from "../../../../lib/blog/queries";
 import { isLocale, localized, type Locale } from "../../../../lib/i18n";
+import { pageAlternates, pageOpenGraph, postPagePath } from "../../../../lib/seo";
 
 /** Blog detail per mockup 2g (mobile; desktop = 720px centered) — US-005. */
 
@@ -21,11 +22,22 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const locale: Locale = isLocale(raw) ? raw : "vi";
   const post = await getPostBySlug(slug);
   if (!post) return {};
+  const path = postPagePath(post);
+  const title =
+    localized(post.metaTitleVi ?? "", post.metaTitleEn, locale) ||
+    `${postTitle(post, locale)} — Photocopy Hoàng Dung`;
+  const description = localized(
+    post.metaDescriptionVi,
+    post.metaDescriptionEn,
+    locale,
+  );
   return {
-    title:
-      localized(post.metaTitleVi ?? "", post.metaTitleEn, locale) ||
-      `${postTitle(post, locale)} — Photocopy Hoàng Dung`,
-    description: localized(post.metaDescriptionVi, post.metaDescriptionEn, locale),
+    title,
+    description,
+    alternates: pageAlternates(locale, path),
+    openGraph: pageOpenGraph(locale, path, title, description, {
+      type: "article",
+    }),
   };
 }
 

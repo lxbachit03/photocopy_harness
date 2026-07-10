@@ -3,6 +3,7 @@ import Image from "next/image";
 import { ZaloButton } from "../../../components/zalo-button";
 import { getPartners } from "../../../lib/partners/queries";
 import { isLocale, localized, type Locale } from "../../../lib/i18n";
+import { pageAlternates, pageOpenGraph } from "../../../lib/seo";
 
 /** Partners page per mockups 2i (desktop) and 3c (mobile) — US-007. */
 
@@ -11,17 +12,21 @@ type PageProps = { params: Promise<{ locale: string }> };
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { locale: raw } = await params;
   const locale: Locale = isLocale(raw) ? raw : "vi";
+  const title = localized(
+    "Đối tác — Photocopy Hoàng Dung",
+    "Partners — Photocopy Hoang Dung",
+    locale,
+  );
+  const description = localized(
+    "Một số đối tác tiêu biểu và ấn phẩm chúng tôi đã thực hiện.",
+    "Selected reference clients and the printed work we produced for them.",
+    locale,
+  );
   return {
-    title: localized(
-      "Đối tác — Photocopy Hoàng Dung",
-      "Partners — Photocopy Hoang Dung",
-      locale,
-    ),
-    description: localized(
-      "Một số đối tác tiêu biểu và ấn phẩm chúng tôi đã thực hiện.",
-      "Selected reference clients and the printed work we produced for them.",
-      locale,
-    ),
+    title,
+    description,
+    alternates: pageAlternates(locale, "/doi-tac"),
+    openGraph: pageOpenGraph(locale, "/doi-tac", title, description),
   };
 }
 
