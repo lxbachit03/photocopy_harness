@@ -43,12 +43,12 @@ resolutions.
 
 | Epic | Description | Status |
 | --- | --- | --- |
-| E01 | Infrastructure and i18n scaffold (SPEC Phase 0) | unsliced |
-| E02 | Public catalog MVP: listing, detail, base SEO (SPEC Phase 1) | unsliced |
+| E01 | Infrastructure and i18n scaffold (SPEC Phase 0) | implemented (US-001) |
+| E02 | Public catalog MVP: listing, detail, base SEO (SPEC Phase 1) | implemented (US-002–004) |
 | E03 | Admin, auth, and RBAC (SPEC Phase 2) — high-risk lane expected | unsliced |
 | E04 | Page builder and dynamic specs (SPEC Phase 3) | unsliced |
-| E05 | Blog, About, Partners content (SPEC Phase 4) | unsliced |
-| E06 | Visitor experience and full SEO: lightbox, related, Zalo CTA, structured data (SPEC Phase 5) | unsliced |
+| E05 | Blog, About, Partners content (SPEC Phase 4) | implemented (US-005–007) |
+| E06 | Visitor experience and full SEO: lightbox, related, Zalo CTA, structured data (SPEC Phase 5) | sliced (intake #6: US-008 lightbox+QR, US-009 technical SEO; US-5.2 related already shipped in US-003) |
 
 ## Architecture Questions
 
