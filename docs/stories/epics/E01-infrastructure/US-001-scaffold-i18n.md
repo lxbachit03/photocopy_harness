@@ -42,11 +42,24 @@ the single styling source. Placeholder locale pages render server-side.
 
 ## Out of Scope (human checklist, not agent-verifiable)
 
-- [ ] Create the Supabase project and fill env values.
-- [ ] Create the Cloudflare R2 bucket, enable public read, attach the CDN
-      subdomain.
-- [ ] Import the repo into Vercel with Root Directory set to `src/frontend`,
-      attach the customer domain, verify HTTPS.
+- [x] Create the Supabase project and fill env values. Done 2026-07-11:
+      Supabase project provisioned; all env vars from `.env.example` filled in
+      `src/frontend/.env.local` and pushed to Vercel (production + preview).
+      R2 S3 credentials verified end-to-end (PUT via S3 API, public read via
+      `cdn.photohoangdung.website`). Note: the R2 token is Object Read & Write
+      scoped to all account buckets — bucket-scoped tokens returned
+      AccessDenied despite verifying active (Cloudflare-side binding issue).
+- [x] Create the Cloudflare R2 bucket, enable public read, attach the CDN
+      subdomain. Done 2026-07-10: bucket `photocopyhoangdung` (APAC), custom
+      domain `cdn.photohoangdung.website` attached (public dev URL stays
+      disabled; public read goes through the CDN domain only).
+- [x] Import the repo into Vercel with Root Directory set to `src/frontend`,
+      attach the customer domain, verify HTTPS. Done 2026-07-10: project
+      `photocopy-harness` linked to GitHub `lxbachit03/photocopy_harness`
+      (production branch `main`); domain `photohoangdung.website` (+ `www`
+      308-redirect) attached, DNS zone moved from tenten.vn nameservers to
+      Cloudflare, records currently proxied through Cloudflare with Universal
+      SSL; apex and www return 200 over HTTPS.
 
 These complete the remaining SPEC US-0.1 criteria and need owner accounts.
 
