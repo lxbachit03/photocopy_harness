@@ -28,7 +28,11 @@ export const productTypes: ProductType[] = [
   { id: "pt-hop-giay", slug: "hop-giay", nameVi: "Hộp giấy", nameEn: "Paper boxes", specSchema: defaultSpecSchema },
   { id: "pt-tui-giay", slug: "tui-giay", nameVi: "Túi giấy", nameEn: "Paper bags", specSchema: defaultSpecSchema },
   { id: "pt-tem-nhan", slug: "tem-nhan", nameVi: "Tem nhãn", nameEn: "Labels", specSchema: defaultSpecSchema },
+  { id: "pt-thiep-moi", slug: "thiep-moi", nameVi: "Thiệp mời", nameEn: "Invitation cards", specSchema: defaultSpecSchema },
 ];
+
+/** Public base for images uploaded to R2 (see scripts/upload-r2.mjs). */
+const cdn = "https://cdn.photohoangdung.website";
 
 function placeholderImages(productId: string, count: number, altVi: string): ProductImage[] {
   return Array.from({ length: count }, (_, i) => ({
@@ -238,6 +242,45 @@ export const products: Product[] = [
     featured: false,
     status: "published",
     images: placeholderImages("p-tem-decal", 3, "Tem nhãn decal bế sẵn"),
+  },
+  {
+    // First product with real R2 images (US-010) — photos of a delivered job.
+    id: "p-thiep-moi-su-kien",
+    typeId: "pt-thiep-moi",
+    slug: "thiep-moi-su-kien",
+    nameVi: "Thiệp mời sự kiện kèm phong bì",
+    nameEn: "Event invitation cards with envelope",
+    shortDescriptionVi:
+      "Thiệp mời in offset màu sắc rực rỡ kèm phong bì in logo — phù hợp lễ hội, hội nghị và sự kiện doanh nghiệp.",
+    shortDescriptionEn:
+      "Vibrant offset-printed invitation cards with a logo envelope — for festivals, conferences, and corporate events.",
+    cardMetaVi: "300gsm · từ 100 chiếc",
+    specs: {
+      size: "10 × 21 cm",
+      material: "Giấy mỹ thuật",
+      gsm: "300 gsm",
+      lamination: "Mờ 2 mặt",
+      moq: "100 chiếc",
+    },
+    blocksVi: basicBlocks("Thiệp mời sự kiện"),
+    featured: false,
+    status: "published",
+    images: [
+      {
+        id: "p-thiep-moi-su-kien-img-1",
+        url: `${cdn}/sadec_1.webp`,
+        altVi: "Thiệp mời chương trình nghệ thuật Sa Đéc — mặt trước",
+        altEn: "Sa Dec art program invitation — front",
+        sortOrder: 0,
+      },
+      {
+        id: "p-thiep-moi-su-kien-img-2",
+        url: `${cdn}/sadec_2.webp`,
+        altVi: "Phong bì thiệp mời in logo Sa Đéc",
+        altEn: "Invitation envelope with Sa Dec logo",
+        sortOrder: 1,
+      },
+    ],
   },
   {
     // Draft on purpose: proves the public visibility filter in tests/E2E.
