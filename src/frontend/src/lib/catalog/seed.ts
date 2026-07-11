@@ -308,14 +308,14 @@ export const products: Product[] = [
     images: [
       {
         id: "p-menu-quan-an-img-1",
-        url: `${cdn}/yagami1.webp`,
+        url: `${cdn}/yagami_1.webp`,
         altVi: "Menu món ăn quán mì cay Yagami — cán màng bóng",
         altEn: "Yagami spicy noodle restaurant food menu — gloss laminated",
         sortOrder: 0,
       },
       {
         id: "p-menu-quan-an-img-2",
-        url: `${cdn}/yagami2.webp`,
+        url: `${cdn}/yagami_2.webp`,
         altVi: "Trang thức uống menu Yagami — in offset màu",
         altEn: "Yagami menu drinks page — full-color offset print",
         sortOrder: 1,
