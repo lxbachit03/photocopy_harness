@@ -29,6 +29,7 @@ export const productTypes: ProductType[] = [
   { id: "pt-tui-giay", slug: "tui-giay", nameVi: "Túi giấy", nameEn: "Paper bags", specSchema: defaultSpecSchema },
   { id: "pt-tem-nhan", slug: "tem-nhan", nameVi: "Tem nhãn", nameEn: "Labels", specSchema: defaultSpecSchema },
   { id: "pt-thiep-moi", slug: "thiep-moi", nameVi: "Thiệp mời", nameEn: "Invitation cards", specSchema: defaultSpecSchema },
+  { id: "pt-menu", slug: "menu", nameVi: "Menu", nameEn: "Menus", specSchema: defaultSpecSchema },
 ];
 
 /** Public base for images uploaded to R2 (see scripts/upload-r2.mjs). */
@@ -278,6 +279,45 @@ export const products: Product[] = [
         url: `${cdn}/sadec_2.webp`,
         altVi: "Phong bì thiệp mời in logo Sa Đéc",
         altEn: "Invitation envelope with Sa Dec logo",
+        sortOrder: 1,
+      },
+    ],
+  },
+  {
+    // Real R2 images (intake #10) — photos of a delivered laminated menu job.
+    id: "p-menu-quan-an",
+    typeId: "pt-menu",
+    slug: "menu-quan-an-can-mang",
+    nameVi: "Menu quán ăn cán màng",
+    nameEn: "Laminated restaurant menus",
+    shortDescriptionVi:
+      "Menu in offset màu sắc bắt mắt, cán màng bóng chống nước và dầu mỡ — bền đẹp cho quán ăn, nhà hàng, quán trà sữa.",
+    shortDescriptionEn:
+      "Vividly printed offset menus with waterproof gloss lamination — durable for restaurants, eateries, and tea shops.",
+    cardMetaVi: "Cán màng bóng · từ 10 tờ",
+    specs: {
+      size: "A4 / A3",
+      material: "Giấy couché",
+      gsm: "300 gsm",
+      lamination: "Bóng 2 mặt",
+      moq: "10 tờ",
+    },
+    blocksVi: basicBlocks("Menu quán ăn"),
+    featured: false,
+    status: "published",
+    images: [
+      {
+        id: "p-menu-quan-an-img-1",
+        url: `${cdn}/yagami1.webp`,
+        altVi: "Menu món ăn quán mì cay Yagami — cán màng bóng",
+        altEn: "Yagami spicy noodle restaurant food menu — gloss laminated",
+        sortOrder: 0,
+      },
+      {
+        id: "p-menu-quan-an-img-2",
+        url: `${cdn}/yagami2.webp`,
+        altVi: "Trang thức uống menu Yagami — in offset màu",
+        altEn: "Yagami menu drinks page — full-color offset print",
         sortOrder: 1,
       },
     ],
