@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
@@ -42,11 +43,15 @@ export function SiteHeader({ locale }: { locale: Locale }) {
   return (
     <header className="sticky top-0 z-40 border-b border-line bg-paper">
       <div className="mx-auto flex h-14 max-w-[1200px] items-center justify-between px-4 md:h-[66px] md:px-9">
-        <Link
-          href={localePath(locale)}
-          className="font-serif text-[17px] font-semibold text-ink md:text-[19px]"
-        >
-          Hoàng Dung<span className="text-navy">.</span>
+        <Link href={localePath(locale)} className="flex items-center">
+          <Image
+            src="/header-logo/logo.svg"
+            alt="Photocopy Hoàng Dung"
+            width={180}
+            height={30}
+            unoptimized
+            className="h-[26px] w-auto md:h-[30px]"
+          />
         </Link>
 
         {/* Desktop nav */}
